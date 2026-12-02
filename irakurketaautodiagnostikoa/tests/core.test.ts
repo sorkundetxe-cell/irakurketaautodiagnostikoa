@@ -1,0 +1,65 @@
+import { readFileSync } from "fs";
+import { describe, expect, it } from "vitest";
+import { isWeakPin, generatePin, studentCode } from "@/lib/codes";
+import { currentStartYear, yearLabel } from "@/lib/schoolYear";
+import { dimensionScores, levelFor, overallScore } from "@/lib/scoring";
+import { testImportSchema } from "@/lib/testImport";
+
+describe("ikasturteak", () => {
+  it("irailaren 1ean aldatzen da", () => {
+    expect(currentStartYear(new Date(2026, 11, 2))).toBe(2026); // 2026-12-02 → 2026-27
+    expect(currentStartYear(new Date(2026, 7, 31))).toBe(2025); // abuztuaren 31 → 2025-26
+    expect(currentStartYear(new Date(2026, 8, 1))).toBe(2026);
+  });
+  it("etiketak", () => {
+    expect(yearLabel(2025)).toBe("2025-26");
+    expect(yearLabel(2099)).toBe("2099-00");
+  });
+});
+
+describe("kodeak eta PINak", () => {
+  it("PIN ahulak baztertzen ditu", () => {
+    for (const p of ["123456", "000000", "654321", "111111", "1234", "12345a", "121212"]) expect(isWeakPin(p)).toBe(true);
+    expect(isWeakPin("482915")).toBe(false);
+  });
+  it("PIN sortuak sendoak dira", () => {
+    for (let i = 0; i < 200; i++) expect(isWeakPin(generatePin())).toBe(false);
+  });
+  it("ikasle-kodeak ez du mailarik", () => {
+    expect(studentCode("010185")).toMatch(/^010185-[2-9A-HJ-NP-Z]{5}$/);
+  });
+});
+
+describe("puntuazioa", () => {
+  it("aukera anitzekoak eta irekiak konbinatzen ditu", () => {
+    const s = dimensionScores([
+      { dimension: "LITERALA", type: "SINGLE_CHOICE", autoScore: 1, teacherScore: null },
+      { dimension: "LITERALA", type: "SINGLE_CHOICE", autoScore: 0, teacherScore: null },
+      { dimension: "INFERENTZIALA", type: "OPEN", autoScore: null, teacherScore: 3 },
+      { dimension: "INFERENTZIALA", type: "OPEN", autoScore: null, teacherScore: 0 },
+      { dimension: "KRITIKOA", type: "OPEN", autoScore: null, teacherScore: null }, // zuzendu gabe: ez da kontatzen
+    ]);
+    expect(s).toEqual({ LITERALA: 50, INFERENTZIALA: 50 });
+    expect(overallScore(s)).toBe(50);
+  });
+  it("mailak", () => {
+    expect(levelFor(39)?.key).toBe("HASIERAKOA");
+    expect(levelFor(40)?.key).toBe("GARATZEN");
+    expect(levelFor(60)?.key).toBe("LORTUA");
+    expect(levelFor(80)?.key).toBe("AURRERATUA");
+    expect(levelFor(null)).toBeNull();
+  });
+});
+
+describe("proba-formatua", () => {
+  for (const f of ["examples/proba-dbh-adibidea.json", "examples/proba-lh-adibidea.json"])
+    it(`${f} baliozkoa da`, () => {
+      const r = testImportSchema.safeParse(JSON.parse(readFileSync(f, "utf8")));
+      expect(r.success).toBe(true);
+    });
+  it("erantzun zuzen okerra detektatzen du", () => {
+    const t = JSON.parse(readFileSync("examples/proba-lh-adibidea.json", "utf8"));
+    t.forms.A.questions[0].correctOptionId = "z";
+    expect(testImportSchema.safeParse(t).success).toBe(false);
+  });
+});

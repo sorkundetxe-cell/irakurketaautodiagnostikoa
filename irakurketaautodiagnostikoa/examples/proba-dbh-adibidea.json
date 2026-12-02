@@ -1,0 +1,50 @@
+{
+  "title": "Irakurketa-ulermena DBH (adibidea)",
+  "description": "Adibide-proba. Testuak eta galderak ikastetxeak edo arloko adituek ordezkatu behar dituzte.",
+  "stage": "DBH",
+  "grade": null,
+  "language": "eu",
+  "forms": {
+    "A": {
+      "passages": [
+        {
+          "title": "Herriko liburutegia",
+          "body": "Urte askoan, herriko liburutegia ia hutsik egon zen arratsaldetan. Liburuzainak, Mirenek, gauza bat erabaki zuen: ostiralero, eskolatik irteten ziren gazteentzat 'irakurketa-kluba' antolatuko zuen, eta bertan gazteek beraiek aukeratuko zituzten liburuak.\n\nLehen ostiralean hiru neska-mutil baino ez ziren agertu. Mirenek ez zuen etsi. Gazteei galdetu zien zer irakurri nahi zuten, eta erantzunak harritu egin zuen: komikiak, zientzia-fikzioa eta futbolari buruzko biografiak. Hurrengo hilabetean, liburu horiek erosi zituen udalaren laguntzarekin.\n\nUrte bukaeran, klubak hogeita bost kide zituen. Gainera, liburutegiko maileguak bikoiztu egin ziren. Alkateak Miren zoriondu zuenean, hark irribarrez erantzun zuen: 'Ez dut ezer berezirik egin; galdetu besterik ez'."
+        }
+      ],
+      "questions": [
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Zein egunetan egiten zen irakurketa-kluba?", "options": [{"id":"a","text":"Astelehenero"},{"id":"b","text":"Ostiralero"},{"id":"c","text":"Larunbatero"},{"id":"d","text":"Hilean behin"}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Zenbat kide zituen klubak urte bukaeran?", "options": [{"id":"a","text":"Hiru"},{"id":"b","text":"Hamabost"},{"id":"c","text":"Hogeita bost"},{"id":"d","text":"Berrogeita hamar"}], "correctOptionId": "c" },
+        { "type": "SINGLE_CHOICE", "dimension": "GLOBALA", "prompt": "Zein da testuaren ideia nagusia?", "options": [{"id":"a","text":"Liburutegiek diru gehiago behar dute."},{"id":"b","text":"Gazteei beren interesez galdetzeak irakurtzera erakarri zituen."},{"id":"c","text":"Komikiak liburu onenak dira."},{"id":"d","text":"Alkateak liburutegia itxi nahi zuen."}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "INFERENTZIALA", "prompt": "Zergatik harritu zen Miren gazteen erantzunekin?", "options": [{"id":"a","text":"Ez zuen espero gazteek liburutegian ez zeuden liburu motak eskatzea."},{"id":"b","text":"Gazteek ez zuten ezer irakurri nahi."},{"id":"c","text":"Gazteek liburu klasikoak eskatu zituzten."},{"id":"d","text":"Udalak ez zuen laguntzarik eman."}], "correctOptionId": "a" },
+        { "type": "OPEN", "dimension": "INFERENTZIALA", "prompt": "Mirenek dio 'Ez dut ezer berezirik egin; galdetu besterik ez'. Zer esan nahi du horrekin? Azaldu zure hitzekin eta esan testuko zein zatitan oinarritzen zaren.",
+          "rubric": { "3": "Azaltzen du gakoa gazteen iritzia entzutea izan zela, eta testuko ebidentzia erabiltzen du (gazteek liburuak aukeratu, erosi zituen).", "2": "Ideia zuzena da (galdetzea garrantzitsua izan zen) baina ez du testuko ebidentziarik ematen.", "1": "Esaldia kopiatzen du edo azalpen azaleko/lausoa ematen du.", "0": "Okerra, testutik kanpokoa edo hutsik." },
+          "modelAnswers": { "3": "Esan nahi du arrakasta gazteei zer nahi zuten galdetzeagatik etorri zela; izan ere, haiek eskatutako komikiak eta biografiak erosi zituen eta orduan hasi ziren etortzen.", "2": "Gazteei galdetzea nahikoa izan zela.", "1": "Ez zuela ezer berezirik egin.", "0": "Liburutegia polita dela." } },
+        { "type": "OPEN", "dimension": "GLOBALA", "prompt": "Idatzi esaldi batean edo bitan testuaren laburpena.",
+          "rubric": { "3": "Laburpenak hasierako arazoa, Mirenen ekintza eta emaitza biltzen ditu, bere hitzekin.", "2": "Bi elementu biltzen ditu (adib. ekintza eta emaitza) baina bat falta da.", "1": "Xehetasun bakar bat edo kopiatutako esaldiak.", "0": "Okerra edo hutsik." } },
+        { "type": "OPEN", "dimension": "KRITIKOA", "prompt": "Zure ustez, Mirenen ideia zure herriko liburutegian ere funtzionatuko luke? Arrazoitu zure erantzuna testuko adibide batekin.",
+          "rubric": { "3": "Iritzi argia, arrazoi logiko batekin, eta testuko adibide bat lotzen du.", "2": "Iritzia eta arrazoia, baina testuarekin loturarik gabe (edo alderantziz).", "1": "Iritzia arrazoirik gabe ('bai', 'ez dakit').", "0": "Okerra edo hutsik." } }
+      ]
+    },
+    "B": {
+      "passages": [
+        {
+          "title": "Ikastetxeko baratzea",
+          "body": "Ikastetxeko patioaren bazter batean, belar txarrez betetako lur zati bat zegoen. Inork ez zion kasurik egiten. Iker irakasleak proposamen bat egin zion DBH2ko taldeari: lur hori baratze bihurtzea, eta ikasleek erabakiko zuten zer landatu.\n\nHasieran ikasle askok uste zuten aspergarria izango zela. Ikerrek, ordea, taldeka antolatu zituen, eta talde bakoitzak ardura bat hartu zuen: ureztatzea, landareen hazkundea neurtzea edo argazkiak ateratzea. Ikasle batzuek tomateak eta piperrak aukeratu zituzten; beste batzuek, berriz, sukaldaritzan erabiltzeko belarrak.\n\nUdaberrian, lehen tomateak jaso zituzten, eta jantokian entsalada bat prestatu zuten ikastetxe osoarentzat. Zuzendariak galdetu zionean nola lortu zuen ikasleak hain inplikatuta egotea, Ikerrek esan zuen: 'Nik ez dut ezer egin; haiek erabaki dute dena'."
+        }
+      ],
+      "questions": [
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Nork egin zuen baratzearen proposamena?", "options": [{"id":"a","text":"Zuzendariak"},{"id":"b","text":"Iker irakasleak"},{"id":"c","text":"Ikasle batek"},{"id":"d","text":"Jantokiko sukaldariak"}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Noiz jaso zituzten lehen tomateak?", "options": [{"id":"a","text":"Neguan"},{"id":"b","text":"Udazkenean"},{"id":"c","text":"Udaberrian"},{"id":"d","text":"Udan"}], "correctOptionId": "c" },
+        { "type": "SINGLE_CHOICE", "dimension": "GLOBALA", "prompt": "Zein da testuaren ideia nagusia?", "options": [{"id":"a","text":"Tomateak errazak dira landatzen."},{"id":"b","text":"Ikasleei erabakitzen uzteak proiektuan inplikatu zituen."},{"id":"c","text":"Patioa txikiegia da."},{"id":"d","text":"Jantokiko janaria ez da ona."}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "INFERENTZIALA", "prompt": "Zergatik antolatu zituen Ikerrek ikasleak taldeka, ardura desberdinekin?", "options": [{"id":"a","text":"Ikasle bakoitzak zeregin bat izan eta proiektua berea senti zezan."},{"id":"b","text":"Lan gutxiago egiteko."},{"id":"c","text":"Zuzendariak hala agindu ziolako."},{"id":"d","text":"Ikasleek ez zutelako elkarrekin lan egin nahi."}], "correctOptionId": "a" },
+        { "type": "OPEN", "dimension": "INFERENTZIALA", "prompt": "Ikerrek dio 'Nik ez dut ezer egin; haiek erabaki dute dena'. Zer esan nahi du horrekin? Azaldu zure hitzekin eta esan testuko zein zatitan oinarritzen zaren.",
+          "rubric": { "3": "Azaltzen du gakoa ikasleei erabakitzen uztea izan zela, eta testuko ebidentzia erabiltzen du (zer landatu aukeratu, taldeetako ardurak).", "2": "Ideia zuzena baina ebidentziarik gabe.", "1": "Esaldia kopiatzen du edo azalpen lausoa.", "0": "Okerra, testutik kanpokoa edo hutsik." } },
+        { "type": "OPEN", "dimension": "GLOBALA", "prompt": "Idatzi esaldi batean edo bitan testuaren laburpena.",
+          "rubric": { "3": "Hasierako egoera, ekintza eta emaitza biltzen ditu, bere hitzekin.", "2": "Bi elementu, bat falta.", "1": "Xehetasun bakar bat edo kopiatutako esaldiak.", "0": "Okerra edo hutsik." } },
+        { "type": "OPEN", "dimension": "KRITIKOA", "prompt": "Zure ustez, zure ikastetxean ere baratze bat egitea ideia ona litzateke? Arrazoitu zure erantzuna testuko adibide batekin.",
+          "rubric": { "3": "Iritzi argia, arrazoi logikoa eta testuko adibide bat.", "2": "Iritzia eta arrazoia, baina testuarekin loturarik gabe (edo alderantziz).", "1": "Iritzia arrazoirik gabe.", "0": "Okerra edo hutsik." } }
+      ]
+    }
+  }
+}

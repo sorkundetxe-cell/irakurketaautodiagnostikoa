@@ -1,0 +1,33 @@
+{
+  "title": "Irakurketa LH (adibidea)",
+  "description": "Adibide-proba. Testuak eta galderak ikastetxeak edo arloko adituek ordezkatu behar dituzte.",
+  "stage": "LH",
+  "grade": null,
+  "language": "eu",
+  "forms": {
+    "A": {
+      "passages": [
+        { "title": "Lur katua", "body": "Lur katu grisa da. Goizero leihoaren ondoan esertzen da, eguzkitan.\nEguerdian, Anek esnea ematen dio ontzi urdin batean.\nArratsaldean, Lur lorategira joaten da txoriei begira. Baina ez ditu inoiz harrapatzen, oso lasaia delako." }
+      ],
+      "questions": [
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Zer kolore du Lurrek?", "options": [{"id":"a","text":"Beltza"},{"id":"b","text":"Grisa"},{"id":"c","text":"Zuria"}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Nork ematen dio esnea?", "options": [{"id":"a","text":"Anek"},{"id":"b","text":"Amak"},{"id":"c","text":"Inork ez"}], "correctOptionId": "a" },
+        { "type": "SINGLE_CHOICE", "dimension": "GLOBALA", "prompt": "Zeri buruz ari da testua?", "options": [{"id":"a","text":"Katu baten egun bati buruz"},{"id":"b","text":"Txoriei buruz"},{"id":"c","text":"Lorategi bati buruz"}], "correctOptionId": "a" },
+        { "type": "OPEN", "dimension": "INFERENTZIALA", "prompt": "Zergatik ez ditu Lurrek txoriak harrapatzen? Idatzi zure hitzekin.",
+          "rubric": { "3": "Lasaia delako, eta testuarekin lotzen du (begiratu bakarrik egiten du).", "2": "Lasaia delako.", "1": "Erantzun lausoa edo kopiatua.", "0": "Okerra edo hutsik." } }
+      ]
+    },
+    "B": {
+      "passages": [
+        { "title": "Txiki txakurra", "body": "Txiki txakur marroia da. Goizero atearen ondoan etzaten da, itzalean.\nEguerdian, Jonek ura ematen dio ontzi gorri batean.\nArratsaldean, Txiki parkera joaten da pilotarekin jolastera. Baina ez du inoiz pilota apurtzen, oso kontuz ibiltzen delako." }
+      ],
+      "questions": [
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Zer kolore du Txikik?", "options": [{"id":"a","text":"Marroia"},{"id":"b","text":"Grisa"},{"id":"c","text":"Zuria"}], "correctOptionId": "a" },
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Nork ematen dio ura?", "options": [{"id":"a","text":"Anek"},{"id":"b","text":"Jonek"},{"id":"c","text":"Inork ez"}], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "GLOBALA", "prompt": "Zeri buruz ari da testua?", "options": [{"id":"a","text":"Parke bati buruz"},{"id":"b","text":"Txakur baten egun bati buruz"},{"id":"c","text":"Pilota bati buruz"}], "correctOptionId": "b" },
+        { "type": "OPEN", "dimension": "INFERENTZIALA", "prompt": "Zergatik ez du Txikik pilota apurtzen? Idatzi zure hitzekin.",
+          "rubric": { "3": "Kontuz ibiltzen delako, eta testuarekin lotzen du.", "2": "Kontuz ibiltzen delako.", "1": "Erantzun lausoa edo kopiatua.", "0": "Okerra edo hutsik." } }
+      ]
+    }
+  }
+}
