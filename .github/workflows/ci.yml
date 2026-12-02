@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+defaults:
+  run:
+    working-directory: irakurketaautodiagnostikoa
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - run: bash scripts/check-migrations.sh
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+        env: { DATABASE_URL: "postgresql://ci:ci@localhost:5432/ci" }
