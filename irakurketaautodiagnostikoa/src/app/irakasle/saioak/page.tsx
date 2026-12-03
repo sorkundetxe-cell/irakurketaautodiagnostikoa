@@ -6,7 +6,7 @@ import { Empty } from "@/components/ui";
 import { YearPicker } from "@/components/YearPicker";
 import { accessibleGroupIds } from "@/lib/access";
 import { requireSchoolStaff } from "@/lib/auth";
-import { groupName, PHASE_LABEL } from "@/lib/labels";
+import { groupName, LANGUAGE_LABEL, PHASE_LABEL } from "@/lib/labels";
 import { resolveYear } from "@/lib/years";
 import { openSession } from "../actions";
 
@@ -54,7 +54,7 @@ export default async function Page({ searchParams }: { searchParams: { ikasturte
               <div>
                 <label className="label" htmlFor="testId">Proba</label>
                 <select id="testId" name="testId" className="input w-72">
-                  {tests.map((t) => <option key={t.id} value={t.id}>{t.stage}{t.grade ?? ""} · {t.title}</option>)}
+                  {tests.map((t) => <option key={t.id} value={t.id}>{t.stage}{t.grade ?? ""} · {t.title} ({LANGUAGE_LABEL[t.language] ?? t.language})</option>)}
                 </select>
               </div>
               <div>

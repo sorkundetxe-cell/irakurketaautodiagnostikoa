@@ -14,6 +14,7 @@ export default function TestRunner({
   questions,
   initial,
   largeText,
+  language,
 }: {
   sessionId: string;
   title: string;
@@ -21,6 +22,7 @@ export default function TestRunner({
   questions: Q[];
   initial: Record<string, string>;
   largeText: boolean;
+  language: string;
 }) {
   const [values, setValues] = useState<Record<string, string>>(initial);
   const [status, setStatus] = useState<Record<string, SaveState>>({});
@@ -73,7 +75,7 @@ export default function TestRunner({
     const st = status[q.id];
     return (
       <div key={q.id} className="card space-y-3">
-        <p className="font-semibold"><span className="mr-2 text-brand-600">{n}.</span>{q.prompt}</p>
+        <p className="font-semibold" lang={language}><span className="mr-2 text-brand-600">{n}.</span>{q.prompt}</p>
         {q.type === "SINGLE_CHOICE" ? (
           <div className="space-y-2" role="radiogroup">
             {q.options!.map((o) => (
@@ -117,7 +119,7 @@ export default function TestRunner({
         <section key={p.id} className="space-y-4">
           <article className="card">
             <h2 className="h2 mb-3">{p.title}</h2>
-            <div className="reading-text whitespace-pre-line">{p.body}</div>
+            <div className="reading-text whitespace-pre-line" lang={language}>{p.body}</div>
           </article>
           {qs.map(renderQ)}
         </section>

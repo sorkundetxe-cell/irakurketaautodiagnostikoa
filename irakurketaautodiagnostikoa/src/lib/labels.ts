@@ -52,3 +52,5 @@ export function groupName(g: { stage: string; grade: number; letter: string }): 
 }
 
 export const STAGE_MAX_GRADE = { LH: 6, DBH: 4 } as const;
+
+export const LANGUAGE_LABEL: Record<string, string> = { eu: "Euskara", es: "Gaztelania", en: "Ingelesa" };

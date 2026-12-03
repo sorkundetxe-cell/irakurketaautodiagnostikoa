@@ -1,6 +1,6 @@
 # Proben formatua (JSON)
 
-Proba bakoitzak **bi bertsio baliokide** ditu: `A` (hasierako proba) eta `B` (esku-hartzearen ondorengoa). Zailtasun bera, testu eta galdera desberdinak.
+Proba bakoitzak `A` bertsioa du (hasierako proba) eta, aukeran, `B` bertsio baliokide bat (esku-hartzearen ondorengoa: zailtasun bera, testu eta galdera desberdinak). `B` ez badago, ondorengo proban `A` erabiltzen da.
 
 ```json
 {
@@ -8,7 +8,7 @@ Proba bakoitzak **bi bertsio baliokide** ditu: `A` (hasierako proba) eta `B` (es
   "description": "aukerakoa",
   "stage": "DBH",            // "LH" edo "DBH"
   "grade": 2,                // maila zehatza, edo null etapa osorako
-  "language": "eu",          // "eu" edo "es"
+  "language": "eu",          // "eu", "es" edo "en"
   "forms": {
     "A": {
       "passages": [ { "title": "…", "body": "…" } ],
@@ -50,3 +50,6 @@ Proba bakoitzak **bi bertsio baliokide** ditu: `A` (hasierako proba) eta `B` (es
 - Inferentzialak eta kritikoak: eskatu beti **arrazoia** eta **testuko ebidentzia**.
 - Ortografia ez da ebaluatzen ulermenean.
 - A eta B bertsioek egitura bera izan behar dute (galdera kopurua eta dimentsio bakoitzeko galderak).
+
+## Benetako probak
+`probak/` karpetan: *Azken partida* (eu), *El cuaderno de la taquilla 27* (es), *The Lost Dog at the Beach* (en). Administratzaile gisa → **Probak** → itsatsi fitxategiaren edukia → **Inportatu**.

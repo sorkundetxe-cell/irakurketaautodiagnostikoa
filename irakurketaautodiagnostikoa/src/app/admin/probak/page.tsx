@@ -1,5 +1,6 @@
 import { desc } from "drizzle-orm";
 import { db, schema } from "@/db";
+import { LANGUAGE_LABEL } from "@/lib/labels";
 import { toggleTest } from "../actions";
 import ImportForm from "./ImportForm";
 
@@ -17,7 +18,7 @@ export default async function Page() {
                 <td>{t.title}</td>
                 <td>{t.stage}{t.grade ?? " (guztiak)"}</td>
                 <td>{t.forms.map((f) => `${f.version}: ${f.questions.length}`).join(" · ")}</td>
-                <td>{t.language}</td>
+                <td>{LANGUAGE_LABEL[t.language] ?? t.language}</td>
                 <td>{t.active ? "Aktiboa" : "Desaktibatuta"}</td>
                 <td>
                   <form action={toggleTest}>

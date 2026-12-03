@@ -1,0 +1,349 @@
+{
+  "title": "The Lost Dog at the Beach",
+  "description": "Reading comprehension (DBH). Literal, global, inferential and critical. 388 words.",
+  "stage": "DBH",
+  "grade": null,
+  "language": "en",
+  "forms": {
+    "A": {
+      "passages": [
+        {
+          "title": "The Lost Dog at the Beach",
+          "body": "[1] It is Saturday morning, and Alex is at the beach with his older cousin, Mia. The sun is shining, but the water is cold. Near the rocks, Alex hears a short bark behind a wooden bench. He looks under it and sees a small brown dog with wet fur, sandy paws and a red collar. There is no owner nearby.\n\n“Hello, little one,” Mia says quietly. “Are you lost?”\n\n[2] The dog comes out slowly. On its collar, Alex finds a metal tag: LUCKY — 685 214 390.\n\n“Great! We can call the owner,” Alex says.\n\nMia takes out her phone, but the battery is almost dead. She tries to call; the phone turns off.\n\n“There’s a café near the car park,” Alex says. “Maybe someone can help us.”\n\nThey start walking, and Lucky follows them. Suddenly, the dog runs towards the sea.\n\n“Lucky, stop!” Alex shouts.\n\n[3] A little girl is standing near the water. Her yellow ball is floating in the sea, and she is crying. Lucky jumps in, swims to the ball and pushes it back with his nose.\n\n“Thank you, Lucky!” the girl says.\n\n“How do you know his name?” Alex asks.\n\n“I read it on his collar,” she replies.\n\nThe girl’s father lets them use his phone. Alex calls Lucky’s number, but nobody answers. He leaves a message: “Hello. We have Lucky. He is safe. We are at Blue Bay beach.”\n\n[4] At the café, the owner gives Lucky some water. Alex and Mia wait outside. After twenty minutes, Alex starts to worry.\n\n“Maybe the number is old. What do we do now?”\n\n“We can take him to the animal centre,” Mia suggests. “They can check his microchip.”\n\nJust then, a woman runs across the car park. She is carrying a blue dog lead.\n\n“Lucky!” she cries.\n\nThe dog stands up, moves his tail quickly and runs towards her.\n\n[5] The woman hugs Lucky and thanks them. She explains that Lucky is afraid of skateboards. That morning, a boy went past their house on one, and Lucky got scared and ran through an open gate. She searched for him for more than an hour before she heard Alex’s message.\n\nOn the way home, Mia asks, “What is the best part of your morning?”\n\nAlex thinks for a moment. “Maybe knowing we did the right thing.”\n\nMia smiles. “That’s a good answer.\""
+        }
+      ],
+      "questions": [
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "GLOBALA",
+          "prompt": "What is the main idea of the story?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A day at the beach becomes an opportunity to help a lost dog."
+            },
+            {
+              "id": "b",
+              "text": "Dogs should never go to the beach."
+            },
+            {
+              "id": "c",
+              "text": "Mobile phones always cause problems."
+            },
+            {
+              "id": "d",
+              "text": "Swimming is dangerous for animals."
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "Where do Alex and Mia first find Lucky?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inside a café."
+            },
+            {
+              "id": "b",
+              "text": "Behind a wooden bench."
+            },
+            {
+              "id": "c",
+              "text": "Near the car park."
+            },
+            {
+              "id": "d",
+              "text": "In the sea."
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "What is written on Lucky’s tag?",
+          "options": [
+            {
+              "id": "a",
+              "text": "His name and a phone number."
+            },
+            {
+              "id": "b",
+              "text": "His age and address."
+            },
+            {
+              "id": "c",
+              "text": "The animal centre’s name."
+            },
+            {
+              "id": "d",
+              "text": "His owner’s name."
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "INFERENTZIALA",
+          "prompt": "Why do Alex and Mia go towards the café?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They want to buy lunch."
+            },
+            {
+              "id": "b",
+              "text": "Lucky is hungry."
+            },
+            {
+              "id": "c",
+              "text": "Mia’s phone stops working and they need help."
+            },
+            {
+              "id": "d",
+              "text": "They want to find the little girl."
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "GLOBALA",
+          "prompt": "What message does the story communicate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Helping others can be important even when plans change."
+            },
+            {
+              "id": "b",
+              "text": "Only adults can solve difficult problems."
+            },
+            {
+              "id": "c",
+              "text": "Lost animals always find their own way home."
+            },
+            {
+              "id": "d",
+              "text": "It is better not to get involved in other people’s problems."
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "What does Lucky bring back from the water?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A red collar."
+            },
+            {
+              "id": "b",
+              "text": "A yellow ball."
+            },
+            {
+              "id": "c",
+              "text": "A blue lead."
+            },
+            {
+              "id": "d",
+              "text": "A wooden toy."
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "INFERENTZIALA",
+          "prompt": "Why is Mia surprised when the girl says “Lucky”?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The girl tells a joke."
+            },
+            {
+              "id": "b",
+              "text": "Mia thinks the girl knows the dog."
+            },
+            {
+              "id": "c",
+              "text": "Lucky falls into the sand."
+            },
+            {
+              "id": "d",
+              "text": "Alex says the wrong name."
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "Who lets Alex and Mia use a phone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The café owner."
+            },
+            {
+              "id": "b",
+              "text": "A police officer."
+            },
+            {
+              "id": "c",
+              "text": "The little girl’s father."
+            },
+            {
+              "id": "d",
+              "text": "Lucky’s owner."
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "INFERENTZIALA",
+          "prompt": "Why do Alex and Mia think the woman is Lucky’s owner?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is carrying a blue dog lead, calls his name, and Lucky runs to her."
+            },
+            {
+              "id": "b",
+              "text": "She is wearing a red jacket."
+            },
+            {
+              "id": "c",
+              "text": "She works at the café."
+            },
+            {
+              "id": "d",
+              "text": "She has a photo of the beach."
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "Why does Lucky run away from home?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He wants to go swimming."
+            },
+            {
+              "id": "b",
+              "text": "He follows Alex."
+            },
+            {
+              "id": "c",
+              "text": "He is frightened by a skateboard."
+            },
+            {
+              "id": "d",
+              "text": "He sees another dog."
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "INFERENTZIALA",
+          "prompt": "What can we infer about Alex at the end of the story?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He only cares about having an exciting morning."
+            },
+            {
+              "id": "b",
+              "text": "He feels proud because helping Lucky was the right thing to do."
+            },
+            {
+              "id": "c",
+              "text": "He is angry because they miss their beach walk."
+            },
+            {
+              "id": "d",
+              "text": "He wants to keep Lucky."
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "type": "SINGLE_CHOICE",
+          "dimension": "LITERALA",
+          "prompt": "How long does Lucky’s owner search before she hears the message?",
+          "options": [
+            {
+              "id": "a",
+              "text": "About ten minutes."
+            },
+            {
+              "id": "b",
+              "text": "About twenty minutes."
+            },
+            {
+              "id": "c",
+              "text": "More than an hour."
+            },
+            {
+              "id": "d",
+              "text": "All day."
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "type": "OPEN",
+          "dimension": "GLOBALA",
+          "prompt": "The text is divided into five parts (the numbers [1]…[5] show where each part begins). Summarise each part in one or two sentences that give a clear idea of what happens. Write it like this: [1] … [2] … [3] … [4] … [5] …",
+          "rubric": {
+            "3": "Summarises all five parts in their own words, with the main event of each part.",
+            "2": "Summarises most parts (3-4) correctly, or all of them with an important detail missing.",
+            "1": "Summarises only one or two parts, or copies sentences from the text.",
+            "0": "No answer, or the summary is wrong."
+          },
+          "modelAnswers": {
+            "3": "[1] Alex and Mia hear a bark at the beach and find a small dog with no owner nearby. [2] They find Lucky’s name and phone number on his collar, but Mia’s phone stops working. They decide to look for help. [3] Lucky swims to get a girl’s ball. The girl’s father lends them a phone, and Alex leaves a message for Lucky’s owner. [4] They wait at a café and consider taking Lucky to an animal centre. Then a woman arrives, calls Lucky’s name and the dog runs to her. [5] Lucky’s owner explains why he ran away and thanks them. Alex decides that the best part of the morning is knowing they did the right thing."
+          }
+        },
+        {
+          "type": "OPEN",
+          "dimension": "KRITIKOA",
+          "prompt": "Do Alex and Mia do the right thing? Why?",
+          "rubric": {
+            "3": "Correct and complete answer: a clear opinion with a reason, connected to the text (1 point).",
+            "2": "Appropriate answer, but incomplete: opinion and reason, but weakly connected to the text (0.66 points).",
+            "1": "Partial or insufficient answer: an opinion with no reason (0.33 points).",
+            "0": "No answer, or the answer is not understandable (0 points)."
+          },
+          "modelAnswers": {
+            "3": "Yes. They help Lucky and try to find his owner."
+          }
+        },
+        {
+          "type": "OPEN",
+          "dimension": "KRITIKOA",
+          "prompt": "Alex says they “did the right thing”. Do you agree? Why?",
+          "rubric": {
+            "3": "Correct and complete answer: a clear opinion with a reason, connected to the text (1 point).",
+            "2": "Appropriate answer, but incomplete: opinion and reason, but weakly connected to the text (0.66 points).",
+            "1": "Partial or insufficient answer: an opinion with no reason (0.33 points).",
+            "0": "No answer, or the answer is not understandable (0 points)."
+          },
+          "modelAnswers": {
+            "3": "Yes. They help Lucky and find his owner."
+          }
+        }
+      ]
+    }
+  }
+}

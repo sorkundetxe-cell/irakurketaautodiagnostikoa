@@ -188,11 +188,19 @@ export async function openSession(_: ActionState, form: FormData): Promise<Actio
     return { error: "Proba hau ez dagokio talde honen mailari." };
   if (group.schoolYear.startYear !== currentStartYear()) return { error: "Uneko ikasturteko taldeetan bakarrik ireki daitezke saioak." };
   // Bertsio baliokideak: hasierakoan A, ondorengoan B (galderak gogoratzeagatiko hobekuntza saihesteko)
-  const version = phase === "INITIAL" ? "A" : "B";
+  // B bertsiorik ez badago, A erabiltzen da (orduan ondorengo hobekuntza kontu handiz interpretatu behar da)
+  const hasB = await db.query.testForms.findFirst({
+    where: and(eq(schema.testForms.testId, testId), eq(schema.testForms.version, "B")),
+  });
+  const version = phase === "INITIAL" || !hasB ? "A" : "B";
   const [s] = await db.insert(schema.testSessions).values({ groupId, testId, phase, version, openedById: u.id }).returning();
   await audit({ kind: "staff", id: u.id }, u.schoolId, "session.opened", s.id);
   revalidatePath("/irakasle/saioak");
-  return { ok: "Saioa irekita. Taldeko ikasleek orain egin dezakete proba." };
+  return {
+    ok: hasB || phase === "INITIAL"
+      ? "Saioa irekita. Taldeko ikasleek orain egin dezakete proba."
+      : "Saioa irekita. Proba honek bertsio bakarra du: ondorengo proban testu bera erabiliko da.",
+  };
 }
 
 async function sessionForStaff(sessionId: string) {

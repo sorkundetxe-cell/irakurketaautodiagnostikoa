@@ -34,15 +34,18 @@ export const testImportSchema = z
     description: z.string().optional(),
     stage: z.enum(["LH", "DBH"]),
     grade: z.number().int().min(1).max(6).nullable().optional(),
-    language: z.enum(["eu", "es"]).default("eu"),
-    forms: z.object({ A: form, B: form }),
+    language: z.enum(["eu", "es", "en"]).default("eu"),
+    // B aukerakoa da: ez badago, ondorengo proban A bertsioa erabiltzen da
+    forms: z.object({ A: form, B: form.optional() }),
   })
   .superRefine((t, ctx) => {
     for (const v of ["A", "B"] as const) {
-      t.forms[v].questions.forEach((q, i) => {
+      const f = t.forms[v];
+      if (!f) continue;
+      f.questions.forEach((q, i) => {
         if (q.type === "SINGLE_CHOICE" && !q.options.some((o) => o.id === q.correctOptionId))
           ctx.addIssue({ code: "custom", message: `${v} bertsioa, ${i + 1}. galdera: correctOptionId ez dago aukeren artean.` });
-        if (q.passage !== undefined && q.passage >= t.forms[v].passages.length)
+        if (q.passage !== undefined && q.passage >= f.passages.length)
           ctx.addIssue({ code: "custom", message: `${v} bertsioa, ${i + 1}. galdera: passage indizea okerra.` });
       });
     }

@@ -12,6 +12,7 @@ export async function insertTest(t: TestImport, schoolId: string | null, tx?: Tx
       .returning();
     for (const v of ["A", "B"] as const) {
       const f = t.forms[v];
+      if (!f) continue;
       const [form] = await q.insert(schema.testForms).values({ testId: test.id, version: v }).returning();
       const passageIds: string[] = [];
       for (const [i, p] of f.passages.entries()) {

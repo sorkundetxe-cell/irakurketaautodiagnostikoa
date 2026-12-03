@@ -36,6 +36,7 @@ export default async function Page({ params }: { params: { id: string } }) {
       questions={questions}
       initial={initial}
       largeText={st.largeText}
+      language={f.test.language}
     />
   );
 }

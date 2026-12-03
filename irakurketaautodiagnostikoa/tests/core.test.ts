@@ -63,3 +63,12 @@ describe("proba-formatua", () => {
     expect(testImportSchema.safeParse(t).success).toBe(false);
   });
 });
+
+describe("benetako probak (probak/)", () => {
+  for (const f of ["probak/azken-partida-eu.json", "probak/cuaderno-taquilla-27-es.json", "probak/lost-dog-beach-en.json"])
+    it(`${f} baliozkoa da (B bertsiorik gabe)`, () => {
+      const r = testImportSchema.safeParse(JSON.parse(readFileSync(f, "utf8")));
+      if (!r.success) console.error(r.error.errors);
+      expect(r.success).toBe(true);
+    });
+});
