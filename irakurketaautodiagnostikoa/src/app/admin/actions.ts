@@ -51,7 +51,6 @@ export async function toggleTest(form: FormData) {
 
 export type SchoolLink = { code: string; name: string; municipality: string | null; ownership: string | null; type: string; link: string; status: "berria" | "lehendik" };
 
-const DIRECTOR_LINK_DAYS = 30;
 
 /** Ikastetxeak multzoka sortu (ACTIVE) eta bakoitzari zuzendaritzarako alta-esteka bat eman. */
 export async function bulkCreateSchools(
@@ -73,13 +72,13 @@ export async function bulkCreateSchools(
       status = "berria";
       await audit({ kind: "staff", id: admin.id }, school.id, "school.created.bulk", r.code);
     }
-    const link = await createInvitationLink({ schoolId: school.id, role: "DIRECTOR", email: null, createdById: admin.id, days: DIRECTOR_LINK_DAYS });
+    const link = await createInvitationLink({ schoolId: school.id, role: "DIRECTOR", email: null, createdById: admin.id, revokePrevious: true });
     out.push({ code: school.code, name: school.name, municipality: school.municipality, ownership: school.ownership, type: school.type, link, status });
   }
   revalidatePath("/admin");
   const created = out.filter((o) => o.status === "berria").length;
   return {
-    ok: `${created} ikastetxe sortuta, ${out.length - created} lehendik zeuden. ${out.length} alta-esteka (${DIRECTOR_LINK_DAYS} egunez baliozkoak, erabilera bakarrekoak).${errors.length ? ` Kontuz: ${errors.length} lerro saltatuta: ${errors.slice(0, 3).join(" ")}` : ""}`,
+    ok: `${created} ikastetxe sortuta, ${out.length - created} lehendik zeuden. ${out.length} alta-esteka (iraungitzerik gabe, erabilera bakarrekoak; ikastetxe bakoitzaren aurreko estekak baliogabetuta).${errors.length ? ` Kontuz: ${errors.length} lerro saltatuta: ${errors.slice(0, 3).join(" ")}` : ""}`,
     data: out,
   };
 }
@@ -93,9 +92,9 @@ export async function newDirectorLink(
   const schoolId = String(form.get("schoolId"));
   const school = await db.query.schools.findFirst({ where: eq(schema.schools.id, schoolId) });
   if (!school) return { error: "Ikastetxea ez da aurkitu." };
-  const link = await createInvitationLink({ schoolId, role: "DIRECTOR", email: null, createdById: admin.id, days: DIRECTOR_LINK_DAYS });
+  const link = await createInvitationLink({ schoolId, role: "DIRECTOR", email: null, createdById: admin.id, revokePrevious: true });
   await audit({ kind: "staff", id: admin.id }, schoolId, "invitation.director.created");
-  return { ok: "Esteka sortuta", data: link };
+  return { ok: "Esteka sortuta (aurrekoa baliogabetuta)", data: link };
 }
 
 /** Ikastetxe fiktizio bat sortu datuekin, plataforma rol guztietatik probatzeko. */

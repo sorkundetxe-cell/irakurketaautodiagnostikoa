@@ -14,7 +14,7 @@ export default async function Page({ params }: { params: { token: string } }) {
     <main className="mx-auto max-w-md space-y-6 p-6">
       <Logo />
       {!inv || !school ? (
-        <p className="alert-error">Gonbidapena ez da baliozkoa edo iraungi da. Eskatu berri bat zure ikastetxeko zuzendaritzari.</p>
+        <p className="alert-error">Esteka hau ez da baliozkoa: erabili da jada edo baliogabetu egin da. Eskatu berri bat zure ikastetxeko zuzendaritzari.</p>
       ) : (
         <>
           <div>

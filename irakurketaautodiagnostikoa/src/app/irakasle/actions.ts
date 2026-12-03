@@ -329,20 +329,11 @@ export async function createInvitation(_: ActionState<string>, form: FormData): 
   if (!p.success) return { error: p.error.errors[0].message };
   if (await db.query.staffUsers.findFirst({ where: eq(schema.staffUsers.email, p.data.email) }))
     return { error: "Helbide horrekin kontu bat badago jada." };
-  const token = randomToken();
-  await db.insert(schema.invitations).values({
-    schoolId: u.schoolId,
-    email: p.data.email,
-    role: p.data.role,
-    tokenHash: sha256(token),
-    expiresAt: new Date(Date.now() + 7 * 24 * 3600_000),
-    createdById: u.id,
-  });
+  const { createInvitationLink } = await import("@/lib/invitations");
+  const link = await createInvitationLink({ schoolId: u.schoolId, role: p.data.role, email: p.data.email, createdById: u.id });
   await audit({ kind: "staff", id: u.id }, u.schoolId, "invitation.created", p.data.email, { role: p.data.role });
-  const { appBaseUrl } = await import("@/lib/invitations");
-  const base = appBaseUrl();
   revalidatePath("/irakasle/ikastetxea");
-  return { ok: "Gonbidapena sortuta (7 egunez baliozkoa). Bidali esteka hau irakasleari:", data: `${base}/gonbidapena/${token}` };
+  return { ok: "Gonbidapena sortuta (erabilera bakarrekoa). Bidali esteka hau irakasleari:", data: link };
 }
 
 export async function setStaffActive(form: FormData) {

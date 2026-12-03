@@ -83,7 +83,7 @@ export default async function Page() {
         <h3 className="font-semibold">Gonbidatu irakasle bat</h3>
         <InviteForm action={createInvitation} />
         {invites.length > 0 && (
-          <p className="muted">Zain dauden gonbidapenak: {invites.map((i) => `${i.email ?? "helbiderik gabe"} (${i.expiresAt < new Date() ? "iraungita" : "baliozkoa"})`).join(", ")}</p>
+          <p className="muted">Zain dauden gonbidapenak: {invites.map((i) => `${i.email ?? "helbiderik gabe"} (${i.expiresAt < new Date() ? "iraungita" : "zain"})`).join(", ")}</p>
         )}
       </section>
 

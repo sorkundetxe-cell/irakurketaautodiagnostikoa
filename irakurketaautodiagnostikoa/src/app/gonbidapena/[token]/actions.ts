@@ -23,7 +23,7 @@ export async function acceptInvitation(_: FormState, form: FormData): Promise<Fo
   const inv = await db.query.invitations.findFirst({
     where: and(eq(schema.invitations.tokenHash, sha256(token)), isNull(schema.invitations.usedAt), gt(schema.invitations.expiresAt, new Date())),
   });
-  if (!inv) return { error: "Gonbidapena ez da baliozkoa edo iraungi da. Eskatu berri bat zuzendaritzari." };
+  if (!inv) return { error: "Esteka hau ez da baliozkoa: erabili da jada edo baliogabetu egin da. Eskatu berri bat zuzendaritzari." };
   // Administratzaileak sortutako alta-estekek ez dute helbiderik: gonbidatuak idazten du
   const email = inv.email ?? parsed.data.email;
   if (!email) return { error: "Idatzi zure helbide elektronikoa." };

@@ -38,7 +38,7 @@ export default async function AdminHome() {
         <p className="muted">
           Itsatsi zerrenda bat Excel-etik (zutabeak: <b>kodea, izena, herria, lurraldea, titularitatea</b>; aukeran 6. zutabea: LH/DBH/IPI). Mota
           izenaren siglatik ondorioztatzen da (HLHI, BHI, IPI, HLBHIP…). Ikastetxe bakoitzari zuzendaritzarako <b>alta-esteka</b> bat sortzen zaio
-          (30 egun, erabilera bakarrekoa): zuzendariak bere izena, helbidea eta pasahitza jarriko ditu, eta gero irakasleak gonbidatuko ditu.
+          (iraungitzerik gabe, erabilera bakarrekoa; esteka berri bat sortzean aurrekoa baliogabetzen da): zuzendariak bere izena, helbidea eta pasahitza jarriko ditu, eta gero irakasleak gonbidatuko ditu.
         </p>
         <BulkSchoolsForm />
       </section>
