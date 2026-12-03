@@ -13,6 +13,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
     { href: "/irakasle/txostenak", label: "Txostenak" },
   ];
   if (u.role === "DIRECTOR") links.push({ href: "/irakasle/ikastetxea", label: "Ikastetxea" });
+  links.push({ href: "/laguntza", label: "Laguntza" });
   return (
     <>
       <TopBar home="/irakasle" who={`${u.name} · ${ROLE_LABEL[u.role]} · ${u.school.name}`} links={links} />

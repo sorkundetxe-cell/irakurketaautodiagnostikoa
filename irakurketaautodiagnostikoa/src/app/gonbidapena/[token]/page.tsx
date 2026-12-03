@@ -22,6 +22,7 @@ export default async function Page({ params }: { params: { token: string } }) {
             <p className="muted mt-1">{school.name} ikastetxera gonbidatu zaituzte, {ROLE_LABEL[inv.role].toLowerCase()} gisa.{inv.role === "DIRECTOR" && " Kontua sortu ondoren, zure ikastetxeko irakasleak gonbidatu ahal izango dituzu."}</p>
           </div>
           <Form token={params.token} email={inv.email} />
+          <p className="text-center text-sm"><a href="/laguntza" target="_blank" rel="noopener" className="link">Nola egin? Ikusi bideoak eta urratsez urratseko gida</a></p>
         </>
       )}
     </main>

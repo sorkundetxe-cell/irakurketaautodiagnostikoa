@@ -15,7 +15,7 @@ export default async function LoginPage({ searchParams }: { searchParams: { ikas
       </div>
       <LoginForms defaultStudent={searchParams.ikaslea === "1"} />
       <p className="text-center text-xs text-stone-400">
-        <Link href="/pribatutasuna" className="hover:underline">Pribatutasuna</Link>
+        <Link href="/laguntza" className="hover:underline">Laguntza (bideoak eta gida)</Link> · <Link href="/pribatutasuna" className="hover:underline">Pribatutasuna</Link>
       </p>
     </main>
   );
