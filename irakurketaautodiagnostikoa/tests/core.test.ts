@@ -72,3 +72,24 @@ describe("benetako probak (probak/)", () => {
       expect(r.success).toBe(true);
     });
 });
+
+import { inferSchoolType, normalizeSchoolCode, parseSchoolList } from "@/lib/schoolImport";
+describe("ikastetxe-zerrenda", () => {
+  it("kodeak normalizatzen ditu", () => {
+    expect(normalizeSchoolCode("10185")).toBe("010185");
+    expect(normalizeSchoolCode("012540")).toBe("012540");
+  });
+  it("mota ondorioztatzen du", () => {
+    expect(inferSchoolType("CEIP Abetxuko Ikastola HLHI")).toBe("LH");
+    expect(inferSchoolType("IES Salburua BHI")).toBe("DBH");
+    expect(inferSchoolType("CPI Sansomendi IPI")).toBe("IPI");
+    expect(inferSchoolType("CPEIPS San José HLBHIP")).toBe("IPI");
+    expect(inferSchoolType("CPES Otxarkoaga BHIP")).toBe("DBH");
+    expect(inferSchoolType("CEIP Arriagako Haritza HLHI (Padre Orbiso)")).toBe("LH");
+  });
+  it("zerrenda aztertzen du", () => {
+    const r = parseSchoolList("Kodea\tIzena\tHerria\tLurraldea\tTitularitatea\n10514\tIES Salburua BHI\tGasteiz\tARABA\tPublikoa\n012540\tCPEIPS San José HLBHIP\tDonostia\tGIPUZKOA\tItunpekoa");
+    expect(r.errors).toEqual([]);
+    expect(r.rows.map((x) => [x.code, x.type, x.ownership])).toEqual([["010514", "DBH", "PUBLIKOA"], ["012540", "IPI", "ITUNPEKOA"]]);
+  });
+});

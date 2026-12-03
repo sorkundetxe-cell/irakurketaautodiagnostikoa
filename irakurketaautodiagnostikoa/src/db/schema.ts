@@ -29,6 +29,7 @@ const createdAt = () => timestamp("created_at", { withTimezone: true }).notNull(
 
 export const schoolType = pgEnum("school_type", ["LH", "DBH", "IPI"]);
 export const schoolStatus = pgEnum("school_status", ["PENDING", "ACTIVE", "SUSPENDED"]);
+export const schoolOwnership = pgEnum("school_ownership", ["PUBLIKOA", "ITUNPEKOA", "PRIBATUA"]);
 export const staffRole = pgEnum("staff_role", ["ADMIN", "DIRECTOR", "TEACHER"]);
 export const stage = pgEnum("stage", ["LH", "DBH"]);
 export const dimension = pgEnum("dimension", [
@@ -52,6 +53,8 @@ export const schools = pgTable("schools", {
   code: text("code").notNull().unique(), // kode ofiziala TESTU gisa (hasierako zeroak mantentzeko)
   name: text("name").notNull(),
   type: schoolType("type").notNull(),
+  ownership: schoolOwnership("ownership"),
+  territory: text("territory"),
   municipality: text("municipality"),
   status: schoolStatus("status").notNull().default("PENDING"),
   privacyText: text("privacy_text"),
@@ -83,7 +86,7 @@ export const invitations = pgTable(
     schoolId: text("school_id")
       .notNull()
       .references(() => schools.id),
-    email: text("email").notNull(),
+    email: text("email"), // null = gonbidatuak berak idazten du bere helbidea (administratzaileak sortutako alta-estekak)
     role: staffRole("role").notNull(),
     tokenHash: text("token_hash").notNull().unique(),
     expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),

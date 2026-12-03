@@ -339,7 +339,8 @@ export async function createInvitation(_: ActionState<string>, form: FormData): 
     createdById: u.id,
   });
   await audit({ kind: "staff", id: u.id }, u.schoolId, "invitation.created", p.data.email, { role: p.data.role });
-  const base = process.env.APP_URL ?? "";
+  const { appBaseUrl } = await import("@/lib/invitations");
+  const base = appBaseUrl();
   revalidatePath("/irakasle/ikastetxea");
   return { ok: "Gonbidapena sortuta (7 egunez baliozkoa). Bidali esteka hau irakasleari:", data: `${base}/gonbidapena/${token}` };
 }

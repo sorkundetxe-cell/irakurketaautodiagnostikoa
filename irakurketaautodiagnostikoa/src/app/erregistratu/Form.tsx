@@ -34,6 +34,14 @@ export default function Form() {
             </select>
           </div>
         </div>
+        <div>
+          <label className="label" htmlFor="ownership">Titularitatea</label>
+          <select id="ownership" name="ownership" className="input" required>
+            <option value="PUBLIKOA">Publikoa</option>
+            <option value="ITUNPEKOA">Itunpekoa</option>
+            <option value="PRIBATUA">Pribatua</option>
+          </select>
+        </div>
         <div><label className="label" htmlFor="municipality">Herria</label><input id="municipality" name="municipality" className="input" /></div>
       </fieldset>
       <fieldset className="space-y-3">

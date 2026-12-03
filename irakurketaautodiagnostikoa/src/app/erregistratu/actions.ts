@@ -14,6 +14,7 @@ export async function requestSchool(_: FormState, form: FormData): Promise<FormS
       schoolName: z.string().trim().min(3).max(200),
       schoolCode: schoolCodeSchema,
       type: z.enum(["LH", "DBH", "IPI"]),
+      ownership: z.enum(["PUBLIKOA", "ITUNPEKOA", "PRIBATUA"]),
       municipality: z.string().trim().max(120).optional(),
       name: z.string().trim().min(2).max(120),
       email: z.string().trim().toLowerCase().email("Helbide elektroniko okerra."),
@@ -38,7 +39,7 @@ export async function requestSchool(_: FormState, form: FormData): Promise<FormS
   await db.transaction(async (tx) => {
     const [school] = await tx
       .insert(schema.schools)
-      .values({ code: d.schoolCode, name: d.schoolName, type: d.type, municipality: d.municipality || null, status: "PENDING" })
+      .values({ code: d.schoolCode, name: d.schoolName, type: d.type, ownership: d.ownership, municipality: d.municipality || null, status: "PENDING" })
       .returning();
     const [u] = await tx
       .insert(schema.staffUsers)
