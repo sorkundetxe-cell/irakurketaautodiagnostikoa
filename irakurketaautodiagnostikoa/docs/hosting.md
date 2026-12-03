@@ -19,7 +19,15 @@ Aukera ohikoak: PostgreSQL kudeatua (adib. Neon, Supabase, Scaleway, OVHcloud…
 | `APP_URL` | `https://irakurketa.zure-domeinua.eus` (gonbidapen-estekak sortzeko) |
 | `NODE_ENV` | `production` |
 
-## 3. Lehen aldiz
+## 3. Hosting doakoetan (terminalik gabe)
+Hosting-aren konfigurazioan:
+- **Root Directory**: `irakurketaautodiagnostikoa` (kodea azpikarpetan badago)
+- **Build Command**: `npm run build:deploy` → migrazioak aplikatu eta gero eraiki
+- Ingurune-aldagaiak: `DATABASE_URL`, `APP_URL`, eta **lehen aldiz bakarrik** `ADMIN_EMAIL`, `ADMIN_PASSWORD` (≥10 karaktere), `ADMIN_NAME`.
+
+Lehen argitalpenaren ondoren administratzailea sortuta egongo da: **kendu `ADMIN_PASSWORD`** aldagaietatik eta sartu aplikazioan.
+
+## 3b. Lehen aldiz (terminala baduzu)
 ```bash
 npm ci
 npm run db:migrate
