@@ -9,6 +9,7 @@ import { testImportSchema } from "@/lib/testImport";
 import { insertTest } from "@/lib/testStore";
 import { createInvitationLink } from "@/lib/invitations";
 import { parseSchoolList } from "@/lib/schoolImport";
+import { createDemoSchool, type DemoCredentials } from "@/lib/demo";
 import type { FormState } from "../login/actions";
 
 export async function setSchoolStatus(form: FormData) {
@@ -95,4 +96,18 @@ export async function newDirectorLink(
   const link = await createInvitationLink({ schoolId, role: "DIRECTOR", email: null, createdById: admin.id, days: DIRECTOR_LINK_DAYS });
   await audit({ kind: "staff", id: admin.id }, schoolId, "invitation.director.created");
   return { ok: "Esteka sortuta", data: link };
+}
+
+/** Ikastetxe fiktizio bat sortu datuekin, plataforma rol guztietatik probatzeko. */
+export async function createDemo(
+  _: { error?: string; ok?: string; data?: DemoCredentials } | undefined,
+): Promise<{ error?: string; ok?: string; data?: DemoCredentials }> {
+  const admin = await requireStaff(["ADMIN"]);
+  try {
+    const data = await createDemoSchool(admin.id);
+    revalidatePath("/admin");
+    return { ok: `${data.schoolName} sortuta.`, data };
+  } catch (e) {
+    return { error: e instanceof Error ? e.message : "Errorea demo-ikastetxea sortzean." };
+  }
 }

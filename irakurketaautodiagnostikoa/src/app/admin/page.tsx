@@ -3,6 +3,10 @@ import { db, schema } from "@/db";
 import { SCHOOL_TYPE_LABEL } from "@/lib/labels";
 import { setSchoolStatus } from "./actions";
 import { BulkSchoolsForm, DirectorLinkButton } from "./BulkSchools";
+import { DemoSchool } from "./DemoSchool";
+
+// Demo-ikastetxea sortzeak segundo batzuk behar ditu
+export const maxDuration = 60;
 
 const STATUS = { PENDING: "Zain", ACTIVE: "Aktiboa", SUSPENDED: "Etenda" } as const;
 const OWNERSHIP = { PUBLIKOA: "Publikoa", ITUNPEKOA: "Itunpekoa", PRIBATUA: "Pribatua" } as const;
@@ -19,6 +23,15 @@ export default async function AdminHome() {
           {pending.length} alta-eskaera onartzeko zain. Onartu aurretik, egiaztatu ikastetxearen kodea eta eskatzailearen helbidea instituzionala dela.
         </p>
       )}
+
+      <section className="card space-y-3">
+        <h2 className="h2">Demo-ikastetxea (probatzeko)</h2>
+        <p className="muted">
+          Ikastetxe fiktizio bat sortzen du datuekin: bi ikasturte (DBH1A → DBH2A), 16 ikasle, hasierako eta ondorengo probak, zuzentzeko zain
+          dauden probak, esku-hartze bat eta proba-saio bat irekita. Zuzendaritza, irakasle eta ikasle gisa sartzeko sarbideak emango dizkizu.
+        </p>
+        <DemoSchool />
+      </section>
 
       <section className="card space-y-3">
         <h2 className="h2">Ikastetxeak multzoka sortu</h2>
