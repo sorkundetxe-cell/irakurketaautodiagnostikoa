@@ -12,7 +12,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
     { href: "/irakasle/esku-hartzeak", label: "Esku-hartzeak" },
     { href: "/irakasle/txostenak", label: "Txostenak" },
   ];
-  if (u.role === "DIRECTOR") links.push({ href: "/irakasle/ikastetxea", label: "Ikastetxea" });
+  if (u.role === "DIRECTOR") links.push({ href: "/irakasle/galderak", label: "Galderak" }, { href: "/irakasle/ikastetxea", label: "Ikastetxea" });
   links.push({ href: "/laguntza", label: "Laguntza" });
   return (
     <>

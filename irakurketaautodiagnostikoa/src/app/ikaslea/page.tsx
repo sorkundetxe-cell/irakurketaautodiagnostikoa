@@ -16,7 +16,8 @@ export default async function Page() {
         orderBy: (s, { desc }) => [desc(s.openedAt)],
       })
     : [];
-  const history = await studentHistory(st.id);
+  const showResults = st.school.showStudentResults;
+  const history = showResults ? await studentHistory(st.id) : [];
   const graded = history.filter((h) => h.status === "GRADED");
   const waiting = history.filter((h) => h.status === "SUBMITTED");
   const latest = graded[graded.length - 1];
@@ -60,6 +61,7 @@ export default async function Page() {
         )}
       </section>
 
+      {showResults && (
       <section className="card space-y-3">
         <h2 className="h2">Nire emaitzak</h2>
         {latest ? (
@@ -82,6 +84,7 @@ export default async function Page() {
           </details>
         )}
       </section>
+      )}
     </>
   );
 }

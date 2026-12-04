@@ -28,7 +28,7 @@ export function LevelLegend() {
     <p className="muted">
       Mailak: <span className="font-medium text-rose-700">Hasierakoa</span> (&lt;40) ·{" "}
       <span className="font-medium text-amber-700">Garatzen</span> (40-59) · <span className="font-medium text-sky-700">Lortua</span> (60-79) ·{" "}
-      <span className="font-medium text-emerald-700">Aurreratua</span> (≥80). Errefortzua: &lt;{SUPPORT_THRESHOLD}%.
+      <span className="font-medium text-emerald-700">Bikaina</span> (≥80). Errefortzua: &lt;{SUPPORT_THRESHOLD}%.
     </p>
   );
 }
@@ -90,4 +90,14 @@ export function TrendChart({ points }: { points: { label: string; value: number 
 
 export function Empty({ children }: { children: React.ReactNode }) {
   return <div className="rounded-lg border border-dashed border-stone-300 p-6 text-center text-sm text-stone-500">{children}</div>;
+}
+
+/** Ikaslearen identifikazioa: ikastetxeak jarritako etiketa (badago) eta kode iraunkorra. */
+export function StudentName({ code, label, small = false }: { code: string; label?: string | null; small?: boolean }) {
+  if (!label) return <span className="font-mono">{code}</span>;
+  return (
+    <span className="whitespace-nowrap">
+      <b className="font-semibold">{label}</b> <span className={`font-mono text-stone-500 ${small ? "text-[10px]" : "text-xs"}`}>{code}</span>
+    </span>
+  );
 }

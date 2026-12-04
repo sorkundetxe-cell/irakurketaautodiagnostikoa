@@ -18,6 +18,7 @@ export function CredentialsForm({
   label,
   schoolName,
   groupLabel,
+  pinsStored = false,
 }: {
   action: (s: State, f: FormData) => Promise<State>;
   hidden: Record<string, string>;
@@ -25,6 +26,7 @@ export function CredentialsForm({
   label: string;
   schoolName: string;
   groupLabel?: string;
+  pinsStored?: boolean;
 }) {
   const [state, formAction] = useFormState(action, undefined);
   const creds = state?.data ?? [];
@@ -44,7 +46,9 @@ export function CredentialsForm({
       {creds.length > 0 && (
         <div className="space-y-3 rounded-xl border-2 border-amber-300 bg-amber-50 p-4">
           <p className="text-sm font-semibold text-amber-900 no-print">
-            ⚠️ PINak orain bakarrik ikusten dira. Inprimatu txartelak edo idatzi kodea eta PINa ikastetxeko zerrenda pribatuan (ikaslearen izenarekin). Plataformak ez du izenik gordetzen.
+            {pinsStored
+              ? "Inprimatu txartelak. Zuzendaritzak geroago ere ikus ditzake PINak («Kodeak eta etiketak» orrian). Plataformak ez du izenik gordetzen."
+              : "⚠️ PINak orain bakarrik ikusten dira. Inprimatu txartelak edo idatzi kodea eta PINa ikastetxeko zerrenda pribatuan (ikaslearen izenarekin). Plataformak ez du izenik gordetzen."}
           </p>
           <button type="button" className="btn-secondary no-print" onClick={() => window.print()}>Inprimatu txartelak</button>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

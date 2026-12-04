@@ -25,6 +25,8 @@ Hosting-aren konfigurazioan:
 - **Build Command**: `npm run build:deploy` → migrazioak aplikatu eta gero eraiki
 - Ingurune-aldagaiak: `DATABASE_URL`, `APP_URL`, eta **lehen aldiz bakarrik** `ADMIN_EMAIL`, `ADMIN_PASSWORD` (≥10 karaktere), `ADMIN_NAME`.
 
+- `PIN_KEY` (aukerakoa, gomendatua): 32 karaktereko ausazko testua. Ikasleen PINak zifratuta gordetzen ditu, zuzendaritzak ikusi ahal izateko. **Ez aldatu behin jarrita**: aldatuz gero, gordetako PINak ezin izango dira irakurri (ikasleek PIN zaharrarekin sartzen jarraituko dute, baina zuzendaritzak berriak sortu beharko ditu ikusteko).
+
 Lehen argitalpenaren ondoren administratzailea sortuta egongo da: **kendu `ADMIN_PASSWORD`** aldagaietatik eta sartu aplikazioan.
 
 ## 3b. Lehen aldiz (terminala baduzu)

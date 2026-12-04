@@ -84,7 +84,7 @@ export default async function Page({ searchParams }: { searchParams: { ikasturte
                     const needs = last !== null && last < SUPPORT_THRESHOLD;
                     return (
                       <label key={s.studentId} className={`flex items-center gap-1 rounded-lg border px-2 py-1 font-mono text-xs ${needs ? "border-rose-300 bg-rose-50" : "border-stone-300"}`}>
-                        <input type="checkbox" name="studentIds" value={s.studentId} defaultChecked={needs} /> {s.code}{last !== null ? ` (${last}%)` : ""}
+                        <input type="checkbox" name="studentIds" value={s.studentId} defaultChecked={needs} /> {s.label ? `${s.label} · ${s.code}` : s.code}{last !== null ? ` (${last}%)` : ""}
                       </label>
                     );
                   })}
@@ -109,7 +109,7 @@ export default async function Page({ searchParams }: { searchParams: { ikasturte
                   <td>{iv.strategy}{iv.sessionCount ? <div className="muted">{iv.sessionCount} saio</div> : null}</td>
                   <td>{iv.dimension ? DIMENSION_LABEL[iv.dimension] : "—"}</td>
                   <td>{MODE_LABEL[iv.mode]}</td>
-                  <td className="font-mono text-xs">{iv.students.map((s) => s.student.code).join(", ")}</td>
+                  <td className="font-mono text-xs">{iv.students.map((s) => s.student.label ?? s.student.code).join(", ")}</td>
                   <td>{iv.createdBy.name}</td>
                 </tr>
               ))}

@@ -1,3 +1,4 @@
+import { byStudent as byStudentFn } from "@/lib/results";
 import Link from "next/link";
 import { inArray } from "drizzle-orm";
 import { db, schema } from "@/db";
@@ -54,10 +55,10 @@ export default async function Page({ searchParams }: { searchParams: { ikasturte
               <summary className="cursor-pointer text-sm font-medium">Ikasleen txostenak ({g.enrollments.length})</summary>
               <div className="mt-2 flex flex-wrap gap-2">
                 {g.enrollments
-                  .sort((a, b) => a.student.code.localeCompare(b.student.code))
+                  .sort((a, b) => byStudentFn(a.student, b.student))
                   .map((e) => (
                     <Link key={e.id} className="rounded-lg border border-stone-300 px-2 py-1 font-mono text-xs hover:bg-stone-100" href={`/irakasle/txostenak/ikaslea/${e.studentId}`}>
-                      {e.student.code}
+                      {e.student.label ? <><b className="font-sans">{e.student.label}</b> </> : null}{e.student.code}
                     </Link>
                   ))}
               </div>

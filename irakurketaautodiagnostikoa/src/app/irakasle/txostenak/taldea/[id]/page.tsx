@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { PrintButton } from "@/components/PrintButton";
-import { LevelBadge, LevelLegend, ScoreBars } from "@/components/ui";
+import { LevelBadge, LevelLegend, ScoreBars, StudentName } from "@/components/ui";
 import { assertGroupAccess } from "@/lib/access";
 import { audit, requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, DIMENSIONS, groupName, type Dimension } from "@/lib/labels";
@@ -46,7 +46,7 @@ export default async function Page({ params }: { params: { id: string } }) {
         <ul className="list-disc space-y-1 pl-6 text-sm">
           <li>Emaitza orokorra: hasieran <b>{overallScore(avgI) ?? "—"}%</b>{overallScore(avgP) !== null && <> → ondoren <b>{overallScore(avgP)}%</b></>}.</li>
           <li>Mailen banaketa: {distribution.map((d) => `${d.label} ${d.n}`).join(" · ")}.</li>
-          <li>Errefortzua behar dute (&lt;{SUPPORT_THRESHOLD}%): <b>{support.length}</b> ikasle{support.length ? `: ${support.map((s) => s.code).join(", ")}` : ""}.</li>
+          <li>Errefortzua behar dute (&lt;{SUPPORT_THRESHOLD}%): <b>{support.length}</b> ikasle{support.length ? `: ${support.map((s) => s.label ?? s.code).join(", ")}` : ""}.</li>
           {withBoth.length > 0 && <li>Bi probak egin dituztenen artean, <b>{improved}/{withBoth.length}</b> ikaslek hobera egin dute.</li>}
         </ul>
       </section>
@@ -60,7 +60,7 @@ export default async function Page({ params }: { params: { id: string } }) {
           <tbody>
             {rows.map((r) => (
               <tr key={r.studentId}>
-                <td className="font-mono">{r.code}</td>
+                <td><StudentName code={r.code} label={r.label} small /></td>
                 {dims.map((d) => (
                   <td key={d} className="whitespace-nowrap text-center"><LevelBadge score={r.initial[d]} />{r.post[d] !== undefined && <> → <LevelBadge score={r.post[d]} /></>}</td>
                 ))}

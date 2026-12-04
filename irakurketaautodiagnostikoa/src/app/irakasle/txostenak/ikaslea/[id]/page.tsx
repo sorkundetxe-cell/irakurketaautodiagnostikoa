@@ -4,6 +4,7 @@ import { PrintButton } from "@/components/PrintButton";
 import { StudentReport } from "@/components/StudentReport";
 import { assertStudentAccess } from "@/lib/access";
 import { audit, requireSchoolStaff } from "@/lib/auth";
+import { StudentName } from "@/components/ui";
 
 export default async function Page({ params }: { params: { id: string } }) {
   const u = await requireSchoolStaff();
@@ -16,7 +17,7 @@ export default async function Page({ params }: { params: { id: string } }) {
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="muted">{u.school.name}</p>
-          <h1 className="h1">Ikaslearen txostena · <span className="font-mono">{st.code}</span></h1>
+          <h1 className="h1">Ikaslearen txostena · <StudentName code={st.code} label={st.label} /></h1>
           <p className="muted">Sortze-data: {new Date().toLocaleDateString("eu-ES")}</p>
         </div>
         <PrintButton />

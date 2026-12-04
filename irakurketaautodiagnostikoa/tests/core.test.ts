@@ -46,7 +46,7 @@ describe("puntuazioa", () => {
     expect(levelFor(39)?.key).toBe("HASIERAKOA");
     expect(levelFor(40)?.key).toBe("GARATZEN");
     expect(levelFor(60)?.key).toBe("LORTUA");
-    expect(levelFor(80)?.key).toBe("AURRERATUA");
+    expect(levelFor(80)?.key).toBe("BIKAINA");
     expect(levelFor(null)).toBeNull();
   });
 });

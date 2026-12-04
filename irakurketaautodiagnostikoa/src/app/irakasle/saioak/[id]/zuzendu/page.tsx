@@ -1,3 +1,4 @@
+import { byStudent as byStudentFn } from "@/lib/results";
 import Link from "next/link";
 import { and, eq } from "drizzle-orm";
 import { notFound } from "next/navigation";
@@ -8,6 +9,7 @@ import { formForSession } from "@/lib/attempts";
 import { requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, DIMENSION_HELP } from "@/lib/labels";
 import { saveGrades } from "../../../actions";
+import { StudentName } from "@/components/ui";
 
 const LEVEL_TITLES: Record<string, string> = { "3": "3 · Osoa", "2": "2 · Partziala", "1": "1 · Minimoa", "0": "0 · Okerra" };
 
@@ -22,12 +24,12 @@ export default async function Page({ params, searchParams }: { params: { id: str
   const idx = openQs.indexOf(q);
   const passage = f.form.passages.find((p) => p.id === q.passageId);
   const rows = await db
-    .select({ answer: schema.answers, code: schema.students.code, status: schema.attempts.status })
+    .select({ answer: schema.answers, code: schema.students.code, label: schema.students.label, status: schema.attempts.status })
     .from(schema.answers)
     .innerJoin(schema.attempts, eq(schema.attempts.id, schema.answers.attemptId))
     .innerJoin(schema.students, eq(schema.students.id, schema.attempts.studentId))
     .where(and(eq(schema.attempts.sessionId, f.session.id), eq(schema.answers.questionId, q.id)));
-  const toGrade = rows.filter((r) => r.status !== "IN_PROGRESS").sort((a, b) => a.code.localeCompare(b.code));
+  const toGrade = rows.filter((r) => r.status !== "IN_PROGRESS").sort(byStudentFn);
   const next = openQs[idx + 1];
 
   return (
@@ -64,11 +66,11 @@ export default async function Page({ params, searchParams }: { params: { id: str
         <ActionForm action={saveGrades} submitLabel="Gorde zuzenketak" resetOnOk={false} className="space-y-3">
           <input type="hidden" name="sessionId" value={f.session.id} />
           {toGrade.length === 0 && <p className="muted">Oraindik ez dago bidalitako erantzunik.</p>}
-          {toGrade.map(({ answer: a, code }) => (
+          {toGrade.map(({ answer: a, code, label }) => (
             <div key={a.id} className="card space-y-2">
               <input type="hidden" name="answerId" value={a.id} />
               <div className="flex items-center justify-between">
-                <span className="font-mono text-sm">{code}</span>
+                <span className="text-sm"><StudentName code={code} label={label} /></span>
                 {a.teacherScore !== null && <span className="text-xs text-emerald-700">Zuzenduta: {a.teacherScore}</span>}
               </div>
               <p className="reading-text whitespace-pre-line rounded-lg bg-stone-50 p-3">{a.text?.trim() || <i className="text-stone-400">(hutsik — 0 automatikoki)</i>}</p>

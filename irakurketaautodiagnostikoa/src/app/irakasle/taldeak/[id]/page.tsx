@@ -3,7 +3,8 @@ import { and, eq, isNull } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { ActionForm } from "@/components/ActionForm";
 import { CredentialsForm } from "@/components/CredentialsForm";
-import { Empty, LevelBadge, LevelLegend } from "@/components/ui";
+import { Empty, LevelBadge, LevelLegend, StudentName } from "@/components/ui";
+import { pinKeyConfigured } from "@/lib/pinCrypto";
 import { assertGroupAccess } from "@/lib/access";
 import { requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, groupName, type Dimension } from "@/lib/labels";
@@ -46,6 +47,7 @@ export default async function Page({ params }: { params: { id: string } }) {
           <h1 className="h1">{name} <span className="text-base font-normal text-stone-500">· {yearLabel(g.schoolYear.startYear)}</span></h1>
         </div>
         <div className="flex gap-2 no-print">
+          <Link className="btn-secondary" href={`/irakasle/taldeak/${g.id}/kodeak`}>Kodeak eta etiketak{u.role === "DIRECTOR" ? " · PINak" : ""}</Link>
           <Link className="btn-secondary" href={`/irakasle/txostenak/taldea/${g.id}`}>Gelako txostena</Link>
           <a className="btn-secondary" href={`/api/esportatu?taldea=${g.id}`}>CSV</a>
         </div>
@@ -74,8 +76,8 @@ export default async function Page({ params }: { params: { id: string } }) {
                   const needs = last !== null && last < SUPPORT_THRESHOLD;
                   return (
                     <tr key={r.studentId} className={needs ? "bg-rose-50/60" : ""}>
-                      <td className="whitespace-nowrap font-mono">
-                        <Link className="link" href={`/irakasle/ikasleak/${r.studentId}`}>{r.code}</Link>
+                      <td className="whitespace-nowrap">
+                        <Link className="link" href={`/irakasle/ikasleak/${r.studentId}`}><StudentName code={r.code} label={r.label} /></Link>
                         {!r.active && <span className="ml-1 text-xs text-stone-400">(joanda)</span>}
                       </td>
                       {dims.map((d) => (
@@ -111,7 +113,8 @@ export default async function Page({ params }: { params: { id: string } }) {
       <section className="card space-y-4">
         <h2 className="h2">Ikasleak gehitu</h2>
         <p className="muted">Ikasle berri bakoitzak kode iraunkor bat jasotzen du (LH1etik DBH4ra bera) eta 6 digituko PIN bat.</p>
-        <CredentialsForm action={addStudents} hidden={{ groupId: g.id }} withCount label="Sortu ikasle berriak" schoolName={u.school.name} groupLabel={name} />
+        <CredentialsForm action={addStudents} hidden={{ groupId: g.id }} withCount label="Sortu ikasle berriak" schoolName={u.school.name} groupLabel={name} pinsStored={pinKeyConfigured()} />
+        <p className="muted">Sortu ondoren, <Link className="link" href={`/irakasle/taldeak/${g.id}/kodeak`}>Kodeak eta etiketak</Link> orrian ikasle bakoitzari etiketa bat jar diezaiokezu (adib. inizialak: J.H.U.), irakasleek errazago identifikatzeko.</p>
         <hr className="border-stone-200" />
         <ActionForm action={enrollExisting} submitLabel="Matrikulatu" className="flex flex-wrap items-end gap-3">
           <input type="hidden" name="groupId" value={g.id} />

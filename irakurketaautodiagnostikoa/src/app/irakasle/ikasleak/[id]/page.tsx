@@ -19,7 +19,7 @@ export default async function Page({ params }: { params: { id: string } }) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <p className="muted">Ikaslearen fitxa</p>
-          <h1 className="h1 font-mono">{st.code}</h1>
+          <h1 className="h1">{st.label ? <>{st.label} <span className="font-mono text-base text-stone-500">{st.code}</span></> : <span className="font-mono">{st.code}</span>}</h1>
           {!st.active && <p className="alert-info mt-2">Ikasle hau ikastetxetik joan da{st.leftAt ? ` (${st.leftAt.toLocaleDateString("eu-ES")})` : ""}. Datuak gordeta daude.</p>}
         </div>
         <Link className="btn-secondary no-print" href={`/irakasle/txostenak/ikaslea/${st.id}`}>Txostena (inprimatu / PDF)</Link>

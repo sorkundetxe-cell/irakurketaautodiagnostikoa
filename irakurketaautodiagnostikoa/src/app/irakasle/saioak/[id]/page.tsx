@@ -1,8 +1,9 @@
+import { byStudent as byStudentFn } from "@/lib/results";
 import Link from "next/link";
 import { eq } from "drizzle-orm";
 import { notFound } from "next/navigation";
 import { db, schema } from "@/db";
-import { LevelBadge } from "@/components/ui";
+import { LevelBadge, StudentName } from "@/components/ui";
 import { assertGroupAccess } from "@/lib/access";
 import { formForSession } from "@/lib/attempts";
 import { requireSchoolStaff } from "@/lib/auth";
@@ -65,12 +66,12 @@ export default async function Page({ params }: { params: { id: string } }) {
           <tbody>
             {s.group.enrollments
               .filter((e) => e.student.active)
-              .sort((a, b) => a.student.code.localeCompare(b.student.code))
+              .sort((a, b) => byStudentFn(a.student, b.student))
               .map((e) => {
                 const a = byStudent.get(e.studentId);
                 return (
                   <tr key={e.id}>
-                    <td className="font-mono">{e.student.code}</td>
+                    <td><StudentName code={e.student.code} label={e.student.label} /></td>
                     <td>{a ? STATUS_LABEL[a.status] : <span className="text-stone-400">Hasi gabe</span>}</td>
                     <td>{a && a.status === "GRADED" ? <LevelBadge score={overallScore(scores.get(a.id) ?? {})} /> : "—"}</td>
                     <td>

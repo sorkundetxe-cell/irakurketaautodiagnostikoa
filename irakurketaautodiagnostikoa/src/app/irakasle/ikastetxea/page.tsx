@@ -5,7 +5,7 @@ import { InviteForm } from "@/components/InviteForm";
 import { requireSchoolStaff } from "@/lib/auth";
 import { ROLE_LABEL, SCHOOL_TYPE_LABEL } from "@/lib/labels";
 import { currentStartYear, listSchoolYears, yearLabel } from "@/lib/schoolYear";
-import { createInvitation, createSchoolYear, setStaffActive } from "../actions";
+import { createInvitation, createSchoolYear, setShowStudentResults, setStaffActive } from "../actions";
 
 export default async function Page() {
   const u = await requireSchoolStaff(["DIRECTOR"]);
@@ -25,6 +25,8 @@ export default async function Page() {
   });
   const names = new Map(staff.map((s) => [s.id, s.name]));
 
+  const schoolRow = await db.query.schools.findFirst({ where: eq(schema.schools.id, u.schoolId) });
+  const showResults = schoolRow?.showStudentResults ?? false;
   return (
     <>
       <div>
@@ -50,6 +52,22 @@ export default async function Page() {
             </form>
           ))}
         </div>
+      </section>
+
+      <section className="card space-y-3">
+        <h2 className="h2">Ikasleek beren emaitzak ikustea</h2>
+        <p className="muted">
+          Aktibatuta badago, ikasleek beren emaitzak (ulermen mota bakoitzeko ehunekoa eta maila) ikusten dituzte plataforman sartzen direnean, irakasleak zuzendu
+          ondoren. Desaktibatuta, proba egin eta bidali bakarrik egiten dute; emaitzak irakasleek eta zuzendaritzak ikusten dituzte, eta irakasleak eman
+          diezaieke feedbacka gelan.
+        </p>
+        <form action={setShowStudentResults} className="flex flex-wrap items-center gap-3">
+          <span className={`rounded-full px-3 py-1 text-sm font-semibold ${showResults ? "bg-emerald-100 text-emerald-800" : "bg-stone-100 text-stone-700"}`}>
+            {showResults ? "Aktibatuta: ikasleek emaitzak ikusten dituzte" : "Desaktibatuta: ikasleek ez dituzte emaitzak ikusten"}
+          </span>
+          <input type="hidden" name="show" value={showResults ? "0" : "1"} />
+          <button className="btn-secondary">{showResults ? "Desaktibatu" : "Aktibatu"}</button>
+        </form>
       </section>
 
       <section className="card flex flex-wrap items-center justify-between gap-3">

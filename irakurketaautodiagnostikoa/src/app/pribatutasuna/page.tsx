@@ -15,7 +15,7 @@ export default function Page() {
       <section className="space-y-2">
         <h2 className="h2">Zer datu gordetzen dira</h2>
         <ul className="list-disc space-y-1 pl-6 text-sm">
-          <li><b>Ikasleak:</b> kode pseudonimo bat (ez izen-abizenik), PINaren hash bat, ikasturte bakoitzeko maila eta taldea, proben erantzunak eta emaitzak, eta esku-hartzeen erregistroa.</li>
+          <li><b>Ikasleak:</b> kode pseudonimo bat (ez izen-abizenik), PINaren hash bat eta PINa zifratuta (zuzendaritzak txartelak berriz inprimatzeko), ikastetxeak aukeran jarritako etiketa labur bat (adib. inizialak), ikasturte bakoitzeko maila eta taldea, proben erantzunak eta emaitzak, eta esku-hartzeen erregistroa.</li>
           <li><b>Irakasleak eta zuzendaritza:</b> izena, helbide elektronikoa, pasahitzaren hash bat eta rola.</li>
           <li><b>Erregistro teknikoak:</b> saio-hasierak eta datuen kontsulta/deskargak (auditoria), segurtasunerako.</li>
         </ul>

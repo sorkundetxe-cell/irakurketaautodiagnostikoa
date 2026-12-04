@@ -11,10 +11,10 @@ export const DIMENSIONS = [
 export type Dimension = (typeof DIMENSIONS)[number];
 
 export const DIMENSION_LABEL: Record<Dimension, string> = {
-  LITERALA: "Literala",
-  GLOBALA: "Globala",
-  INFERENTZIALA: "Inferentziala",
-  KRITIKOA: "Kritikoa",
+  LITERALA: "Informazioa hautatzea",
+  GLOBALA: "Osotasuna ulertzea",
+  INFERENTZIALA: "Ondorioztatzea",
+  KRITIKOA: "Kritikoki baloratzea",
   FONETIKA: "Fonetika",
   FONOLOGIA: "Fonologia",
   IZENDAPENA: "Izendapena",
@@ -24,8 +24,8 @@ export const DIMENSION_LABEL: Record<Dimension, string> = {
 /** Ikasleentzako azalpen laburrak (8-16 urte). */
 export const DIMENSION_HELP: Record<Dimension, string> = {
   LITERALA: "Testuan esaten dena aurkitzea",
-  GLOBALA: "Testuaren ideia nagusia ulertzea",
-  INFERENTZIALA: "Esaten ez dena ondorioztatzea",
+  GLOBALA: "Testuaren ideia nagusia eta osotasuna ulertzea",
+  INFERENTZIALA: "Esaten ez dena ondorioztatzea (inferentziak)",
   KRITIKOA: "Testuari buruz iritzia ematea eta arrazoitzea",
   FONETIKA: "Hotsak eta letrak lotzea",
   FONOLOGIA: "Hitzen hotsak bereiztea",

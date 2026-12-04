@@ -1,5 +1,6 @@
 "use server";
 
+import { encryptPin } from "@/lib/pinCrypto";
 import { and, eq, inArray, isNull } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
@@ -96,7 +97,11 @@ export async function addStudents(_: ActionState<NewCredential[]>, form: FormDat
       const pinHash = await hashSecret(pin);
       for (let tries = 0; tries < 5; tries++) {
         const code = studentCode(u.school.code);
-        const [st] = await tx.insert(schema.students).values({ schoolId: u.schoolId, code, pinHash }).onConflictDoNothing().returning();
+        const [st] = await tx
+          .insert(schema.students)
+          .values({ schoolId: u.schoolId, code, pinHash, pinEnc: encryptPin(pin) })
+          .onConflictDoNothing()
+          .returning();
         if (st) {
           await tx.insert(schema.enrollments).values({ studentId: st.id, groupId, schoolYearId: group.schoolYearId });
           created.push({ code, pin });
@@ -143,7 +148,7 @@ export async function resetPin(_: ActionState<NewCredential[]>, form: FormData):
   const studentId = String(form.get("studentId"));
   if (!(await canAccessStudent(u, studentId))) return { error: "Ez dago baimenik." };
   const pin = generatePin();
-  const [st] = await db.update(schema.students).set({ pinHash: await hashSecret(pin) }).where(eq(schema.students.id, studentId)).returning();
+  const [st] = await db.update(schema.students).set({ pinHash: await hashSecret(pin), pinEnc: encryptPin(pin) }).where(eq(schema.students.id, studentId)).returning();
   await db.delete(schema.sessions).where(eq(schema.sessions.studentId, studentId));
   await audit({ kind: "staff", id: u.id }, u.schoolId, "student.pin.reset", studentId);
   return { ok: "PIN berria sortuta.", data: [{ code: st.code, pin }] };
@@ -409,4 +414,64 @@ export async function promoteGroup(_: ActionState, form: FormData): Promise<Acti
   await audit({ kind: "staff", id: u.id }, u.schoolId, "group.promoted", fromGroupId, { moved, left, skipped });
   revalidatePath("/irakasle", "layout");
   return { ok: `${moved} ikasle ikasturte berrira pasatuta, ${left} ikastetxetik joanda, ${skipped} lehendik matrikulatuta.` };
+}
+
+const LABEL_MAX = 20;
+
+/** Taldeko ikasleen etiketak gorde (adib. inizialak). Irakasleek eta zuzendaritzak. */
+export async function saveLabels(_: ActionState, form: FormData): Promise<ActionState> {
+  const u = await requireSchoolStaff();
+  const groupId = String(form.get("groupId"));
+  if (!(await canAccessGroup(u, groupId))) return { error: "Ez dago baimenik." };
+  const enr = await db.query.enrollments.findMany({ where: eq(schema.enrollments.groupId, groupId) });
+  const allowed = new Set(enr.map((e) => e.studentId));
+  let changed = 0;
+  for (const [k, v] of form.entries()) {
+    if (!k.startsWith("label_")) continue;
+    const studentId = k.slice(6);
+    if (!allowed.has(studentId)) continue;
+    const label = String(v).trim().replace(/\s+/g, " ").slice(0, LABEL_MAX) || null;
+    const res = await db
+      .update(schema.students)
+      .set({ label })
+      .where(and(eq(schema.students.id, studentId), eq(schema.students.schoolId, u.schoolId)))
+      .returning({ id: schema.students.id });
+    changed += res.length;
+  }
+  await audit({ kind: "staff", id: u.id }, u.schoolId, "students.labels", groupId, { count: changed });
+  revalidatePath(`/irakasle/taldeak/${groupId}`);
+  revalidatePath(`/irakasle/taldeak/${groupId}/kodeak`);
+  return { ok: "Etiketak gordeta." };
+}
+
+/** Zuzendaritza: PIN berriak sortu taldeko ikasleentzat (gordeta ez daudenentzat, edo guztientzat). */
+export async function regenerateGroupPins(_: ActionState, form: FormData): Promise<ActionState> {
+  const u = await directorOnly();
+  const groupId = String(form.get("groupId"));
+  const all = form.get("scope") === "all";
+  if (!(await canAccessGroup(u, groupId))) return { error: "Ez dago baimenik." };
+  if (!encryptPin("000000")) return { error: "PINak gordetzeko PIN_KEY konfiguratu behar da zerbitzarian." };
+  const enr = await db
+    .select({ id: schema.students.id, pinEnc: schema.students.pinEnc })
+    .from(schema.enrollments)
+    .innerJoin(schema.students, eq(schema.students.id, schema.enrollments.studentId))
+    .where(and(eq(schema.enrollments.groupId, groupId), eq(schema.students.schoolId, u.schoolId), isNull(schema.students.deletedAt)));
+  const targets = enr.filter((s) => all || !s.pinEnc);
+  for (const s of targets) {
+    const pin = generatePin();
+    await db.update(schema.students).set({ pinHash: await hashSecret(pin), pinEnc: encryptPin(pin) }).where(eq(schema.students.id, s.id));
+    await db.delete(schema.sessions).where(eq(schema.sessions.studentId, s.id));
+  }
+  await audit({ kind: "staff", id: u.id }, u.schoolId, "students.pins.regenerated", groupId, { count: targets.length, all });
+  revalidatePath(`/irakasle/taldeak/${groupId}/kodeak`);
+  return { ok: `${targets.length} PIN berri sortuta.` };
+}
+
+/** Zuzendaritza: ikasleek beren emaitzak ikusten dituzten ala ez. */
+export async function setShowStudentResults(form: FormData) {
+  const u = await directorOnly();
+  const show = form.get("show") === "1";
+  await db.update(schema.schools).set({ showStudentResults: show }).where(eq(schema.schools.id, u.schoolId));
+  await audit({ kind: "staff", id: u.id }, u.schoolId, "school.showStudentResults", u.schoolId, { show });
+  revalidatePath("/irakasle/ikastetxea");
 }

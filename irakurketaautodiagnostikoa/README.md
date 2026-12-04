@@ -16,7 +16,7 @@ Euskal Herriko ikastetxeentzako tresna: ikasleen **irakurketa-ulermena** ebaluat
 - **Ez da izen-abizenik gordetzen.** Kodearen eta ikaslearen arteko lotura ikastetxeak gordetzen du, plataformatik kanpo.
 - **Ikasturteak automatikoak**: uneko ikasturtea irailaren 1ean aldatzen da. Aurrekoak irakurtzeko daude; zuzendaritzak aurreko edo hurrengo ikasturteak sor ditzake.
 - **A/B bertsio baliokideak**: hasierako proban A, esku-hartzearen ondorengoan B (galderak gogoratzeagatiko “hobekuntza” saihesteko).
-- **Eskala komuna**: Hasierakoa (<40) · Garatzen (40-59) · Lortua (60-79) · Aurreratua (≥80); errefortzua <50%.
+- **Eskala komuna**: Hasierakoa (<40) · Garatzen (40-59) · Lortua (60-79) · Bikaina (≥80); errefortzua <50%.
 - **Ortografia bereizita**: idatzizko erantzunetan ez du ulermen-notan eraginik (“idazmen-oharra” aparte).
 - **Datuak ez dira galtzen**: ezabatze bigunak, migrazio ez-suntsitzaileak (CI-k egiaztatzen du), babeskopia-scripta.
 - **Baimenak zerbitzarian**: `schoolId` ez da inoiz eskaeratik hartzen. Ikus [docs/segurtasuna.md](docs/segurtasuna.md).

@@ -25,11 +25,13 @@ body { @apply bg-stone-50 text-stone-900 antialiased; }
 }
 
 /* Irisgarritasuna: letra handia eta irakurterraza */
+.print-only { display: none; }
 .large-text { font-size: 1.2rem; line-height: 1.8; letter-spacing: 0.01em; }
 .reading-text { font-family: "Atkinson Hyperlegible", Verdana, system-ui, sans-serif; line-height: 1.75; }
 
 @media print {
   .no-print { display: none !important; }
+  .print-only { display: grid !important; }
   body { background: white; }
   .card { box-shadow: none; break-inside: avoid; }
   @page { margin: 15mm; }

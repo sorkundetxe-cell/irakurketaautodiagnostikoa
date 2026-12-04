@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { db, schema } from "@/db";
 import { accessibleGroupIds, canAccessGroup } from "@/lib/access";
 import { audit, getCurrentUser } from "@/lib/auth";
-import { DIMENSIONS, groupName } from "@/lib/labels";
+import { DIMENSION_LABEL, DIMENSIONS, groupName } from "@/lib/labels";
 import { scoresForAttempts } from "@/lib/results";
 import { overallScore } from "@/lib/scoring";
 import { listSchoolYears, yearLabel } from "@/lib/schoolYear";
@@ -50,6 +50,7 @@ export async function GET(req: NextRequest) {
           status: schema.attempts.status,
           submittedAt: schema.attempts.submittedAt,
           code: schema.students.code,
+          label: schema.students.label,
           startYear: schema.schoolYears.startYear,
           stage: schema.groups.stage,
           grade: schema.groups.grade,
@@ -69,7 +70,7 @@ export async function GET(req: NextRequest) {
     : [];
   const scores = await scoresForAttempts(rows.map((r) => r.attemptId));
 
-  const header = ["Ikasturtea", "Etapa", "Maila", "Taldea", "Kodea", "Proba", "Fasea", "Bertsioa", "Data", "Egoera", ...DIMENSIONS, "OROKORRA"];
+  const header = ["Ikasturtea", "Etapa", "Maila", "Taldea", "Kodea", "Etiketa", "Proba", "Fasea", "Bertsioa", "Data", "Egoera", ...DIMENSIONS.map((d) => DIMENSION_LABEL[d]), "OROKORRA"];
   const lines = [header.join(",")];
   rows
     .sort((a, b) => a.code.localeCompare(b.code) || (a.submittedAt?.getTime() ?? 0) - (b.submittedAt?.getTime() ?? 0))
@@ -82,6 +83,7 @@ export async function GET(req: NextRequest) {
           r.grade,
           groupName(r),
           r.code,
+          r.label ?? "",
           r.test,
           r.phase === "INITIAL" ? "Hasierakoa" : "Ondorengoa",
           r.version,

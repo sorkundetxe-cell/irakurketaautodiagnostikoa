@@ -58,6 +58,8 @@ export const schools = pgTable("schools", {
   municipality: text("municipality"),
   status: schoolStatus("status").notNull().default("PENDING"),
   privacyText: text("privacy_text"),
+  // Ikasleek beren emaitzak ikusten dituzten ala ez (zuzendaritzak erabakitzen du)
+  showStudentResults: boolean("show_student_results").notNull().default(false),
   createdAt: createdAt(),
   approvedAt: timestamp("approved_at", { withTimezone: true }),
   deletedAt: timestamp("deleted_at", { withTimezone: true }),
@@ -183,6 +185,10 @@ export const students = pgTable(
       .references(() => schools.id),
     code: text("code").notNull().unique(), // iraunkorra: <ikastetxe-kodea>-XXXXX
     pinHash: text("pin_hash").notNull(),
+    // PINa zifratuta (AES-256-GCM, PIN_KEY ingurune-aldagaia): zuzendaritzak txartelak berriz inprimatzeko
+    pinEnc: text("pin_enc"),
+    // Ikastetxeak jarritako etiketa aukerakoa (adib. inizialak). Ez da izen osoa gordetzeko.
+    label: text("label"),
     active: boolean("active").notNull().default(true),
     leftAt: timestamp("left_at", { withTimezone: true }),
     extraTime: boolean("extra_time").notNull().default(false),

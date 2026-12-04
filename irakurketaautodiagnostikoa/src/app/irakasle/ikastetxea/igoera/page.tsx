@@ -1,8 +1,9 @@
+import { byStudent as byStudentFn } from "@/lib/results";
 import Link from "next/link";
 import { and, eq, isNull } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { ActionForm } from "@/components/ActionForm";
-import { Empty } from "@/components/ui";
+import { Empty, StudentName } from "@/components/ui";
 import { requireSchoolStaff } from "@/lib/auth";
 import { groupName } from "@/lib/labels";
 import { currentStartYear, listSchoolYears, yearLabel } from "@/lib/schoolYear";
@@ -54,10 +55,10 @@ export default async function Page({ searchParams }: { searchParams: { nondik?: 
               <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
                 {g.enrollments
                   .filter((e) => e.student.active)
-                  .sort((a, b) => a.student.code.localeCompare(b.student.code))
+                  .sort((a, b) => byStudentFn(a.student, b.student))
                   .map((e) => (
                     <label key={e.id} className="flex items-center justify-between gap-2 rounded-lg border border-stone-200 px-3 py-2 text-sm">
-                      <span className="font-mono">{e.student.code}</span>
+                      <StudentName code={e.student.code} label={e.student.label} />
                       {already.has(e.studentId) ? (
                         <span className="text-xs text-emerald-700">✓ matrikulatuta</span>
                       ) : (

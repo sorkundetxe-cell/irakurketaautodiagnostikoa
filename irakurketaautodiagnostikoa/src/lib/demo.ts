@@ -1,3 +1,4 @@
+import { encryptPin } from "@/lib/pinCrypto";
 import "server-only";
 import bcrypt from "bcryptjs";
 import { and, eq } from "drizzle-orm";
@@ -90,7 +91,7 @@ export async function createDemoSchool(adminId: string): Promise<DemoCredentials
     const pin = generatePin();
     const [st] = await db
       .insert(schema.students)
-      .values({ schoolId: school.id, code: studentCode(code), pinHash: await bcrypt.hash(pin, 10) })
+      .values({ schoolId: school.id, code: studentCode(code), pinHash: await bcrypt.hash(pin, 10), pinEnc: encryptPin(pin) })
       .returning();
     let prevEnr: string | undefined;
     if (withPrev) {

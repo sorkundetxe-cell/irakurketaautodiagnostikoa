@@ -38,7 +38,7 @@ export function overallScore(scores: Partial<Record<Dimension, number>>): number
 
 /** Errendimendu-mailak: mailen artean alderatzeko eskala komuna. */
 export const LEVELS = [
-  { min: 80, key: "AURRERATUA", label: "Aurreratua", color: "bg-emerald-100 text-emerald-800" },
+  { min: 80, key: "BIKAINA", label: "Bikaina", color: "bg-emerald-100 text-emerald-800" },
   { min: 60, key: "LORTUA", label: "Lortua", color: "bg-sky-100 text-sky-800" },
   { min: 40, key: "GARATZEN", label: "Garatzen", color: "bg-amber-100 text-amber-800" },
   { min: 0, key: "HASIERAKOA", label: "Hasierakoa", color: "bg-rose-100 text-rose-800" },

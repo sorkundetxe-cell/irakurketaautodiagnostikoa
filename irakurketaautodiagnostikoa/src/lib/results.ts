@@ -95,6 +95,7 @@ export async function studentHistory(studentId: string, onlyGraded = false): Pro
 export type GroupStudentRow = {
   studentId: string;
   code: string;
+  label: string | null;
   active: boolean;
   initial: Scores;
   post: Scores;
@@ -105,7 +106,13 @@ export type GroupStudentRow = {
 /** Talde baten ikasleak, azken hasierako eta ondorengo emaitzekin (zuzendutakoak bakarrik). */
 export async function groupSummary(groupId: string): Promise<GroupStudentRow[]> {
   const enr = await db
-    .select({ studentId: schema.students.id, code: schema.students.code, active: schema.students.active, enrollmentId: schema.enrollments.id })
+    .select({
+      studentId: schema.students.id,
+      code: schema.students.code,
+      label: schema.students.label,
+      active: schema.students.active,
+      enrollmentId: schema.enrollments.id,
+    })
     .from(schema.enrollments)
     .innerJoin(schema.students, eq(schema.students.id, schema.enrollments.studentId))
     .where(and(eq(schema.enrollments.groupId, groupId), isNull(schema.students.deletedAt)));
@@ -136,6 +143,7 @@ export async function groupSummary(groupId: string): Promise<GroupStudentRow[]> 
       return {
         studentId: e.studentId,
         code: e.code,
+        label: e.label,
         active: e.active,
         initial,
         post,
@@ -143,7 +151,12 @@ export async function groupSummary(groupId: string): Promise<GroupStudentRow[]> 
         postOverall: overallScore(post),
       };
     })
-    .sort((a, b) => a.code.localeCompare(b.code));
+    .sort(byStudent);
+}
+
+/** Etiketaren arabera ordenatu (badago), bestela kodearen arabera. */
+export function byStudent(a: { code: string; label?: string | null }, b: { code: string; label?: string | null }) {
+  return (a.label ?? "\uffff").localeCompare(b.label ?? "\uffff", "eu") || a.code.localeCompare(b.code);
 }
 
 export function averageScores(list: Scores[]): Scores {

@@ -90,7 +90,7 @@ export type StudentCtx = {
   schoolId: string;
   largeText: boolean;
   extraTime: boolean;
-  school: { id: string; code: string; name: string; status: string };
+  school: { id: string; code: string; name: string; status: string; showStudentResults: boolean };
 };
 
 /** Uneko erabiltzailea (eskaera bakoitzeko behin kalkulatua). Datuak beti datu-basetik, ez cookie-tik. */
@@ -132,7 +132,7 @@ export const getCurrentUser = cache(async (): Promise<StaffCtx | StudentCtx | nu
       schoolId: st.schoolId,
       largeText: st.largeText,
       extraTime: st.extraTime,
-      school: { id: st.school.id, code: st.school.code, name: st.school.name, status: st.school.status },
+      school: { id: st.school.id, code: st.school.code, name: st.school.name, status: st.school.status, showStudentResults: st.school.showStudentResults },
     };
   }
   return null;
