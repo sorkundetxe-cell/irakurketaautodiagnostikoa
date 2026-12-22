@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · San Juan de Gaztelugatxe ya no existe · Día internacional de los bosques",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). Preguntas abiertas 0/1.",
+ "stage": "DBH",
+ "grade": 2,
+ "language": "es",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "San Juan de Gaztelugatxe ya no existe",
+     "body": "Fuente original: Ó. B. de Otálora (18 de julio de 2017), El Correo.com. ISEI-IVEI, Evaluación Diagnóstica, 2.º de ESO. Ítems liberados 2026 (junio de 2026).\nLos directores de la séptima temporada de ‘Juego de Tronos’ convierten el emblemático paisaje vasco en algo mágico e irreal.\nEl primer capítulo de la séptima temporada de 'Juego de Tronos' ha mostrado las esperadas imágenes de la costa vasca convertida en un escenario de la batalla de los Siete Reinos. En el rodaje llevado a cabo en octubre del año pasado por el equipo de la HBO ya se adivinaron algunos momentos clave de lo que sería esta nueva entrega, en especial, en las nuevas relaciones entre los protagonistas.\nUn enigma más local era adivinar en qué se iban a convertir la playa de Barrika, San Juan de Gaztelugatxe o el flysch de Zumaia, los tres puntos elegidos por la productora para rodar en el País Vasco. En la primera entrega ya se ha visto qué es capaz de crear la magia digital y cómo los directores de arte y efectos especiales son capaces de dotar de magia y épica unas escaleras de piedra.\nRocadagón, el último refugio de la casa Targaryen, es el lugar elegido para San Juan de Gaztelugatxe. En la producción de la HBO la ermita desaparece y en su lugar surge, gracias a la tecnología digital, un titánico castillo de piedra gris. El único elemento reconocible es la escalera que conduce al templo en la realidad, así como una pequeña parte de la ladera. Los expertos de la productora han vuelto a desplegar su magia para crear un entorno increíble allí donde solo debería haber cielo y gaviotas.\nUno de los momentos más épicos de la nueva entrega de 'Juego de Tronos' es el instante en el que la Madre de los Dragones llega al castillo que en el pasado fue el hogar de su familia y del que fue expulsada mediante el asesinato y la violencia. El regreso a casa de una mujer derrotada, que ahora es la dueña del mayor ejército de los Siete Reinos, está cargado de drama. Los directores han creado de la nada una puerta gigante flanqueada por dos gigantescos dragones de piedra que custodian el acceso a las escaleras de San Juan de Gaztelugatxe. El conjunto final pide música de Wagner.\n[[irudia:/probak/hirubide/dbh2-es-1-1.svg|San Juan de Gaztelugatxe ya no existe]]\n[[irudia:/probak/hirubide/dbh2-es-2-1.svg|San Juan de Gaztelugatxe ya no existe]]"
+    },
+    {
+     "title": "Día internacional de los bosques",
+     "body": "Fuente original de los datos: FAO y ONU. Infografía del Ministerio para la Transición Ecológica y el Reto Demográfico. Reproducida en Pruebas de las Evaluaciones de diagnóstico de 2.º ESO, curso 2024–2025 (INEE, 2025, p. 27 impresa; p. 29 del PDF).\n[[irudia:/probak/hirubide/dbh2-es-3-1.svg,/probak/hirubide/dbh2-es-3-2.svg,/probak/hirubide/dbh2-es-3-3.svg,/probak/hirubide/dbh2-es-3-4.svg,/probak/hirubide/dbh2-es-3-5.svg,/probak/hirubide/dbh2-es-3-6.svg|Día internacional de los bosques]]"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué lugares del País Vasco se mencionan como escenarios del rodaje?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Barrika, Bermeo y Bilbao."
+      },
+      {
+       "id": "b",
+       "text": "Gaztelugatxe, Bilbao y el flysch de Zumaia."
+      },
+      {
+       "id": "c",
+       "text": "Barrika, Gaztelugatxe y el flysch de Zumaia."
+      },
+      {
+       "id": "d",
+       "text": "Bermeo, San Sebastián y el flysch de Zumaia."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué se reconoce del lugar real en el castillo de la serie?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "La escalera de piedra y una pequeña parte de la ladera."
+      },
+      {
+       "id": "b",
+       "text": "La ermita completa y su entrada."
+      },
+      {
+       "id": "c",
+       "text": "Los dragones de piedra y la puerta."
+      },
+      {
+       "id": "d",
+       "text": "El castillo y el muro de la ermita."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿De qué trata principalmente el artículo?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "De la historia de la ermita y las visitas que recibe."
+      },
+      {
+       "id": "b",
+       "text": "De la transformación de Gaztelugatxe en un escenario de fantasía para una serie."
+      },
+      {
+       "id": "c",
+       "text": "De las batallas que se rodaron en el castillo."
+      },
+      {
+       "id": "d",
+       "text": "De cómo se construyeron las escaleras de Gaztelugatxe."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Por qué cobra importancia para la protagonista el lugar que recrean los efectos especiales?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Porque lo visita por primera vez y no conoce su historia."
+      },
+      {
+       "id": "b",
+       "text": "Porque quiere construir allí un refugio para el ejército."
+      },
+      {
+       "id": "c",
+       "text": "Porque es el lugar donde conoció por primera vez a los dragones."
+      },
+      {
+       "id": "d",
+       "text": "Porque regresa al lugar que fue el hogar de su familia."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Qué valoración del titular «San Juan de Gaztelugatxe ya no existe» encaja mejor con el artículo?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Es una afirmación literal, porque la productora derribó la ermita."
+      },
+      {
+       "id": "b",
+       "text": "Es un titular llamativo que se entiende al leer cómo se transformó el lugar en pantalla."
+      },
+      {
+       "id": "c",
+       "text": "Es una indicación para llegar al lugar sin usar la escalera."
+      },
+      {
+       "id": "d",
+       "text": "Es una denuncia de la desaparición de varios paisajes del litoral."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Resume el artículo entero en dos o tres frases. Explica qué lugar se utilizó en el rodaje y cómo y para qué se transformó.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Debe identificar Gaztelugatxe como escenario real y explicar que los efectos digitales sustituyeron la ermita por un castillo para representar Rocadragón en Juego de Tronos.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "La HBO rodó en Gaztelugatxe. Con efectos digitales conservó la escalera y convirtió la ermita en el castillo de Rocadragón, al que vuelve la protagonista."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué proporción de la biodiversidad terrestre mundial albergan los bosques según la infografía?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Alrededor del 30 %."
+      },
+      {
+       "id": "b",
+       "text": "Alrededor del 40 %."
+      },
+      {
+       "id": "c",
+       "text": "Alrededor del 75 %."
+      },
+      {
+       "id": "d",
+       "text": "Alrededor del 80 %."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué idea reúne mejor la información de la infografía?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Los bosques son importantes para la naturaleza y para la vida de las personas."
+      },
+      {
+       "id": "b",
+       "text": "La madera es la fuente de energía más utilizada en todos los países."
+      },
+      {
+       "id": "c",
+       "text": "La pérdida de bosques se concentra en los países más grandes."
+      },
+      {
+       "id": "d",
+       "text": "El motivo principal para conservar los bosques es obtener madera."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué ejemplo muestra una consecuencia de la pérdida de bosques que podría afectar a la salud de las personas?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Se celebraría el Día Internacional en otra fecha."
+      },
+      {
+       "id": "b",
+       "text": "Sería más difícil calcular la superficie de Sudáfrica."
+      },
+      {
+       "id": "c",
+       "text": "Podrían perderse plantas que se usan para fabricar medicamentos."
+      },
+      {
+       "id": "d",
+       "text": "Resultaría más fácil contar cuántos árboles hay en el mundo."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Para qué se compara la superficie forestal que se pierde cada año con el tamaño de Sudáfrica?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Para señalar que toda la pérdida ocurre en ese país."
+      },
+      {
+       "id": "b",
+       "text": "Para ayudar al lector a imaginar el tamaño de la pérdida."
+      },
+      {
+       "id": "c",
+       "text": "Para indicar cuánta población de ese país vive del bosque."
+      },
+      {
+       "id": "d",
+       "text": "Para explicar por qué Sudáfrica tiene menos árboles que antes."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Un cartel dice: «Los bosques proporcionan el 40 % de toda la energía que se usa en el mundo». ¿Qué habría que corregir para ajustarlo a la infografía?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Cambiar 40 % por 80 %."
+      },
+      {
+       "id": "b",
+       "text": "Cambiar «del mundo» por «de Sudáfrica»."
+      },
+      {
+       "id": "c",
+       "text": "Cambiar «energía» por «agua dulce»."
+      },
+      {
+       "id": "d",
+       "text": "Precisar que el 40 % se refiere a la energía renovable."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Qué dato apoya más directamente la afirmación «Muchas personas dependen de los bosques para cubrir necesidades básicas»?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "1.600 millones de personas dependen de ellos para conseguir comida, medicina o energía."
+      },
+      {
+       "id": "b",
+       "text": "Los bosques cubren el 30 % de la superficie terrestre."
+      },
+      {
+       "id": "c",
+       "text": "Cada año se pierden 13 millones de hectáreas de bosque."
+      },
+      {
+       "id": "d",
+       "text": "El Día Internacional de los Bosques se celebra el 21 de marzo."
+      }
+     ],
+     "correctOptionId": "a"
+    }
+   ]
+  }
+ }
+}
