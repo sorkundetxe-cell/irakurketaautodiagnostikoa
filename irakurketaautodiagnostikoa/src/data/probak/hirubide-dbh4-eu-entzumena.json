@@ -1,0 +1,213 @@
+{
+ "title": "Hirubide · Estibalizko Santutegia · Memeak",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Irakasleak audioa gelan jartzen du (bi aldiz).",
+ "stage": "DBH",
+ "grade": 4,
+ "language": "eu",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Estibalizko Santutegia",
+     "body": "Iturria: HABE, B2, 2022ko deialdi irekiko entzungaia.\nHABE–Ikasbil · Jatorrizko elkarrizketaren transkripzioa (bertsio luzea)\n—Irati Agirre, arratsalde on.\n—Arratsalde on, Vanessa.\n—Estibalizko santutegiko kanpaiak entzuten ari gara. Estibaliz Arabako eta Euskal Herriko santutegi erromaniko ospetsuena da, XII. mendeko erromanikoaren ikurra, hain zuzen. Noiz eta zer dela eta jakin zenuten Haro leinuko Toda eta Maria Lopezek bultzatu zutela santutegia?\n—Jada ezagutzen ditugu Maria eta Todaren existentziari buruz komentatzen diguten dokumentu asko, baina beharbada dokumenturik garrantzitsuena hori, Maria Lopezen testamentu bera da, ez? Dokumentu hau berez 1138. urtekoa da, eta bertan jada, hasieratik, familia honek zituen ondasun, aberastasun eta boterearen inguruan, hori, gauza asko esaten dizkigu, ez? Dokumentu honetan, Maria Lopezek Najerako Santa Maria la Real monasterioari ematen dizkio bere ondasun eta gauza guztiak. Eta, bueno, gainera, Estibalizen presentziari eta jatorriari buruz informazio asko ematen digu, ez?\n—Ematen dizkio bere ondasunak, zeren seme-alabarik gabe hil egin zen, ez?, Maria.\n—Bai, hori da. Oso garrantzitsua zen Erdi Aroan oinordetza bat izatea, hurrengo belaunaldi bati uztea zure izen ona eta ondasun guztiak. Baina momentu honetan estrategia politiko bat bezala ere planteatzen da donazio hau, ez?, Maria Lopezen donazioa.\n—Eta zergatik Najerako Santa Maria monasterioari?\n—Bere garaian oso-oso monasterio garrantzitsua zen eta, gainera, Frantzian kokatuta dagoen Clunyko monasterioarekin konexio zuzenak zituelako.\n—Beraz, testamentu honi esker badakigu Estibalizko santutegia sustatu egin zutela. Alabak amaren nahiarekin bat egin zuen.\n—Hori da. Bere amak jada elizak sustatu zituen Araba osotik. Baina bere alaba da, Maria da, batez ere proiektua bukatzen duena eta guztiz burutzen duena. Batez ere Estibalizko lehenengo fasea bezala ulertzen dugun eraikuntza bukatzen duena eta burutzen duena.\n—Familiari ospea emateko?\n—Bai, noski, izen ona izateko.\n—Irati, Toda eta Maria Lopez ez dira santutegiak eta elizak bultzatu zituzten Erdi Aroko emakume bakarrak. Kasu gehiago daude Araban eta Arabatik kanpo. Zeintzuk?\n—Kasu asko ezagutzen ditugu Araban. Adibidez, Trebiñun kokatzen den Angela Muñozen kasua ezagutzen dugu. Baina beharbada oso ospetsua da Gasteizen Berenguela Lopez de Haroren kasua. Lopez de Haro, familia berekoak. Berenguela Gasteizen jada galduta dagoen San Frantziskoko komentuaren ongileetako bat izan zen, sortzaileetako bat, batez ere ondasun asko donatu eta eman zituena, eta, bueno, lehenengo fasea edo garai gotikoko eraikuntza eraikitzen lagundu zuena.\n—Eta berarekin batera komentu honetan beste lau emakume ere lurperatu zituzten.\n—Bai, hori da. Emakume gehiago ezagutzen ditugu, eta guztiak burualdean lurperatuta egon ziren. Hori benetako ohore bat zen garaian, eta badakigu gizonezkoen komentu batean emakumeak izan zirela ongile nagusiak. Batez ere hori ikusten dugu, ez dela kasualitatea, baizik eta emakumearen rolarekin lotzen dugun proiektu edo gauza bat izan ahal dela, ez?"
+    },
+    {
+     "title": "Memeak",
+     "body": "Gidak ez du entzungai honen transkripziorik."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zeri esker lotu dituzte Toda eta Maria Lopez Estibalizko santutegiaren sustapenarekin?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Santutegiko inskripzio bakar bati esker."
+      },
+      {
+       "id": "b",
+       "text": "Bien testigantzak jasotzen dituen kronika bati esker."
+      },
+      {
+       "id": "c",
+       "text": "Bien izenak jasotzen dituzten zenbait agiriri esker."
+      },
+      {
+       "id": "d",
+       "text": "Biek sinatutako eraikuntza-plan bati esker."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Nola garatzen du esatariak ideia nagusia?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Santutegiko estiloak zerrendatu eta eraikinaren gaur egungo erabilera azaltzen du."
+      },
+      {
+       "id": "b",
+       "text": "Agiriak eta emakumeek egindako lanak aipatu, eta proiektuan izan zuten zeregina nabarmentzen du."
+      },
+      {
+       "id": "c",
+       "text": "Eraikuntzako materialak azaldu eta Gasteizko beste eraikin batzuekin konparatzen ditu."
+      },
+      {
+       "id": "d",
+       "text": "Santutegiko bisitarien ibilbidea deskribatu eta bisita prestatzeko gomendioak ematen ditu."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Maria Lopezi lotutako eraikuntza-lanaz entzundakoa kontuan hartuta, zer ondorio atera daiteke haren zereginaz?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Eraikina bukatu eta gero baino ez zuen ezagutu."
+      },
+      {
+       "id": "b",
+       "text": "Beste pertsona batzuen lana agiri batean jaso zuen, besterik gabe."
+      },
+      {
+       "id": "c",
+       "text": "Santutegi osoa bere kabuz diseinatu zuela ziurta daiteke."
+      },
+      {
+       "id": "d",
+       "text": "Eraikuntza aurrera eramaten parte hartu zuen."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Nahikoa al da entzundakoa proiektua emakumeek bakarrik sustatu zutela baieztatzeko?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez. Haien ekarpena azaltzen du, baina ez du frogatzen beste inork parte hartu ez zuenik."
+      },
+      {
+       "id": "b",
+       "text": "Bai. Agirietan bi emakumeren izenak agertzeak proiektu osoa haiek egin zutela frogatzen du."
+      },
+      {
+       "id": "c",
+       "text": "Bai. Eraikinaren lehen atala amaitzeak gainerako atalak ere haienak zirela frogatzen du."
+      },
+      {
+       "id": "d",
+       "text": "Ez. Audioak ez du eraikuntza-lanei buruzko daturik ematen."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein da «meme» hitzaren lehen jatorria, esatariak dioenez?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Interneteko dibulgatzaile baten bideoa."
+      },
+      {
+       "id": "b",
+       "text": "Zientzia-liburu bat."
+      },
+      {
+       "id": "c",
+       "text": "Sare sozial bateko txantxa."
+      },
+      {
+       "id": "d",
+       "text": "Ahozko esaera zahar bat."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein esaldik biltzen du hobekien entzungaiaren ibilbidea?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Sarean txantxa on bat sortzeko urratsak azaltzen ditu."
+      },
+      {
+       "id": "b",
+       "text": "Hitz berriak zabaltzeko plataforma ezagunenen zerrenda ematen du."
+      },
+      {
+       "id": "c",
+       "text": "Eboluzioaren teoria azaldu eta teoria kritikatzen du amaieran."
+      },
+      {
+       "id": "d",
+       "text": "Kaleko erabileratik abiatu, hitzaren jatorri zientifikoa azaldu eta eguneroko hizkuntzara nola iritsi den aztertzen du."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zein lotura iradokitzen du Dawkinsek «meme» eta «gene» hitzen antzeko soinua bilatzean?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Bi hitzak hizkuntza batetik bestera egindako itzulpen berak direla."
+      },
+      {
+       "id": "b",
+       "text": "Kulturako informazioa geneetan idatzita dagoela."
+      },
+      {
+       "id": "c",
+       "text": "Kulturako informazio-unitatea eta informazio genetikoarena antzekotasun baten bidez ulertzeko aukera dagoela."
+      },
+      {
+       "id": "d",
+       "text": "Bi hitzek sarean partekatutako irudi barregarriak soilik izendatzen dituztela."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Egokia iruditzen zaizu meme bat «sareko txantxa bat» besterik ez dela esatea? Arrazoitu 2–3 esalditan, gutxienez entzundako datu bat erabilita.",
+     "passage": 1,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Definizioaren egokitasuna baloratu eta audioan ageri den erabilera edo esanahi batekin lotzen du.",
+      "0": "Iritzi hutsa, entzundakoarekin loturarik gabea edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "Sareko erabilera arrunta jasotzen du, baina motz geratzen da: Dawkinsek kulturako informazio-unitate bat izendatzeko erabili zuen terminoa."
+     }
+    }
+   ]
+  }
+ }
+}

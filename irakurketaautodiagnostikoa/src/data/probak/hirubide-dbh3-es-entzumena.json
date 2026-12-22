@@ -1,0 +1,201 @@
+{
+ "title": "Hirubide · Leer me salvó la vida",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). El profesorado reproduce el audio en clase (dos veces).",
+ "stage": "DBH",
+ "grade": 3,
+ "language": "es",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Leer me salvó la vida",
+     "body": "Fuente: transcripción publicada por ISEI-IVEI en los ítems liberados de la Evaluación Diagnóstica de 2026 (p. 14). El vídeo reproduce el mismo fragmento dos veces.\nMe llamo Jordi Sierra i Fabra y soy escritor, llevo escribiendo desde que tengo 8 años, y no voy a parar de escribir. Soy tartamudo. ¿A que no lo parece? Pues no es broma, no podía hablar. Con 8-9 o 15 años, yo no podía hablar. Sigo siendo tartamudo, lo que pasa que me reciclé. Llegué a ser locutor de radio, pero aquí, entre amigos, igual de vez en cuando tartamudeo.\nTenía más problemas cuando era niño. Éramos pobres, televisión en mi casa no había, jugar en la calle no, me podía pillar un coche. Estaba siempre en mi casa solo y leyendo. Soy hijo único, además. A mí leer me salvó la vida. Devoraba libros sin parar. Me di cuenta, afortunadamente, de que yo estudiando era un burro integral, pero todo lo que leía se me quedaba aquí y aquí. Lo absorbía, lo absorbía. En mi barrio biblioteca no había, ni en mi colegio, así que yo tenía que ir cada día a mis vecinos. Me daban pan seco, diarios viejos, iba a un trapero lo vendía y me daban dos reales cada tarde por lo que vendía de pan seco y diarios viejos. Sí había en mi barrio una librería de segunda mano. Para mí aquel lugar era un paraíso. Yo entraba en aquel sitio y quería leer todos aquellos libros, todos.\nEscribiendo no tartamudeaba. Eso era genial para un crío de 8 años tartamudo. Y yo era un tartamudo de los que no podía hablar, me quedaba bloqueado, dejaba de respirar, hacía …... y me quedaba así. Era muy duro. Así que para mí escribir era la salvación. Mi padre me prohibió escribir. Yo le dije: Papá, aunque sea poco, ganaré algo, ¿no? Quería ser escritor, no rico o famoso, eso es otra historia. El arte se mide por lo que sientes al hacerlo, no por lo que te pagan por hacerlo. Mi padre - no le culpé nunca de nada - quería lo mejor para su hijo.\nMi escuela fue mi gran trauma y lo que me decidió por fin a tomarme en serio lo de escribir. Por ejemplo, el profesor de matemáticas, que de vez en cuando decía en clase: “¡Venga, vamos a reír un rato! Sierra, a la pizarra.” “Vamos a reír un rato”; era el bufón de la clase; imaginaos como era mi escuela. Recuerdo un día que me dijo: “¿Dos y dos cuanto son?” ¿Por qué? Porque para un tartamudo las palabras que empiezan por c, p o t son impronunciables. Dos y dos son cuatro. Yo aquel día dije en clase: “cj… cj… cua…, cj… cj… cua…, cu… cu… cua…” y dijo el profe de matemáticas: “Jejeje, parece un pato, ¿verdad?” ¡Cuidado era un niño!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué recogía de sus vecinos para venderlo?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Pan seco y periódicos viejos."
+      },
+      {
+       "id": "b",
+       "text": "Libros y revistas nuevas."
+      },
+      {
+       "id": "c",
+       "text": "Bolsas y botellas."
+      },
+      {
+       "id": "d",
+       "text": "Ropa y juguetes."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿En qué medio llegó a trabajar como locutor?",
+     "options": [
+      {
+       "id": "a",
+       "text": "En un periódico."
+      },
+      {
+       "id": "b",
+       "text": "En televisión."
+      },
+      {
+       "id": "c",
+       "text": "En una biblioteca."
+      },
+      {
+       "id": "d",
+       "text": "En la radio."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Cuál es la idea principal del testimonio?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Una librería organizaba actividades para su colegio."
+      },
+      {
+       "id": "b",
+       "text": "La lectura y la escritura fueron decisivas para superar dificultades y descubrir su vocación."
+      },
+      {
+       "id": "c",
+       "text": "Su objetivo desde pequeño era ser famoso."
+      },
+      {
+       "id": "d",
+       "text": "Las clases de matemáticas le enseñaron a escribir."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Cómo organiza el relato de su infancia?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Enumera libros en orden de publicación."
+      },
+      {
+       "id": "b",
+       "text": "Explica primero su carrera y acaba describiendo su barrio como es hoy."
+      },
+      {
+       "id": "c",
+       "text": "Relaciona sus dificultades con los libros y la escritura, y cuenta episodios que ayudan a entender esa relación."
+      },
+      {
+       "id": "d",
+       "text": "Relata una jornada escolar desde que llega hasta que sale."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Por qué era un «paraíso» para él la librería de segunda mano?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Porque podía trabajar allí todos los días."
+      },
+      {
+       "id": "b",
+       "text": "Porque era la única tienda del barrio."
+      },
+      {
+       "id": "c",
+       "text": "Porque le regalaban todos los libros."
+      },
+      {
+       "id": "d",
+       "text": "Porque reunía muchos libros que deseaba leer, en un entorno donde tenía poco acceso a ellos."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Por qué escribir le ofrecía algo que hablar no siempre le permitía?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Podía expresarse por escrito sin bloquearse al hablar."
+      },
+      {
+       "id": "b",
+       "text": "Podía aprender matemáticas sin ir a clase."
+      },
+      {
+       "id": "c",
+       "text": "Podía ganar mucho dinero rápidamente."
+      },
+      {
+       "id": "d",
+       "text": "Podía evitar que su padre supiera que leía."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "«Su padre le prohibió escribir porque quería perjudicarlo». ¿Qué valoración se ajusta mejor al relato?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Es acertada porque él atribuye toda su mala experiencia al padre."
+      },
+      {
+       "id": "b",
+       "text": "Es acertada porque dice que el padre se burlaba en clase."
+      },
+      {
+       "id": "c",
+       "text": "Es una interpretación poco ajustada: él recuerda la prohibición, pero explica que su padre quería lo mejor para él."
+      },
+      {
+       "id": "d",
+       "text": "No se puede valorar porque nunca menciona a su padre."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Valora la actuación del profesor de matemáticas en el episodio de la pizarra. Justifica tu opinión con un detalle del testimonio.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Valora la conducta y la vincula a una evidencia del testimonio.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Fue humillante porque lo llamó para que la clase se riera y se burló de cómo pronunciaba cuatro. 0 si solo opina o no usa un detalle pertinente."
+     }
+    }
+   ]
+  }
+ }
+}

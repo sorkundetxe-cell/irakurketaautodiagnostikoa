@@ -19,7 +19,8 @@ export type ItemStat = {
   discrimination: number | null; // goiko % 27 - beheko % 27 (-100..100)
   options: { id: string; text: string; count: number; correct: boolean }[];
   blank: number;
-  openDist: number[]; // 0..3
+  openDist: number[]; // 0..maxScore
+  maxScore: number;
   flags: string[];
 };
 
@@ -96,7 +97,7 @@ export async function analyzeTest(testId: string, filter: { schoolId?: string; s
       const a = byAttempt.get(attemptId)?.get(q.id);
       if (q.type === "SINGLE_CHOICE") return a?.autoScore ?? 0;
       if (!a || a.teacherScore === null || a.teacherScore === undefined) return a && !a.text?.trim() ? 0 : null;
-      return a.teacherScore / OPEN_MAX;
+      return Math.min(1, a.teacherScore / (q.maxScore || OPEN_MAX));
     };
     const totals = new Map<string, number>();
     for (const at of formAttempts) {
@@ -113,14 +114,14 @@ export async function analyzeTest(testId: string, filter: { schoolId?: string; s
       let pending = 0;
       let blank = 0;
       const optCount = new Map<string, number>();
-      const openDist = [0, 0, 0, 0];
+      const openDist = Array.from({ length: (q.maxScore || OPEN_MAX) + 1 }, () => 0);
       for (const at of formAttempts) {
         const a = byAttempt.get(at)?.get(q.id);
         if (q.type === "SINGLE_CHOICE") {
           if (!a?.selected) blank++;
           else optCount.set(a.selected, (optCount.get(a.selected) ?? 0) + 1);
         } else if (a?.teacherScore !== null && a?.teacherScore !== undefined) {
-          openDist[Math.max(0, Math.min(3, a.teacherScore))]++;
+          openDist[Math.max(0, Math.min(openDist.length - 1, a.teacherScore))]++;
         } else if (a?.text?.trim()) {
           pending++;
         } else {
@@ -168,6 +169,7 @@ export async function analyzeTest(testId: string, filter: { schoolId?: string; s
         options,
         blank,
         openDist,
+        maxScore: q.maxScore || OPEN_MAX,
         flags,
       };
     });

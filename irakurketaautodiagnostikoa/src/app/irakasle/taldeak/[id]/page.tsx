@@ -8,7 +8,9 @@ import { pinKeyConfigured } from "@/lib/pinCrypto";
 import { assertGroupAccess } from "@/lib/access";
 import { requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, groupName, type Dimension } from "@/lib/labels";
-import { averageScores, groupSummary } from "@/lib/results";
+import { averageScores, groupSummary, groupTestKinds, kindKey, parseKind } from "@/lib/results";
+import { KindPicker } from "@/components/KindPicker";
+import { SkillComparison } from "@/components/SkillComparison";
 import { overallScore, SUPPORT_THRESHOLD } from "@/lib/scoring";
 import { yearLabel } from "@/lib/schoolYear";
 import { addStudents, assignTeacher, enrollExisting } from "../../actions";
@@ -16,7 +18,7 @@ import { addStudents, assignTeacher, enrollExisting } from "../../actions";
 const LH_DIMS: Dimension[] = ["FONETIKA", "FONOLOGIA", "IZENDAPENA", "JARIOA", "LITERALA", "GLOBALA", "INFERENTZIALA", "KRITIKOA"];
 const DBH_DIMS: Dimension[] = ["LITERALA", "GLOBALA", "INFERENTZIALA", "KRITIKOA"];
 
-export default async function Page({ params }: { params: { id: string } }) {
+export default async function Page({ params, searchParams }: { params: { id: string }; searchParams: { mota?: string } }) {
   const u = await requireSchoolStaff();
   await assertGroupAccess(u, params.id);
   const g = await db.query.groups.findFirst({
@@ -24,7 +26,10 @@ export default async function Page({ params }: { params: { id: string } }) {
     with: { schoolYear: true, assignments: { with: { staffUser: true } } },
   });
   if (!g) return null;
-  const rows = await groupSummary(g.id);
+  const kinds = await groupTestKinds(g.id);
+  const wanted = parseKind(searchParams.mota);
+  const kind = kinds.find((k) => wanted && kindKey(k) === kindKey(wanted)) ?? kinds[0];
+  const rows = await groupSummary(g.id, kind);
   const used = new Set<Dimension>();
   rows.forEach((r) => [...Object.keys(r.initial), ...Object.keys(r.post)].forEach((d) => used.add(d as Dimension)));
   const dims = (g.stage === "LH" ? LH_DIMS : DBH_DIMS).filter((d) => used.has(d) || DBH_DIMS.includes(d));
@@ -48,13 +53,14 @@ export default async function Page({ params }: { params: { id: string } }) {
         </div>
         <div className="flex gap-2 no-print">
           <Link className="btn-secondary" href={`/irakasle/taldeak/${g.id}/kodeak`}>Kodeak eta etiketak{u.role === "DIRECTOR" ? " · PINak" : ""}</Link>
-          <Link className="btn-secondary" href={`/irakasle/txostenak/taldea/${g.id}`}>Gelako txostena</Link>
+          <Link className="btn-secondary" href={`/irakasle/txostenak/taldea/${g.id}${kind ? `?mota=${kindKey(kind)}` : ""}`}>Gelako txostena</Link>
           <a className="btn-secondary" href={`/api/esportatu?taldea=${g.id}`}>CSV</a>
         </div>
       </div>
 
       <section className="card space-y-3">
         <h2 className="h2">Gelaren argazkia</h2>
+        <KindPicker kinds={kinds} selected={kind} base={`/irakasle/taldeak/${g.id}`} />
         <LevelLegend />
         <p className="muted">“hasier. → ond.”: hasierako proba (A) → esku-hartzearen ondorengoa (B). Ondorengo batez bestekoa proba hori egin dutenena da.</p>
         {rows.length === 0 ? (
@@ -109,6 +115,8 @@ export default async function Page({ params }: { params: { id: string } }) {
           </div>
         )}
       </section>
+
+      <SkillComparison groupId={g.id} kinds={kinds} />
 
       <section className="card space-y-4">
         <h2 className="h2">Ikasleak gehitu</h2>

@@ -17,6 +17,7 @@ export async function scoresForAttempts(attemptIds: string[]): Promise<Map<strin
       attemptId: schema.answers.attemptId,
       dimension: schema.questions.dimension,
       type: schema.questions.type,
+      maxScore: schema.questions.maxScore,
       autoScore: schema.answers.autoScore,
       teacherScore: schema.answers.teacherScore,
     })
@@ -39,6 +40,8 @@ export type HistoryRow = {
   yearLabel: string;
   groupName: string;
   testTitle: string;
+  skill: string;
+  language: string;
   phase: "INITIAL" | "POST";
   version: "A" | "B";
   status: "IN_PROGRESS" | "SUBMITTED" | "GRADED";
@@ -58,6 +61,8 @@ export async function studentHistory(studentId: string, onlyGraded = false): Pro
       phase: schema.testSessions.phase,
       version: schema.testSessions.version,
       testTitle: schema.tests.title,
+      skill: schema.tests.skill,
+      language: schema.tests.language,
       startYear: schema.schoolYears.startYear,
       stage: schema.groups.stage,
       grade: schema.groups.grade,
@@ -80,7 +85,9 @@ export async function studentHistory(studentId: string, onlyGraded = false): Pro
         startYear: r.startYear,
         yearLabel: yearLabel(r.startYear),
         groupName: groupName(r),
-        testTitle: r.testTitle,
+        testTitle: r.testTitle + (r.skill === "ENTZUMENA" ? " (entzumena)" : ""),
+        skill: r.skill,
+        language: r.language,
         phase: r.phase,
         version: r.version,
         status: r.status,
@@ -103,8 +110,28 @@ export type GroupStudentRow = {
   postOverall: number | null;
 };
 
-/** Talde baten ikasleak, azken hasierako eta ondorengo emaitzekin (zuzendutakoak bakarrik). */
-export async function groupSummary(groupId: string): Promise<GroupStudentRow[]> {
+export type TestKind = { skill: string; language: string };
+export const kindKey = (k: TestKind) => `${k.skill}-${k.language}`;
+export function parseKind(v: string | undefined): TestKind | undefined {
+  const m = v?.match(/^(IRAKURMENA|ENTZUMENA)-([a-z]{2})$/);
+  return m ? { skill: m[1], language: m[2] } : undefined;
+}
+
+/** Taldean zuzendutako proba-motak (irakurmena/entzumena × hizkuntza), irakurmena lehenik. */
+export async function groupTestKinds(groupId: string): Promise<TestKind[]> {
+  const rows = await db
+    .selectDistinct({ skill: schema.tests.skill, language: schema.tests.language })
+    .from(schema.attempts)
+    .innerJoin(schema.testSessions, eq(schema.testSessions.id, schema.attempts.sessionId))
+    .innerJoin(schema.tests, eq(schema.tests.id, schema.testSessions.testId))
+    .where(and(eq(schema.testSessions.groupId, groupId), eq(schema.attempts.status, "GRADED")));
+  const lang = ["eu", "es", "en"];
+  return rows.sort((a, b) => a.skill.localeCompare(b.skill) * -1 || lang.indexOf(a.language) - lang.indexOf(b.language));
+}
+
+/** Talde baten ikasleak, azken hasierako eta ondorengo emaitzekin (zuzendutakoak bakarrik).
+ *  kind emanez gero, proba-mota horretakoak bakarrik (adib. euskarazko irakurmena). */
+export async function groupSummary(groupId: string, kind?: TestKind): Promise<GroupStudentRow[]> {
   const enr = await db
     .select({
       studentId: schema.students.id,
@@ -127,7 +154,14 @@ export async function groupSummary(groupId: string): Promise<GroupStudentRow[]> 
         })
         .from(schema.attempts)
         .innerJoin(schema.testSessions, eq(schema.testSessions.id, schema.attempts.sessionId))
-        .where(and(inArray(schema.attempts.enrollmentId, enrIds), eq(schema.attempts.status, "GRADED")))
+        .innerJoin(schema.tests, eq(schema.tests.id, schema.testSessions.testId))
+        .where(
+          and(
+            inArray(schema.attempts.enrollmentId, enrIds),
+            eq(schema.attempts.status, "GRADED"),
+            ...(kind ? [eq(schema.tests.skill, kind.skill), eq(schema.tests.language, kind.language)] : []),
+          ),
+        )
     : [];
   const scores = await scoresForAttempts(att.map((a) => a.id));
   const latest = (enrollmentId: string, phase: "INITIAL" | "POST") =>
