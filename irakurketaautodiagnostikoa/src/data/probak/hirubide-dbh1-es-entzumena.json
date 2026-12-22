@@ -1,0 +1,201 @@
+{
+ "title": "Hirubide · Marie Curie",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). El profesorado reproduce el audio en clase (dos veces).",
+ "stage": "DBH",
+ "grade": 1,
+ "language": "es",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Marie Curie",
+     "body": "E. Montbrun, Alejandro (2014). La sorprendente vida de Marie Curie (YouTube). ISEI-IVEI, Evaluación Diagnóstica, 2.º de ESO. Ítems liberados 2026 (junio de 2026).\nMarie Sklodowska Curie nació el 7 de noviembre de 1867 en Varsovia, Polonia. Hija de un profesor de Física y de una maestra. Quizá por eso desde muy pequeña fue buena estudiante y le encantaba leer, sobre todo Historia Natural y Física. Era la primera alumna de su clase y dominaba cuatro idiomas.\nCon 24 años se marcha a París, donde se matricula en la facultad de Matemáticas y Naturales de la Universidad de la Sorbona. En dos años de intenso aprendizaje y pocos amigos, se licencia primero en Física y un año más tarde en Matemáticas. Ese mismo año conoce a Pierre Curie, profesor y brillante promesa de la Física francesa. Rápidamente se hicieron amigos y en julio de 1895 se casan.\nMarie empezó a estudiar en un pequeño y oscuro sótano las radiaciones del uranio. Pierre abandonó sus propios estudios para dedicarse a ayudarla. En el mes de julio de 1898 los esposos Curie pudieron anunciar el descubrimiento de una sustancia a la que Marie dio el nombre de 'polonio' en recuerdo de su amada Polonia.\nEn diciembre del mismo año revelaron la existencia de un segundo elemento químico, al que bautizaron con el nombre de radio, elemento de enorme radioactividad. Pero no fue hasta cuatro años después cuando los esposos Curie pudieron probar la existencia del polonio y del radio.\nEl 10 de diciembre de 1903 la Academia de Ciencias de Estocolmo anunció que el nuevo Premio Nobel de Física se dividiría entre Antoine Henri Becquerel y los esposos Curie, por sus descubrimientos relacionados con la radioactividad. Marie Curie se convirtió entonces en la primera mujer que recibía este premio. Para ella, lo mejor de todo era que el radio podía convertirse en un aliado del hombre en su lucha contra el cáncer. Por eso, el matrimonio, con actitud desinteresada, no patentó el proceso de aislamiento del radio, dejándolo abierto a la investigación de toda la comunidad científica.\nPierre falleció el 19 de abril de 1906, pero Marie continuó sus propias investigaciones. En 1911 le otorgaron un segundo Nobel, el de Química, por sus investigaciones sobre el radio y sus compuestos.\nLa Sorbona y el Instituto Pasteur fundaron el Instituto Curie de radio y ella, hasta el final de su vida, se dedicó en exclusiva a él."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿En qué ciudad nació Marie Curie?",
+     "options": [
+      {
+       "id": "a",
+       "text": "París"
+      },
+      {
+       "id": "b",
+       "text": "Estocolmo"
+      },
+      {
+       "id": "c",
+       "text": "Varsovia"
+      },
+      {
+       "id": "d",
+       "text": "Londres"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué hizo Pierre cuando Marie empezó a estudiar las radiaciones del uranio?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dejó sus propios estudios para ayudarla."
+      },
+      {
+       "id": "b",
+       "text": "Se trasladó a Varsovia para enseñar Física."
+      },
+      {
+       "id": "c",
+       "text": "Pidió a Marie que abandonara el estudio."
+      },
+      {
+       "id": "d",
+       "text": "Fundó un instituto para estudiar el radio."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué título resume mejor el audio?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Un viaje de Varsovia a Estocolmo"
+      },
+      {
+       "id": "b",
+       "text": "Así se fundó la Universidad de la Sorbona"
+      },
+      {
+       "id": "c",
+       "text": "La vida de Pierre Curie antes de conocer a Marie"
+      },
+      {
+       "id": "d",
+       "text": "Marie Curie, de sus estudios a sus descubrimientos"
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Cómo avanza el relato?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Agrupa curiosidades sobre el radio sin seguir el paso del tiempo."
+      },
+      {
+       "id": "b",
+       "text": "Recorre distintas etapas de la vida de Marie, desde su infancia hasta sus últimos años."
+      },
+      {
+       "id": "c",
+       "text": "Empieza por su segundo Nobel y vuelve después a su infancia."
+      },
+      {
+       "id": "d",
+       "text": "Alterna episodios de la vida de Marie con la historia de otras científicas."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué se deduce de los cuatro años que pasaron después de anunciar los descubrimientos?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Los Curie tardaron cuatro años en interesarse por el uranio."
+      },
+      {
+       "id": "b",
+       "text": "En esos años investigaron un elemento distinto."
+      },
+      {
+       "id": "c",
+       "text": "Anunciar el hallazgo y demostrarlo fueron dos pasos diferentes."
+      },
+      {
+       "id": "d",
+       "text": "El Nobel llegó antes de que anunciaran el polonio."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué actitud de Marie refleja que siguiera investigando tras la muerte de Pierre?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Constancia en su trabajo."
+      },
+      {
+       "id": "b",
+       "text": "Desinterés por los experimentos."
+      },
+      {
+       "id": "c",
+       "text": "Necesidad de cambiar de especialidad."
+      },
+      {
+       "id": "d",
+       "text": "Preferencia por apartarse de la ciencia."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Qué dato apoya mejor la idea de que los Curie quisieron que otros investigadores pudieran continuar su trabajo?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Marie dominaba cuatro idiomas."
+      },
+      {
+       "id": "b",
+       "text": "Pierre enseñaba Física."
+      },
+      {
+       "id": "c",
+       "text": "Marie obtuvo dos premios Nobel."
+      },
+      {
+       "id": "d",
+       "text": "Dejaron sin patentar el proceso de aislamiento del radio."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Un compañero afirma: «Marie terminó su carrera científica cuando murió Pierre». ¿Es una conclusión válida? Justifica tu respuesta con un dato del audio.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Debe rechazar la afirmación con un dato posterior.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "continuó investigando, recibió el Nobel de Química en 1911 o trabajó en el Instituto Curie hasta el final de su vida."
+     }
+    }
+   ]
+  }
+ }
+}

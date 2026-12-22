@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · Gris · Afrikako ibilaldi handia",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Galdera irekiak 0/1.",
+ "stage": "DBH",
+ "grade": 4,
+ "language": "eu",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Gris",
+     "body": "Iturria: HABE, B2, 2022ko deialdi irekiko irakurmen-probako testua, 3.–4. or.  Juanra Madariaga. Deia 2020.12.29. Probarako moldatuta.\nPORLANEZKO aro grisean bizi gara. Naturak ez du garrantzirik, zuhaitzak, baratzeak eta lorategiak dekoraziozko elementutzat hartzen dira, betetzen duten funtzioez haratago. Ez dute ezertarako balio hiri handietako parkeetako aurpegi polita erakusteko ez bada. Mantendu beharrean, hobe da porlanezko geruza sendo bat jartzea gainean eta jende guztiak ulertuko du hirian gaudela, hirian asfalto gainean ibili behar dugula, grisa eta beltzak direla gure kolore printzipalenak. Berdea kanpoan dago, hirietatik at, mendietako ikurrak dira kolore horiek.\nAuzunean horrelako erabakia hartu dute auzunean bizi ez diren politikariek. Plaza bat zegoen auzotegian, aspaldi batean auzolanean eraiki genuena, auzotarren artean; toki desatsegina zena jolasteko eta egoteko gune bilakatzeko ametsa izan zen hura. Zuhaitzak landatu ziren eta hura bertan elkartzeko toki bihurtu zen. Urteetan izan da plaza hori hor. Gabonetan Olentzerori kantatzen zion auzokide-talde batek, eta gero bertan erretzen zen paperez beteriko Olentzero faltsua. Bertan Gabonetako kantak eta txokolatea banatzen ziren giro bikainean.\nDuela aste batzuk bulldozerrak eta bestelako makinaria ekarri zituzten eta dena altxatzen hasi ziren. Lehendik zegoena berriztatzeko, ederrago bat jartzeko izango zelakoan nengoen. Bai zera! Zuhaitzak moztu dituzte eta Bilboko baldosez bete dute zorua. Orain dena da bat, grisa, uniformea, hiritarra, hotza. Ez dakit gerora lorategi txikiren bat landatuko ote duten, zuhaixkaren bat jarriko ote duten, baina oraingo itxura negargarria da.\nEz dago zertan dena suntsitu. Naturaren espazioari beti eman ahal zaio forma bat, abstrakzioa egin barik. Presaka kentzen da erabat adaptaturik dagoena zirkulaziorako espazio berri bat sortzeko, eta horretarako, berdeguneak, zuhaitzak eta abar kentzen dira. Orain ez dago landaredirik, inguruko txoriek alde egingo dute, bertako eraikinak handiagoak eta deshumanizatuagoak irudituko zaizkigu, eta jolasteko eta egoteko zen plazatxo hura espaloi handi bihurturik geratuko zaigu. Gris."
+    },
+    {
+     "title": "Afrikako ibilaldi handia",
+     "body": "Iturria: Classic Treks liburuko pasartea. PISAko irakurmen-item liberatuetatik hartua. ISEI-IVEIren PISA: Irakurketa I PDFa, 219.–220. or.\n[[irudia:/probak/hirubide/dbh4-eu-1.jpg|Afrikako ibilaldi handia]]\n[[irudia:/probak/hirubide/dbh4-eu-2.jpg|Afrikako ibilaldi handia]]"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer egin zuten auzotarrek plaza auzolanean prestatu zutenean?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Zorua Bilboko baldosez estali zuten."
+      },
+      {
+       "id": "b",
+       "text": "Zirkulaziorako espaloi handi bat egin zuten."
+      },
+      {
+       "id": "c",
+       "text": "Makinak erabili zituzten lurra altxatzeko."
+      },
+      {
+       "id": "d",
+       "text": "Zuhaitzak landatu zituzten, eta jolasteko eta elkartzeko gune bat osatu zuten."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zer funtzio du auzoko plazaren kontakizunak testuaren barruan?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Hirietako Gabonetako ohituren bilakaera azaltzen du."
+      },
+      {
+       "id": "b",
+       "text": "Hasieran aurkeztutako hiri-ereduari buruzko kritika kasu zehatz batekin erakusten du."
+      },
+      {
+       "id": "c",
+       "text": "Auzolanean egin daitezkeen lanen jarraibideak ematen ditu."
+      },
+      {
+       "id": "d",
+       "text": "Hasierako jarrera baztertu eta eraikuntza-lanak defendatzen ditu."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer adierazten du «Bai zera!» esapideak pasarte horretan?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Egileak hasierako iritzia berretsi duela."
+      },
+      {
+       "id": "b",
+       "text": "Egilea agintarien erabakiaz harro dagoela."
+      },
+      {
+       "id": "c",
+       "text": "Egileak espero zuen hobekuntzaren eta ikusi zuenaren arteko aldea."
+      },
+      {
+       "id": "d",
+       "text": "Egileak lanak noiz amaituko diren zalantzan duela."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zergatik aipatzen du egileak erabakia hartu zuten politikariak auzoan bizi ez direla?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Plazaren eguneroko erabilera gertutik ez ezagutzea iradokitzeko."
+      },
+      {
+       "id": "b",
+       "text": "Erabakia beste auzo bateko bizilagunek bozkatu zutela esateko."
+      },
+      {
+       "id": "c",
+       "text": "Auzotarrak plazako lanetatik kanpo bizi zirela azaltzeko."
+      },
+      {
+       "id": "d",
+       "text": "Politikariek lehengo plaza auzolanean egin zutela gogorarazteko."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zein datuk lagunduko luke gehien plazaren aldaketak auzoko bizitzan izan duen eragina aztertzen?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Baldosak zein udalerritan fabrikatu zituzten jakiteak."
+      },
+      {
+       "id": "b",
+       "text": "Lanetan zenbat makina erabili zituzten eta lanak burutzeko zenbat lanpostu berri sortu ziren jakiteak."
+      },
+      {
+       "id": "c",
+       "text": "Egileak lehen aldiz plaza noiz ikusi zuen jakiteak."
+      },
+      {
+       "id": "d",
+       "text": "Lehen eta orain zenbat lagun elkartzen diren plazan alderatzeak, antzeko egun eta orduetan."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Laburbildu «Gris» zure hitzekin, 3–4 esalditan. Azaldu plazan gertatutako aldaketa eta nola lotzen duen egileak hiriari buruzko bere kritikarekin.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Jaso lehengo bilgune berdea, zuhaitzen ordezko zoladura eta aldaketaren lotura egilearen kritikarekin.",
+      "0": "Pasadizoa edo iritzia bakarrik jasotzen du, edo haien arteko lotura oker azaltzen du."
+     },
+     "modelAnswers": {
+      "1": "Auzotarrek elkartzeko eta jolasteko plaza berdea sortu zuten. Lanetan zuhaitzak kendu eta plaza zolatu dute. Egileak salatzen du hiriak horrela eraldatzean natura eta auzoko bilguneak galtzen direla."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein toki ageri da hirugarren egunaren hasieran ibilbidearen profilean?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ifidi haitzuloa."
+      },
+      {
+       "id": "b",
+       "text": "Mponjwane haitzuloa."
+      },
+      {
+       "id": "c",
+       "text": "Twins haitzuloa."
+      },
+      {
+       "id": "d",
+       "text": "Rwanqa haitzuloa."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein dira iraileko batez besteko prezipitazioa eta eguneko batez besteko gehieneko tenperatura?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "33 mm eta 17 °C."
+      },
+      {
+       "id": "b",
+       "text": "62 mm eta 8 °C."
+      },
+      {
+       "id": "c",
+       "text": "62 mm eta 19 °C."
+      },
+      {
+       "id": "d",
+       "text": "101 mm eta 20 °C."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zer funtzio dute elkarrekin ikuspegi orokorrak, klimaren taulak eta altuera-profilak?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ibilaldia prestatzeko informazio osagarria eskaintzen dute, ibilbidearen ezaugarriak, klima eta etapen desnibelak jasota."
+      },
+      {
+       "id": "b",
+       "text": "Ibilaldiaren zailtasuna iritzi bakar batera mugatzen dute, tarteen arteko alderaketarik gabe."
+      },
+      {
+       "id": "c",
+       "text": "Hego Afrikaren eta Lesothoren klima osoa deskribatzen dute, mendiko ibilaldia adibide gisa soilik erabilita."
+      },
+      {
+       "id": "d",
+       "text": "Egun bakoitzeko eguraldia zehaztasunez iragartzen dute, igoerak eta jaitsierak kalkulatzeko."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Bi taldek gomendatutako hilabeteen zerrenda errespetatu nahi dute. Haietako batek batez beste 50 mm baino euri gutxiago eta gutxienez 16 °C-ko batez besteko gehienekoa nahi ditu. Zein hilabete dagokio?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ekaina."
+      },
+      {
+       "id": "b",
+       "text": "Maiatza."
+      },
+      {
+       "id": "c",
+       "text": "Abuztua."
+      },
+      {
+       "id": "d",
+       "text": "Iraila."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zeinek azal dezake zergatik gomendatzen den arropa beroa eramatea, egunez tenperatura atsegina espero bada ere?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Batez besteko tenperatura maximoak gauez gertatzen direlako."
+      },
+      {
+       "id": "b",
+       "text": "Hilabete gomendatuetan elurra egunero egiten duelako."
+      },
+      {
+       "id": "c",
+       "text": "Ibilbide guztia 3.660 metrotik gora dagoelako."
+      },
+      {
+       "id": "d",
+       "text": "Gaueko tenperatura izozte-puntutik behera jaits daitekeelako, eta ibilbidea mendi garaietan barrena doalako."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Talde batek dio bosgarren etapa errazena dela, ia dena beheranzkoa duelako. Zein da baloraziorik egokiena?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Frogatuta dago, beheranzko etapa orok beti neke gutxiago eragiten duelako."
+      },
+      {
+       "id": "b",
+       "text": "Oker dago, grafikoak bosgarrena igoerarik handiena duen etapa dela erakusten duelako."
+      },
+      {
+       "id": "c",
+       "text": "Grafikoak jaitsiera erakusten du, baina zailtasuna erabakitzeko distantzia, lurzorua eta bidearen egoera ere beharko lirateke."
+      },
+      {
+       "id": "d",
+       "text": "Ondorioa zuzena da, hotel batean bukatzen diren etapek aldapa gutxiago izaten dutelako eta hotelean dutxa beroa hartzeko gogoak bidea errazago egiten duelako."
+      }
+     ],
+     "correctOptionId": "c"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · Campos de fresas · El semáforo nutricional",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). Preguntas abiertas 0/1.",
+ "stage": "DBH",
+ "grade": 3,
+ "language": "es",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Campos de fresas",
+     "body": "Jordi Sierra i Fabra (1997), Campos de fresas, Editorial SM. ISEI-IVEI, ED 2026, 4.º ESO, pp. 19–20.\n## CAPÍTULO 1\nAbrió los ojos cuando el primer zumbido del teléfono aún no había muerto y lo primero que se encontró fue con los dígitos verdes de su radio-reloj en la oscuridad de la noche.\nPor ello supo que la llamada no podía ser buena. Ninguna llamada telefónica lo es en la madrugada.\nAlargó el brazo justo en el momento en que sobrevenía el silencio entre el primer y el segundo zumbido, y tropezó con el vaso de agua depositado en la mesita de noche. Lo derribó. A su lado, su mujer también se agitó impulsada por el brusco despertar. Fue ella la que abrió la luz de su propia mesita.\nLa mano del hombre se aferró al auricular del teléfono. Lo descolgó mientras se incorporaba un poco para hablar y se lo llevó al oído. Su pregunta fue rápida, alarmada.\n- ¿Sí?\nEscuchó una voz neutra, opaca. Una voz desconocida.\n- ¿El señor Salas?\n- Yo mismo.\n- Verá, señor - la voz, de mujer, se tomó una especie de respiro. O más bien fue como si se dispusiera a tomar carrerilla -. Le llamo desde el Clínico. Me temo que ha sucedido algo delicado y necesitamos...\n- ¿Es mi hija? - saltó automáticamente él.\nSintió como su mujer se aferraba a su brazo.\n- Sí, señor Salas - continuó la voz, abierta y directamente -. Nos la han traído en bastante mal estado y... bueno, aún es pronto para decir nada, ¿entiende? Sería necesario que se pasara por aquí cuanto antes.\n- Pero... ¿está bien? -la tensión le hizo atropellarse, la presión de la mano de su esposa le hizo daño, su cabeza entró en una espiral de miedos y angustias-. Quiero decir... -Su hija ha tomado algún tipo de sustancia peligrosa, señor Sala. La han traído sus amigos y estamos haciendo lo posible por ella. Es cuanto puedo decirle.\nConfío en que cuando lleguen aquí tengamos mejores noticias.\n- Vamos inmediatamente.\n- Hospital Clínico. Entren por urgencias.\n- Gracias... sí, claro, gracias...\nSe quedó con el teléfono en la mano, sin apenas darse cuenta de que su mujer ya estaba en pie. Después la miró.\n- ¿Un accidente de coche? - apenas sí consiguió articular palabra ella.\n- No, dicen que se ha... tomado algo - exhaló él.\nLa incomprensión empezó a abrirse camino por sus mentes.\n- ¿Qué? - fue lo único que logró decir su esposa por entre las brumas de su nueva realidad."
+    },
+    {
+     "title": "El semáforo nutricional",
+     "body": "Texto adaptado de la revista Consumer en ISEI-IVEI, ED 2018, 4.º ESO, pp. 10–11.\n[[irudia:/probak/hirubide/dbh3-es-1.jpg|El semáforo nutricional]]\n[[irudia:/probak/hirubide/dbh3-es-2.jpg|El semáforo nutricional]]"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Desde dónde llaman al señor Salas?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Desde el colegio."
+      },
+      {
+       "id": "b",
+       "text": "Desde el Hospital Clínico."
+      },
+      {
+       "id": "c",
+       "text": "Desde la casa de unos amigos."
+      },
+      {
+       "id": "d",
+       "text": "Desde la comisaría."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Quiénes llevaron al hospital a la hija del señor Salas?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Sus padres."
+      },
+      {
+       "id": "b",
+       "text": "Dos profesores."
+      },
+      {
+       "id": "c",
+       "text": "Unos agentes."
+      },
+      {
+       "id": "d",
+       "text": "Sus amigos."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué papel desempeña la llamada en el capítulo?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Interrumpe una noche normal e introduce un problema que cambia la situación de la familia."
+      },
+      {
+       "id": "b",
+       "text": "Explica un conflicto que la familia ya había resuelto."
+      },
+      {
+       "id": "c",
+       "text": "Permite conocer la recuperación de la hija."
+      },
+      {
+       "id": "d",
+       "text": "Aclara un malentendido entre el padre y sus amigos."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Resume el capítulo en 3–4 oraciones con tus propias palabras. Incluye la situación inicial, qué se comunica por teléfono y qué cambia para la familia.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Recoge la llamada nocturna, que la hija está hospitalizada en mal estado tras tomar una sustancia y la reacción o urgencia de los padres.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Una llamada despierta al matrimonio de madrugada. Desde el hospital le dicen al padre que su hija está en mal estado tras tomar una sustancia. Los padres deben acudir y quedan preocupados y desconcertados. 0 si falta el hecho central, se altera o no hay resumen."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué indica que la mujer apriete el brazo del señor Salas mientras él escucha?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Que quiere que cuelgue porque tiene sueño."
+      },
+      {
+       "id": "b",
+       "text": "Que reconoce a la persona que llama."
+      },
+      {
+       "id": "c",
+       "text": "Que comparte su inquietud aunque todavía no conoce bien lo ocurrido."
+      },
+      {
+       "id": "d",
+       "text": "Que sabe con seguridad qué le ha pasado a su hija."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Un lector afirma que el comienzo crea tensión antes de revelar el motivo de la llamada. ¿Qué prueba apoya mejor esa afirmación?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "El texto indica el nombre del hospital al final."
+      },
+      {
+       "id": "b",
+       "text": "La llamada de madrugada y los gestos torpes del padre anuncian que algo va mal, pero todavía se desconoce el motivo."
+      },
+      {
+       "id": "c",
+       "text": "El padre da las gracias al terminar la llamada."
+      },
+      {
+       "id": "d",
+       "text": "La madre pregunta por un accidente después de la llamada."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Cuántos gramos de grasa indica la etiqueta 4 por ración?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "0,9 g."
+      },
+      {
+       "id": "b",
+       "text": "1,5 g."
+      },
+      {
+       "id": "c",
+       "text": "7,2 g."
+      },
+      {
+       "id": "d",
+       "text": "9,0 g."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué aportan las cuatro etiquetas al texto explicativo?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Presentan los ingredientes de cuatro recetas."
+      },
+      {
+       "id": "b",
+       "text": "Establecen las necesidades concretas de cuatro personas."
+      },
+      {
+       "id": "c",
+       "text": "Ordenan los productos por precio."
+      },
+      {
+       "id": "d",
+       "text": "Muestran ejemplos de cómo se indican cantidades, porcentajes y colores por ración."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "En la etiqueta 4, ¿por qué aparecen juntas las cifras 7,2 g y 10 % en la columna de grasa?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Son dos maneras de expresar el aporte de grasa de la misma ración: en gramos y respecto a la referencia diaria."
+      },
+      {
+       "id": "b",
+       "text": "Una cifra corresponde a la grasa y la otra a los azúcares."
+      },
+      {
+       "id": "c",
+       "text": "Una cifra corresponde a una ración y la otra al peso del envase."
+      },
+      {
+       "id": "d",
+       "text": "El 10 % indica cuántas raciones caben en el envase."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Dos personas comen el mismo producto. Una toma una ración y otra toma dos. ¿Qué se deduce a partir de cómo se expresa la información?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Las dos han ingerido la misma cantidad porque el color coincide."
+      },
+      {
+       "id": "b",
+       "text": "La segunda ha ingerido el doble de lo indicado para una ración."
+      },
+      {
+       "id": "c",
+       "text": "La segunda ha ingerido solo el porcentaje indicado, pero no los gramos."
+      },
+      {
+       "id": "d",
+       "text": "La etiqueta cambia de color al duplicar la cantidad."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Es suficiente el porcentaje de la etiqueta para saber si un producto encaja en una dieta individual de 1.300 kcal?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Sí, porque los colores siempre usan la referencia de cada persona."
+      },
+      {
+       "id": "b",
+       "text": "Sí, porque el porcentaje ya tiene en cuenta lo comido durante el día."
+      },
+      {
+       "id": "c",
+       "text": "No, porque la etiqueta no ofrece ningún dato por ración."
+      },
+      {
+       "id": "d",
+       "text": "No por sí solo: se calcula con una referencia general y habría que considerar la pauta individual y la ración real."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Alguien dice: «Con mirar el color de las calorías ya puedo decidir qué producto me conviene». ¿Qué valoración está mejor justificada?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Es suficiente porque la energía resume todos los nutrientes."
+      },
+      {
+       "id": "b",
+       "text": "Es suficiente si las etiquetas pertenecen al mismo fabricante."
+      },
+      {
+       "id": "c",
+       "text": "El color orienta, pero deja fuera otros datos pertinentes, como la sal y el tamaño de la ración."
+      },
+      {
+       "id": "d",
+       "text": "El color no sirve porque la etiqueta solo informa del precio."
+      }
+     ],
+     "correctOptionId": "c"
+    }
+   ]
+  }
+ }
+}

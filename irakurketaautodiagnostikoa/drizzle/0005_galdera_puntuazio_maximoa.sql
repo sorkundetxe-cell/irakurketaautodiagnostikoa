@@ -1,0 +1,1 @@
+ALTER TABLE "questions" ADD COLUMN "max_score" integer DEFAULT 3 NOT NULL;

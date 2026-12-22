@@ -1,0 +1,201 @@
+{
+ "title": "Hirubide · ETS-ko Iñigoren 10 ezinbestekoak",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Irakasleak audioa gelan jartzen du (bi aldiz).",
+ "stage": "DBH",
+ "grade": 1,
+ "language": "eu",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "ETS-ko Iñigoren 10 ezinbestekoak",
+     "body": "Kaixo, Iñigo naiz eta hauek dira nire 10 ezinbestekoak:\nBeno, nere lehenengo ezinbestekoa zuritoa da. Ez da alkohola, bueno, alkohol asko edaten dudalako, baizik eta nik etxean egiten dut lan, eta arratsaldeko zortzietan-bederatzietan, ba, gustatzen zait kalera irtetzea, egun batzuk kalera irten gabe nagoelako, eta hori da erabiltzen dudan aitzakia. Nire bikoteari azaltzeko kalera irten behar naizela, buelta bat ematera, eta beti esaten diot:\n—Zer, zurito bat hartzen dugu?\nEta orduan berak esaten du:—Jo, zuritoarekin.\nBueno, zurito egunero, bueno, ez egunero, baina arratsalde batzuetan gustatzen zait zortzietan edo bederatzietan, ba, bat behintzat hartzea aitzakia moduan edo kalera ateratzeko.\nBueno, hurrengo ezinbestekoa gitarra da, suposatuko duzuenez. Beti gustatzen zait gitarra bat alboan izatea, eta gainera gustatzen zait normalean nagoen lekuetan hor gitarra bat egotea, ez? Nere etxean, lokalean, Yekoran, igual gurasoen etxean beste bat, eta kontatu behar dizuet gitarra hau da daukadan klasiko edo gitarra espainol bakarra.\nBigarren eskukoa erosi nuen Cash Convertersen, uste dut 50 eurotan erosi nuela, eta gaur egun gehien gustatzen zaidan gitarra dela konposatzeko. Eta gainera esango dizuet melodia polit asko., eder asko, «Zurekin batera»ren horren estribilloa, gitarra honekin osatu nuela eta, bueno, azkenean prezioa ez dela hain garrantzitsua sorkuntzarako.\nHurrengo ezinbestekoa, igeri egiteko betaurrekoak. Azkenean, 10–15 urte daramatzat igeri egiten, eta gainera da egiten dudan kirol bakarra. Ez asko, igual astean bitan edo hirutan joaten naiz, baina, bueno, beharrezkoa da nire bizitzan. Gainera, etxe ondoan badaukat igerileku publiko bat. Gasteizen gainera, 10 edo 15 daude, anuntzio Vitoria-Gasteiz, eta besterik gabe.\nHurrengo ezinbestekoa ordenagailua da. Lehen ez nuen hainbeste erabiltzen, baina gaur egun leku guztietara eraman behar dut. Pixkat ere, autonomoa naizenez, ba, hori da dakarren ondorio bat, ez? Egun osoa zaudela lan egiten, eta egia da gaur egun ez dudala bakarrik gitarra erabiltzen konposatzeko. Batzuetan ere beste abesti batzuk hartzen ditut, moldatzen ditut eta horien gainean hasten naiz abesten, eta horretarako ordenagailua erabiltzen dut, eta azkenean egun guztia nagoela ordenagailuarekin.\nIturria: Euskadi Gaztea. (2022). ETSko Iñigoren 10 ezinbestekoak. YouTube. (Moldatua)."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zenbat ordaindu zuen Iñigok konposatzeko gustukoen duen gitarra?",
+     "options": [
+      {
+       "id": "a",
+       "text": "50 euro."
+      },
+      {
+       "id": "b",
+       "text": "150 euro."
+      },
+      {
+       "id": "c",
+       "text": "200 euro."
+      },
+      {
+       "id": "d",
+       "text": "Ez zuen ezer ordaindu."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein kirol egiten duela dio Iñigok?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Korrika egiten du."
+      },
+      {
+       "id": "b",
+       "text": "Igeri egiten du."
+      },
+      {
+       "id": "c",
+       "text": "Bizikletan ibiltzen da."
+      },
+      {
+       "id": "d",
+       "text": "Pilota jokatzen du."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein da bideoaren gai nagusia?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gasteizen kirola egiteko tokirik onenak."
+      },
+      {
+       "id": "b",
+       "text": "Musika-tresnak erosteko eta konpontzeko aholkuak."
+      },
+      {
+       "id": "c",
+       "text": "Iñigok bere egunerokoan eta lanean ezinbestekotzat dituen gauzak eta ohiturak."
+      },
+      {
+       "id": "d",
+       "text": "ETS taldearen sorrerari eta lehen kontzertuei buruzko kontakizuna."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Nola aurkezten ditu Iñigok bere ezinbestekoak?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Objektuak prezioaren arabera ordenatzen ditu, eskaintza onena bilatzeko."
+      },
+      {
+       "id": "b",
+       "text": "Galdera berberak egiten dizkie beste musikari batzuei."
+      },
+      {
+       "id": "c",
+       "text": "Bere bizitza haurtzarotik gaur arte kontatzen du, urtez urte."
+      },
+      {
+       "id": "d",
+       "text": "Gauzak eta ohiturak banan-banan aipatzen ditu eta bere bizitzarekin lotzen ditu."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer ondorio atera daiteke Iñigok etxean, lokalean eta gurasoenean gitarra bana izatetik?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ideia bat bururatzen zaionean, gitarra eskura izan nahi du jotzeko edo sortzeko."
+      },
+      {
+       "id": "b",
+       "text": "Leku horietan guztietan gitarra-eskolak ematen ditu."
+      },
+      {
+       "id": "c",
+       "text": "Gitarrak leku horietan gordetzen ditu konpondu arte."
+      },
+      {
+       "id": "d",
+       "text": "Bilduma handia erakutsi nahi du."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zergatik da ordenagailua garrantzitsua Iñigoren lanean, autonomoa dela kontuan hartuta?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ordenagailua aisialdian bakarrik erabiltzen duelako."
+      },
+      {
+       "id": "b",
+       "text": "Lana berarekin eraman eta leku desberdinetan egin dezakeelako."
+      },
+      {
+       "id": "c",
+       "text": "Gitarra jo beharrean bideoak ikusten dituelako."
+      },
+      {
+       "id": "d",
+       "text": "Ordenagailuak lanerako ordutegi finkoa jartzen diolako."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Ikaskide batek dio konposatzeko gitarra garesti bat behar dela. Zein da bideoan oinarritutako erantzunik sendoena?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zuzena da, gitarra merkeak jotzen ikasteko bakarrik erabiltzen direlako."
+      },
+      {
+       "id": "b",
+       "text": "Zuzena da, Iñigok dendarik garestienak gomendatzen dituelako."
+      },
+      {
+       "id": "c",
+       "text": "Iñigoren esperientziak baieztapena zalantzan jartzen du: gustukoen duen gitarra bigarren eskukoa da eta 50 euro ordaindu zituen."
+      },
+      {
+       "id": "d",
+       "text": "Iñigoren esperientziak baieztapena zalantzan jartzen du: bere gitarra guztiak oparitu zizkioten."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Iñigok aipatutako ezinbestekoetatik, zein iruditzen zaizu baliagarriena berarentzat? Azaldu zure iritzia 1–2 esalditan, bideoan entzundako xehetasun bat erabiliz.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Hautua eta entzundako erabilera lotzen ditu.",
+      "0": "hautua bakarrik eman, loturarik gabeko azalpena edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "ordenagailua, lana berarekin eraman eta musika lantzeko erabiltzen duelako."
+     }
+    }
+   ]
+  }
+ }
+}

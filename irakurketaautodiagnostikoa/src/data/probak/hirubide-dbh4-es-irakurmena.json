@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · Siéntase cómodo con sus zapatillas deportivas · El lenguaje del éxito",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). Preguntas abiertas 0/1.",
+ "stage": "DBH",
+ "grade": 4,
+ "language": "es",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Siéntase cómodo con sus zapatillas deportivas",
+     "body": "PISA 2000, unidad liberada «Zapatillas», p. 25 de la recopilación española.\n[[irudia:/probak/hirubide/dbh4-es-1.jpg|Siéntase cómodo con sus zapatillas deportivas]]"
+    },
+    {
+     "title": "El lenguaje del éxito",
+     "body": "Claves del éxito en una entrevista de trabajo (Bego Stratègia, 2012, sin autor identificado en el dossier). ISEI-IVEI, ED 2026, 4.º ESO, p. 25.\n[[irudia:/probak/hirubide/dbh4-es-2.jpg|El lenguaje del éxito]]"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué dificultad atribuye el artículo a una zapatilla demasiado rígida?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Deja entrar el agua."
+      },
+      {
+       "id": "b",
+       "text": "Limita el movimiento."
+      },
+      {
+       "id": "c",
+       "text": "Sujeta poco el tobillo."
+      },
+      {
+       "id": "d",
+       "text": "Absorbe demasiado los golpes."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Según el texto, ¿qué requisito cobra especial importancia cuando se salta repetidamente?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "La impermeabilidad del cuero."
+      },
+      {
+       "id": "b",
+       "text": "La resistencia al impacto de un balón."
+      },
+      {
+       "id": "c",
+       "text": "La adaptación a terrenos irregulares."
+      },
+      {
+       "id": "d",
+       "text": "La amortiguación de los golpes."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Cómo se organiza el artículo?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Expone riesgos de lesión, presenta requisitos del calzado y explica cómo evitar problemas de humedad."
+      },
+      {
+       "id": "b",
+       "text": "Describe varios modelos de zapatillas y los ordena por precio."
+      },
+      {
+       "id": "c",
+       "text": "Narra la historia de un deportista que se recupera de una lesión."
+      },
+      {
+       "id": "d",
+       "text": "Compara resultados de clubes y termina recomendando dejar el deporte."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Resume el artículo en 3–4 oraciones. Recoge su idea principal y cómo se relacionan los riesgos descritos con las características que recomienda.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Relaciona prevención de lesiones con la elección del calzado e integra al menos dos requisitos pertinentes.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "El texto señala riesgos frecuentes en jóvenes deportistas y recomienda elegir un calzado adecuado para prevenirlos. Debe proteger y sujetar, dar estabilidad y amortiguar los impactos. También propone que mantenga los pies secos. 0 si enumera datos sin explicar la idea principal o la distorsiona."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "El texto pide evitar la humedad exterior y dejar que se evapore el sudor. ¿Qué se deduce para una zapatilla usada bajo la lluvia?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Basta con que el agua no entre, aunque se acumule sudor."
+      },
+      {
+       "id": "b",
+       "text": "La sujeción del tobillo sustituye a la protección frente al agua."
+      },
+      {
+       "id": "c",
+       "text": "Debe impedir la entrada de humedad exterior y permitir la salida de la interior."
+      },
+      {
+       "id": "d",
+       "text": "Debe calentarse por dentro para que el sudor desaparezca."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Qué información ayudaría más a comprobar si la recomendación sobre el cuero sigue siendo válida hoy?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "La fecha en que se diseñó el logotipo de una marca."
+      },
+      {
+       "id": "b",
+       "text": "La lista de deportes preferidos por quienes compran zapatillas."
+      },
+      {
+       "id": "c",
+       "text": "El precio de un modelo antiguo de cuero."
+      },
+      {
+       "id": "d",
+       "text": "Pruebas recientes que comparen materiales bajo las mismas condiciones de humedad y uso."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué gesto desaconseja expresamente el cartel para respetar el espacio de la otra persona?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Colocar un papel en su zona de la mesa."
+      },
+      {
+       "id": "b",
+       "text": "Mantener la espalda erguida."
+      },
+      {
+       "id": "c",
+       "text": "Mirar el entorno en algunos momentos."
+      },
+      {
+       "id": "d",
+       "text": "Mover las manos a la vista."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué relación tiene la imagen central con las explicaciones que la rodean?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Sustituye los consejos por una descripción del mobiliario."
+      },
+      {
+       "id": "b",
+       "text": "Sitúa en una misma entrevista los consejos sobre postura, espacio, mirada y gestos."
+      },
+      {
+       "id": "c",
+       "text": "Compara dos puestos de trabajo representados por la mesa."
+      },
+      {
+       "id": "d",
+       "text": "Muestra apartados que se deben seguir en estricto orden cronológico."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué se deduce al juntar los consejos sobre la mirada, las manos y la espalda?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Conviene permanecer inmóvil para controlar cada gesto."
+      },
+      {
+       "id": "b",
+       "text": "Lo más importante es mirar fijamente todo el tiempo."
+      },
+      {
+       "id": "c",
+       "text": "Es mejor ocultar las manos para no distraer."
+      },
+      {
+       "id": "d",
+       "text": "Se busca una actitud atenta y natural, con gestos visibles y sin rigidez."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Según la lógica del cartel, ¿por qué apoya la comunicación mover las manos al exponer un argumento?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Porque permite evitar todo contacto visual."
+      },
+      {
+       "id": "b",
+       "text": "Porque el gesto puede reforzar lo que se dice y ayudar a interpretar la intención."
+      },
+      {
+       "id": "c",
+       "text": "Porque el gesto sirve para sustituir todas las explicaciones verbales."
+      },
+      {
+       "id": "d",
+       "text": "Porque el gesto marca el turno del entrevistador."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Un compañero dice: «Si alguien aparta la mirada, necesariamente está inseguro». ¿Qué valoración se ajusta mejor al cartel?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Exagera: el cartel interpreta la falta de contacto visual como señal posible, pero aconseja combinar la mirada con la observación del entorno."
+      },
+      {
+       "id": "b",
+       "text": "Es exacto: el cartel exige mirar fijamente en todo momento."
+      },
+      {
+       "id": "c",
+       "text": "Es exacto: para el cartel, solo importa la dirección de la mirada."
+      },
+      {
+       "id": "d",
+       "text": "Exagera: el cartel no dice nada sobre el contacto visual."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Qué dato adicional sería más útil para valorar si estos consejos son aplicables a toda entrevista?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "La marca de la silla que aparece dibujada."
+      },
+      {
+       "id": "b",
+       "text": "El número de colores que usa el cartel."
+      },
+      {
+       "id": "c",
+       "text": "En qué contextos se observaron esos comportamientos y si se interpretaron igual en entrevistas distintas."
+      },
+      {
+       "id": "d",
+       "text": "El tamaño de la página en que se publicó."
+      }
+     ],
+     "correctOptionId": "c"
+    }
+   ]
+  }
+ }
+}

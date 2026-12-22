@@ -1,0 +1,386 @@
+{
+ "title": "Hirubide · El cuaderno de la taquilla 27",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). Preguntas abiertas 0/1.",
+ "stage": "DBH",
+ "grade": 1,
+ "language": "es",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "El cuaderno de la taquilla 27",
+     "body": "Fuente del texto y de las preguntas: ficha «El cuaderno de la taquilla 27» facilitada por Hirubide.\nEl lunes comenzó de una forma extraña. Cuando Nora llegó al instituto, encontró un pequeño cuaderno azul dentro de su mochila. No tenía nombre ni dibujos en la portada; solo una frase escrita con rotulador negro: “Si lees esto, no se lo enseñes a nadie”.\nNora miró a su alrededor. El pasillo estaba lleno de estudiantes, mochilas abiertas y conversaciones rápidas. Pensó que alguien quería gastarle una broma; aun así, abrió el cuaderno. En la primera página había una lista de fechas y lugares del instituto: la biblioteca, el gimnasio, el laboratorio de ciencias… Al lado de cada sitio aparecía una hora exacta.\n—Qué raro… —murmuró.\nAntes de seguir leyendo, sonó el timbre. Guardó el cuaderno rápidamente y entró en clase. Durante la explicación de Historia apenas pudo concentrarse; cada pocos minutos miraba la mochila, imaginando quién habría dejado aquello allí.\nEn el recreo decidió contárselo a Leo, su mejor amigo. Leo era curioso y siempre estaba buscando misterios donde los demás solo veían casualidades.\n—Seguro que alguien quiere asustarte —dijo él—; pero también puede ser una pista de algo importante.\nNora dudó unos segundos; después le enseñó el cuaderno. Leo pasó las páginas lentamente. En la última encontró una frase escrita con tinta roja: “La taquilla 27 guarda lo que todos olvidaron”.\nLos dos se miraron en silencio.\nAquella misma tarde esperaron a que el instituto quedara casi vacío. La taquilla 27 estaba al final de un pasillo poco iluminado, cerca del viejo salón de actos. Parecía más antigua que las demás; además, tenía una pegatina medio rota de un grupo de música que ya nadie escuchaba.\nLeo intentó abrirla.\n—Está cerrada.\n—Quizá necesitemos una llave —respondió Nora.\nEntonces escucharon unos pasos. Era Clara, la conserje del instituto. Llevaba una caja llena de carpetas y parecía sorprendida de verlos allí.\n—¿Qué hacéis en este pasillo a estas horas?\nNora pensó en esconder el cuaderno, pero ya era tarde. Clara lo vio enseguida. Durante unos segundos cambió de expresión; pasó de la sorpresa al nerviosismo.\n—¿Dónde habéis encontrado eso?\nLa voz de la mujer sonó más seria de lo habitual.\nNora explicó lo ocurrido. Clara dejó la caja en el suelo y suspiró lentamente.\n—Ese cuaderno pertenecía a un alumno llamado Iván —dijo—. Desapareció hace muchos años, cuando yo acababa de empezar a trabajar aquí.\nLeo abrió mucho los ojos.\n—¿Desapareció de verdad?\n—No exactamente —respondió Clara—; un día dejó de venir al instituto. Nadie volvió a saber de él porque su familia se marchó de la ciudad.\nClara sacó una pequeña llave del bolsillo.\n—Antes de irse, Iván me pidió que guardara algo en esa taquilla. Me dijo que alguien lo encontraría cuando fuera el momento adecuado.\nLa cerradura hizo un ruido seco al abrirse. Dentro solo había una caja metálica cubierta de polvo. Nora la abrió con cuidado. En el interior encontraron fotografías antiguas del instituto, entradas de conciertos, cartas y una libreta llena de historias escritas a mano.\n—Era como un diario —dijo Leo.\nEn la primera página podía leerse: “Las personas cambian, los lugares también; pero algunos recuerdos merecen permanecer”.\nNora sonrió. Había esperado encontrar un gran secreto, quizá algo peligroso o prohibido. Sin embargo, comprendió que el verdadero misterio no era la desaparición de Iván, sino la necesidad que tienen algunas personas de dejar una parte de sí mismas en los lugares importantes de su vida.\nCuando salieron del instituto, el cielo empezaba a oscurecer. Leo caminaba en silencio; Nora llevaba el cuaderno azul bajo el brazo. Por primera vez, sintió que el instituto escondía historias invisibles que casi nadie se detenía a mirar."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Cuál dirías que es el tema principal del relato?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Los peligros de investigar secretos"
+      },
+      {
+       "id": "b",
+       "text": "La importancia de los recuerdos y de dejar huella en los lugares importantes"
+      },
+      {
+       "id": "c",
+       "text": "La rivalidad entre estudiantes"
+      },
+      {
+       "id": "d",
+       "text": "El miedo a los lugares antiguos"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Dónde estaba la taquilla 27?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Junto a la biblioteca"
+      },
+      {
+       "id": "b",
+       "text": "En el gimnasio"
+      },
+      {
+       "id": "c",
+       "text": "Al final de un pasillo poco iluminado"
+      },
+      {
+       "id": "d",
+       "text": "Dentro del laboratorio"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Quién ayudó a Nora a investigar el misterio?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Clara"
+      },
+      {
+       "id": "b",
+       "text": "Iván"
+      },
+      {
+       "id": "c",
+       "text": "Su profesora de Historia"
+      },
+      {
+       "id": "d",
+       "text": "Leo"
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Por qué crees que Iván quiso dejar guardados sus recuerdos en el instituto?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Porque quería esconder algo ilegal"
+      },
+      {
+       "id": "b",
+       "text": "Porque esperaba volver pronto"
+      },
+      {
+       "id": "c",
+       "text": "Porque ese lugar había sido importante para él"
+      },
+      {
+       "id": "d",
+       "text": "Porque Clara se lo pidió"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué mensaje transmite el texto sobre los recuerdos y las personas?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Los recuerdos deben olvidarse con el tiempo"
+      },
+      {
+       "id": "b",
+       "text": "Solo los lugares importantes conservan recuerdos"
+      },
+      {
+       "id": "c",
+       "text": "Algunas personas necesitan dejar parte de sí mismas en los lugares importantes de su vida"
+      },
+      {
+       "id": "d",
+       "text": "Los recuerdos siempre provocan problemas"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Dónde encontró Nora el cuaderno azul?",
+     "options": [
+      {
+       "id": "a",
+       "text": "En la biblioteca"
+      },
+      {
+       "id": "b",
+       "text": "Dentro de su mochila"
+      },
+      {
+       "id": "c",
+       "text": "En la taquilla 27"
+      },
+      {
+       "id": "d",
+       "text": "Debajo de una mesa"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "En este relato hay un misterio que sigue sin ser resuelto… ¿cuál es?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Quién era Leo realmente"
+      },
+      {
+       "id": "b",
+       "text": "Quién metió el cuaderno en la mochila de Nora"
+      },
+      {
+       "id": "c",
+       "text": "Quién escribió las historias de la libreta"
+      },
+      {
+       "id": "d",
+       "text": "De qué conocía Clara a Iván"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué había dentro de la taquilla?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Un ordenador antiguo"
+      },
+      {
+       "id": "b",
+       "text": "Una caja metálica con recuerdos y escritos"
+      },
+      {
+       "id": "c",
+       "text": "Dinero y joyas"
+      },
+      {
+       "id": "d",
+       "text": "Libros de texto viejos"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Por qué se puso Clara nerviosa al ver el cuaderno?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Porque pensaba que era peligroso"
+      },
+      {
+       "id": "b",
+       "text": "Porque reconoció que pertenecía a Iván y le recordó el pasado"
+      },
+      {
+       "id": "c",
+       "text": "Porque no quería que Nora y Leo estuvieran allí"
+      },
+      {
+       "id": "d",
+       "text": "Porque había perdido la llave"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué frase estaba escrita en la portada del cuaderno?",
+     "options": [
+      {
+       "id": "a",
+       "text": "“No abras este cuaderno”"
+      },
+      {
+       "id": "b",
+       "text": "“Todo misterio tiene solución”"
+      },
+      {
+       "id": "c",
+       "text": "“Si lees esto, no se lo enseñes a nadie”"
+      },
+      {
+       "id": "d",
+       "text": "“La verdad está en la taquilla”"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Desde cuándo está la taquilla 27 sin usarse?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Desde el curso anterior"
+      },
+      {
+       "id": "b",
+       "text": "Desde hacía muchos años"
+      },
+      {
+       "id": "c",
+       "text": "Desde el verano pasado"
+      },
+      {
+       "id": "d",
+       "text": "Desde que Clara empezó el instituto como alumna"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Quién tenía la llave para abrir la taquilla?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Leo"
+      },
+      {
+       "id": "b",
+       "text": "Nora"
+      },
+      {
+       "id": "c",
+       "text": "Clara"
+      },
+      {
+       "id": "d",
+       "text": "El director del instituto"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Resume el relato completo en un solo texto. Cuenta con tus propias palabras cómo empieza el misterio, qué descubren los personajes y cómo termina la historia.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Recoge el hallazgo del cuaderno, lo que Nora y Leo descubren en la taquilla con ayuda de Clara y la reflexión final.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Nora encuentra un cuaderno en su mochila y, con Leo, sigue una pista hasta la taquilla 27. Clara les cuenta que pertenecía a Iván y les ayuda a abrirla. Allí encuentran sus recuerdos y Nora comprende que el instituto guarda historias de las personas que pasaron por él."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Esperabas ese final? ¿Cuál sería para ti un verdadero misterio? Escribe una idea para otro posible final.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Expresa si esperaba el final, indica qué le parecería un misterio y propone un final coherente.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "No lo esperaba. Para mí el misterio era quién dejó el cuaderno. En otro final, Clara admitiría que lo dejó para que alguien encontrara las cartas de Iván."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "A pesar de que el mensaje dice “no se lo enseñes a nadie”, Nora se lo cuenta a Leo. ¿Qué te parece eso? ¿Es justificable?",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Da una valoración y la justifica con la situación del relato.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Sí, porque confía en Leo y necesita ayuda para entender la pista o No, porque el aviso era claro y no sabía de quién era el cuaderno."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Crees que las personas necesitan dejar huella en los lugares importantes de su vida? Razona tu respuesta.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Toma una postura y la razona.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Sí, porque unas fotos pueden conservar lo que un lugar significó para alguien o No siempre, porque se pueden guardar los recuerdos en privado."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Por qué crees que el autor termina el relato con Nora pensando en “historias invisibles”?",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Relaciona la expresión con el efecto del cierre o el tema del relato.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "El final invita a pensar en las vidas de otras personas que pasaron por el instituto, igual que Iván, y cuyas historias nadie conoce."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Identifica un hecho del relato y una opinión de algún personaje.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Distingue un hecho del relato y una opinión que figure en él.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "Nora encontró el cuaderno dentro de su mochila. Acepte como opinión la reflexión de Nora sobre por qué algunas personas dejan parte de sí mismas en lugares importantes."
+     }
+    }
+   ]
+  }
+ }
+}

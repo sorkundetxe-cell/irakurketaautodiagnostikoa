@@ -229,6 +229,8 @@ export const tests = pgTable("tests", {
   stage: stage("stage").notNull(),
   grade: integer("grade"), // null = etapako maila guztietarako
   language: text("language").notNull().default("eu"),
+  // IRAKURMENA (irakurriaren ulermena) | ENTZUMENA (entzunaren ulermena: testua transkripzioa da, ikasleari ez zaio erakusten)
+  skill: text("skill").notNull().default("IRAKURMENA"),
   active: boolean("active").notNull().default(true),
   schoolId: text("school_id").references(() => schools.id), // null = plataforma osorako
   createdAt: createdAt(),
@@ -257,7 +259,7 @@ export const passages = pgTable("passages", {
 });
 
 export type Option = { id: string; text: string };
-export type RubricLevels = { "3": string; "2": string; "1": string; "0": string };
+export type RubricLevels = Partial<{ "3": string; "2": string; "1": string; "0": string }>;
 
 export const questions = pgTable("questions", {
   id: id(),
@@ -272,6 +274,8 @@ export const questions = pgTable("questions", {
   options: jsonb("options").$type<Option[]>(),
   correctOptionId: text("correct_option_id"),
   rubric: jsonb("rubric").$type<RubricLevels>(),
+  // Galdera irekien puntuazio maximoa: 3 (0-3 errubrika, lehenetsia) edo 1 (zuzena/okerra), 2…
+  maxScore: integer("max_score").notNull().default(3),
   modelAnswers: jsonb("model_answers").$type<RubricLevels>(),
 });
 
@@ -292,6 +296,8 @@ export const testSessions = pgTable(
       .references(() => staffUsers.id),
     openedAt: timestamp("opened_at", { withTimezone: true }).notNull().defaultNow(),
     closedAt: timestamp("closed_at", { withTimezone: true }),
+    // Paperean egindako proba ordenagailura pasatzeko: ikasleari ez zaio testua erakusten, galderak bakarrik
+    paperMode: boolean("paper_mode").notNull().default(false),
   },
   (t) => [index("ts_group_idx").on(t.groupId)],
 );
@@ -477,4 +483,3 @@ export const interventionStudentRelations = relations(interventionStudents, ({ o
   intervention: one(interventions, { fields: [interventionStudents.interventionId], references: [interventions.id] }),
   student: one(students, { fields: [interventionStudents.studentId], references: [students.id] }),
 }));
-

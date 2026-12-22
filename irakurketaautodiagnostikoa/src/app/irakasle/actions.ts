@@ -198,7 +198,8 @@ export async function openSession(_: ActionState, form: FormData): Promise<Actio
     where: and(eq(schema.testForms.testId, testId), eq(schema.testForms.version, "B")),
   });
   const version = phase === "INITIAL" || !hasB ? "A" : "B";
-  const [s] = await db.insert(schema.testSessions).values({ groupId, testId, phase, version, openedById: u.id }).returning();
+  const paperMode = form.get("paperMode") === "on";
+  const [s] = await db.insert(schema.testSessions).values({ groupId, testId, phase, version, openedById: u.id, paperMode }).returning();
   await audit({ kind: "staff", id: u.id }, u.schoolId, "session.opened", s.id);
   revalidatePath("/irakasle/saioak");
   return {
@@ -231,6 +232,22 @@ export async function closeSession(form: FormData) {
   revalidatePath("/irakasle/saioak");
 }
 
+/** Saiakera bat behin betiko ezabatu (adib. irakasleek probatzeko egindakoak). Erantzunak ere ezabatzen dira. */
+export async function deleteAttempt(form: FormData) {
+  const attemptId = String(form.get("attemptId"));
+  const a = await db.query.attempts.findFirst({ where: eq(schema.attempts.id, attemptId) });
+  if (!a) throw new Error("Ez da aurkitu.");
+  const { u } = await sessionForStaff(a.sessionId);
+  if (form.get("confirm") !== "EZABATU") throw new Error("Berretsi behar da.");
+  await db.transaction(async (tx) => {
+    await tx.delete(schema.answers).where(eq(schema.answers.attemptId, a.id));
+    await tx.delete(schema.attempts).where(eq(schema.attempts.id, a.id));
+  });
+  await audit({ kind: "staff", id: u.id }, u.schoolId, "attempt.deleted", a.id, { studentId: a.studentId, sessionId: a.sessionId, status: a.status });
+  revalidatePath(`/irakasle/saioak/${a.sessionId}`);
+  revalidatePath("/irakasle/saioak");
+}
+
 /** Ikasle batek proba berriro egin dezan baimendu (aurreko erantzunak mantentzen dira, editagarri). */
 export async function allowRetake(form: FormData) {
   const attemptId = String(form.get("attemptId"));
@@ -249,16 +266,17 @@ export async function saveGrades(_: ActionState, form: FormData): Promise<Action
   const answerIds = form.getAll("answerId").map(String);
   if (!answerIds.length) return { error: "Ez dago zuzentzekorik." };
   const rows = await db
-    .select({ id: schema.answers.id, attemptId: schema.answers.attemptId, sessionId: schema.attempts.sessionId })
+    .select({ id: schema.answers.id, attemptId: schema.answers.attemptId, sessionId: schema.attempts.sessionId, maxScore: schema.questions.maxScore })
     .from(schema.answers)
     .innerJoin(schema.attempts, eq(schema.attempts.id, schema.answers.attemptId))
+    .innerJoin(schema.questions, eq(schema.questions.id, schema.answers.questionId))
     .where(inArray(schema.answers.id, answerIds));
   if (rows.some((r) => r.sessionId !== sessionId)) return { error: "Ez dago baimenik." };
   let n = 0;
   for (const r of rows) {
     const raw = form.get(`score_${r.id}`);
     if (raw === null || raw === "") continue;
-    const score = z.coerce.number().int().min(0).max(3).parse(raw);
+    const score = z.coerce.number().int().min(0).max(r.maxScore).parse(raw);
     await db
       .update(schema.answers)
       .set({

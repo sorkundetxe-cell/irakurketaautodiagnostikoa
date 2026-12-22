@@ -110,3 +110,19 @@ export async function createDemo(
     return { error: e instanceof Error ? e.message : "Errorea demo-ikastetxea sortzean." };
   }
 }
+
+/** Biltegian prest dauden probak inportatu (fitxategi bat edo guztiak). Izenburu bera duena ez da berriz sartzen. */
+export async function importBundled(form: FormData) {
+  const admin = await requireStaff(["ADMIN"]);
+  const { BUNDLED_TESTS } = await import("@/data/probak");
+  const which = String(form.get("file") ?? "");
+  const existing = new Set((await db.query.tests.findMany({ columns: { title: true } })).map((t) => t.title));
+  for (const b of BUNDLED_TESTS) {
+    if (which !== "*" && b.file !== which) continue;
+    const parsed = testImportSchema.safeParse(b.data);
+    if (!parsed.success || existing.has(parsed.data.title)) continue;
+    const id = await insertTest(parsed.data, null);
+    await audit({ kind: "staff", id: admin.id }, null, "test.imported", id, { file: b.file });
+  }
+  revalidatePath("/admin/probak");
+}

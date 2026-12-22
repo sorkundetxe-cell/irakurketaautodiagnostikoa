@@ -54,3 +54,14 @@ export function groupName(g: { stage: string; grade: number; letter: string }): 
 export const STAGE_MAX_GRADE = { LH: 6, DBH: 4 } as const;
 
 export const LANGUAGE_LABEL: Record<string, string> = { eu: "Euskara", es: "Gaztelania", en: "Ingelesa" };
+
+export const SKILLS = ["IRAKURMENA", "ENTZUMENA"] as const;
+export type Skill = (typeof SKILLS)[number];
+export const SKILL_LABEL: Record<string, string> = { IRAKURMENA: "Irakurmena", ENTZUMENA: "Entzumena" };
+
+/** Proba baten izena maila eta motarekin: «DBH1 · Azken partida (Entzumena)». */
+export function testLabel(t: { title: string; stage?: string | null; grade?: number | null; skill?: string | null }) {
+  const lvl = t.stage ? `${t.stage}${t.grade ?? ""} · ` : "";
+  const sk = t.skill === "ENTZUMENA" ? " (Entzumena)" : "";
+  return `${lvl}${t.title}${sk}`;
+}

@@ -1,0 +1,201 @@
+{
+ "title": "Hirubide · Alkatearen agindua",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Irakasleak audioa gelan jartzen du (bi aldiz).",
+ "stage": "DBH",
+ "grade": 2,
+ "language": "eu",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Alkatearen agindua",
+     "body": "Iturria: ISEI-IVEI, DBH2ko euskarazko ED item liberatuak. Euskadi Irratia, Faktoria (2002).\nJatorrizko koadernoa · ISEI-IVEI, DBH2ko irakasleen materiala (23.–24. or.)\n—Alkatea.\n—Garaiak aldatu egiten direla esatea ere ez dago sobera, albistea ikusi eta gero. Eta zuk zeri erreparatu diozu oraingoan?\n—Gazteen egoerari.\n—Zer zaude, gazteei begira jarrita?\n—Gazteen parrandari.\n—Adina pasa zaizu, ba, zuri!\n—Gaurko gazteak eta garai batekoak ez dira berdinak. Gure garaian, juergara ateratzeko, edo kalera ateratzeko, edo gauez ateratzeko, zer egin behar izaten genuen?\n—Uf, eztabaida ugari izan etxean!\n—Hori da!\n—Eta hortik batzuetan peloteoa bai ederra!\n—Bai, baita, baita.\n—Eta dena gurasoak konbentzitzeko, ezta? Bueno, gurasoak kalera ateratzeko baimena emateko. Eta hori guztia, asko, amorragarria iruditu arren, ba normala ere. Baina gaurko gazteek besterena den baimena ere behar dute.\n—Noren baimena, eta?\n—Alkatearena, behintzat Kanaria Handiko alkatearena. Eta, ba, zera egin behar du: toque de queda ezarri hamasei urtez azpikoentzat. Gaueko hamaiketatik aurrera ez daitezela inola ere hamasei urtez azpiko horiek kalean ibili.\n—Eta zergatik izan da guztiori, entzun da?\n—Alkateak berak dioenez, Antonio Moralesek berak dioenez, ez omen du inoren askatasunik murriztu nahi, baizik eta norberaren askatasunaren erabilera maltzurra galarazi. Alkateak esana: hamasei urtez behekoak hamaiketarako etxean egon daitezela.\n—Kanaria Handian?\n—Agüimesen. Gurasoek banan-banan, beren seme-alaba bakoitzari zer egin behar duen eta zer egiten duen ezin omen diote kontrolatu. Eta denak elkar hartuta, eta inor ez badabil kalean, etxeko semea edo alaba bakarrik ere ez. Eta horrela, horrexegatik, toque de queda.\n—Eta gauza bat: hamaiketatik aurrera balebil gaztea kalean?\n—Ba, zigorraren bat izango omen du, baina ez du zehaztu zenbatekoa edo nolakoa.\n—Apuntatuta geratu da, hamaiketarako etxean. Asteburua bada, ordea, edo jaieguna, gauerdian. Errauskine, bueno, bueno. Eta hala bazan edo ez bazan, zigorra Agüimeseko plazan.\n—Eta ez da ipuinetako kontua.\n—Ez, ez. Benetakoa da. Aizu…"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer dio Agüimeseko alkatearen aginduak?",
+     "options": [
+      {
+       "id": "a",
+       "text": "16 urtez azpikoek gauerdirako etxean egon behar dute."
+      },
+      {
+       "id": "b",
+       "text": "18 urtez azpikoek 23:00etarako etxean egon behar dute."
+      },
+      {
+       "id": "c",
+       "text": "16 urtez azpikoek ezin dute 23:00etatik aurrera kalean ibili."
+      },
+      {
+       "id": "d",
+       "text": "Gazteek asteburuetan bakarrik behar dute kalera irteteko baimena."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer jakin da araua haustearen zigorrari buruz?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zigorra egongo dela aipatu dute, baina nolakoa izango den zehaztu gabe."
+      },
+      {
+       "id": "b",
+       "text": "Isunaren zenbatekoa jakinarazi dute."
+      },
+      {
+       "id": "c",
+       "text": "Zigorra gurasoek erabakiko dutela esan dute."
+      },
+      {
+       "id": "d",
+       "text": "Arauak ez duela zigorrik izango adierazi dute."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein da elkarrizketaren gai nagusia?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gazteek asteburuan zer egin ohi duten."
+      },
+      {
+       "id": "b",
+       "text": "Udalak gazteen gaueko irteerei muga ezarri izana eta erabaki horren arrazoiak."
+      },
+      {
+       "id": "c",
+       "text": "Gurasoek gaur egun etxeko lanak nola banatzen dituzten."
+      },
+      {
+       "id": "d",
+       "text": "Agüimeseko jaietan zer jarduera antolatzen diren."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Nola antolatzen dute hizlariek elkarrizketa?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Zigorrak zerrendatu eta gero udalaren beste bi neurri aurkezten dituzte."
+      },
+      {
+       "id": "b",
+       "text": "Alkatearekin elkarrizketa egin eta gero gazteen erantzunak biltzen dituzte."
+      },
+      {
+       "id": "c",
+       "text": "Udal-erabakia azaldu eta gero istorio bat kontatzen dute gai nagusia aldatzeko."
+      },
+      {
+       "id": "d",
+       "text": "Lehengo baimenak gogoratu, udal-erabakia azaldu eta hura betearazteaz hitz egiten dute."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Alkatearen azalpenetik, zer arazo konpondu nahi duela ondoriozta daiteke?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gazteek gurasoen baimena oso goiz eskatzea."
+      },
+      {
+       "id": "b",
+       "text": "Gurasoek gaueko ordutegi bera adostu ezina asteburuetan soilik."
+      },
+      {
+       "id": "c",
+       "text": "Familia bakoitzari bere aldetik zaila egiten zaion kontrola arau komun baten bidez egitea."
+      },
+      {
+       "id": "d",
+       "text": "Gazte guztiek herriko jaietara joan nahi izatea."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer adierazteko aipatzen dute Errauskine amaieran?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Agindua alegiazko ipuin batetik hartu dutela esateko."
+      },
+      {
+       "id": "b",
+       "text": "Etxera ordu jakin baterako itzuli beharra modu umoretsuan azaltzeko."
+      },
+      {
+       "id": "c",
+       "text": "Gurasoek gauerdia aukeratu zutela esateko."
+      },
+      {
+       "id": "d",
+       "text": "Gazteek mozorrotuta irten behar zutela adierazteko."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zer informazio litzateke egokiena arauak nahi zuten eragina izan ote zuen jakiteko?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Alkateak neurria iragartzeko zenbat denbora behar izan zuen."
+      },
+      {
+       "id": "b",
+       "text": "Irratsaioaren entzule kopurua."
+      },
+      {
+       "id": "c",
+       "text": "Agüimesek urtean zenbat jai ospatzen dituen."
+      },
+      {
+       "id": "d",
+       "text": "Arindu nahi zuten arazoari buruzko datuak, aginduaren aurreko eta ondorengo gau parekoetan."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Egokia iruditzen zaizu gazte guztiei ordutegi bera ezartzea? Eman zure iritzia 1–2 esalditan, eta erabili entzundako datu edo arrazoi bat.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Jarrera argia eman eta entzundako datu edo arrazoi batekin lotzen du.",
+      "0": "Iritzia bakarrik, loturarik gabeko arrazoia edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "Zentzuzkoa iruditzen zait arau bera ezartzea, alkatearen arabera familiei banaka zaila egiten zaielako gaueko irteerak kontrolatzea."
+     }
+    }
+   ]
+  }
+ }
+}
