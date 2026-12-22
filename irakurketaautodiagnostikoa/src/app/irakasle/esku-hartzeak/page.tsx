@@ -7,7 +7,7 @@ import { YearPicker } from "@/components/YearPicker";
 import { accessibleGroupIds } from "@/lib/access";
 import { requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, DIMENSIONS, groupName, MODE_LABEL } from "@/lib/labels";
-import { groupSummary } from "@/lib/results";
+import { groupSummary, groupTestKinds } from "@/lib/results";
 import { SUPPORT_THRESHOLD } from "@/lib/scoring";
 import { resolveYear } from "@/lib/years";
 import { createIntervention } from "../actions";
@@ -27,7 +27,7 @@ export default async function Page({ searchParams }: { searchParams: { ikasturte
       })
     : [];
   const groupId = ids.includes(searchParams.taldea ?? "") ? searchParams.taldea! : groups[0]?.id;
-  const summary = groupId ? await groupSummary(groupId) : [];
+  const summary = groupId ? await groupSummary(groupId, (await groupTestKinds(groupId))[0]) : [];
   const today = new Date().toISOString().slice(0, 10);
 
   return (

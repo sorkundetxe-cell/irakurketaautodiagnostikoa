@@ -1,0 +1,201 @@
+{
+ "title": "Hirubide · Perfil peninsular",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). El profesorado reproduce el audio en clase (dos veces).",
+ "stage": "DBH",
+ "grade": 4,
+ "language": "es",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Perfil peninsular",
+     "body": "Fuente: audio de los ítems liberados de la Evaluación Diagnóstica de 2018, ISEI-IVEI. Se transcriben las tres cuñas de un pase.\n## Primera cuña · Hostelería\n—¡Atención! Detectada avería en máquina de café.\n—¿Qué pasa con esa freidora?\n—¡Necesitamos bajar la temperatura!\n—¡El botellero no funciona!\n—¡Cuidado con esos vasos, son muy delicados!\nCuando tienes un negocio de hostelería, no estás para asumir riesgos. En Perfil Peninsular contamos con productos de primera calidad para el profesional hostelero y, además, te ofrecemos todo el asesoramiento que necesitas, con la garantía de más de treinta años de experiencia.\nPerfil Peninsular, en polígono San Gregorio de Pozoblanco. Teléfono: 957 77 14 01. La calidad que se ve, se nota y que tú exiges. Perfil Peninsular, de profesional a profesional.\n## Segunda cuña · Calidad y servicio\nLa calidad está llena de normas, propiedades de un producto, características, atributos. Y para el profesional hostelero, solo una forma de medirla: funcionalidad, comportamiento, durabilidad, asistencia y soporte técnico.\nEn Perfil Peninsular, la calidad es nuestro principio. El compromiso de atención a nuestros clientes, nuestra vocación. Disponemos de un amplio stock de productos para satisfacer las necesidades del profesional hostelero, sea lo que sea, cuando tú lo necesites.\n## Tercera cuña · Hogar, decoración y regalo\n—Lo siento, Andrea, no puedo ir. A las cuatro he de ir a recoger el cuadro para el salón. A las cuatro y media, el reloj que encargué para la cocina. A las cinco, la vajilla. A las seis, el regalo para mi prima Ana. ¡Me va a dar algo!\n—No te compliques. Cuando se trata de hogar, decoración y regalo, yo lo tengo claro. Perfil Peninsular, donde buscar y elegir es más fácil de lo que imaginas.\nPerfil Peninsular, plaza del Mercado de Abastos, Pozoblanco. Teléfono: 957 13 08 60. Para regalar o decorar, en Perfil Peninsular hacemos fácil lo difícil."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué profesional aparece como destinatario de la publicidad?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Un periodista."
+      },
+      {
+       "id": "b",
+       "text": "Un médico."
+      },
+      {
+       "id": "c",
+       "text": "Un técnico de sonido."
+      },
+      {
+       "id": "d",
+       "text": "Un profesional de la hostelería."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué servicio menciona la empresa como respaldo de la calidad de sus productos?",
+     "options": [
+      {
+       "id": "a",
+       "text": "El reparto de folletos."
+      },
+      {
+       "id": "b",
+       "text": "El soporte técnico."
+      },
+      {
+       "id": "c",
+       "text": "El diseño de menús."
+      },
+      {
+       "id": "d",
+       "text": "La formación en idiomas."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué propósito comparten las tres cuñas?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Convencer al público de que acuda a la empresa para resolver necesidades profesionales o de compra."
+      },
+      {
+       "id": "b",
+       "text": "Contar la historia del comercio local."
+      },
+      {
+       "id": "c",
+       "text": "Informar de una nueva normativa de hostelería."
+      },
+      {
+       "id": "d",
+       "text": "Enseñar a reparar aparatos domésticos."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué estructura comparten el inicio de la primera y el de la tercera cuña?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Primero dan la dirección de la empresa."
+      },
+      {
+       "id": "b",
+       "text": "Primero enumeran marcas de productos."
+      },
+      {
+       "id": "c",
+       "text": "Primero presentan una dificultad que la empresa puede ayudar a resolver."
+      },
+      {
+       "id": "d",
+       "text": "Primero explican el origen del nombre comercial."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué busca sugerir el lema «de profesional a profesional»?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Que la empresa conoce el trabajo de su clientela y puede atender sus necesidades."
+      },
+      {
+       "id": "b",
+       "text": "Que los clientes deben reparar por sí mismos lo que compran."
+      },
+      {
+       "id": "c",
+       "text": "Que los productos solo se anuncian en revistas especializadas."
+      },
+      {
+       "id": "d",
+       "text": "Que cualquier comprador debe acreditar un título."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué significa «hacemos fácil lo difícil» en la última cuña?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Que la empresa concede plazos de pago especiales."
+      },
+      {
+       "id": "b",
+       "text": "Que su variedad de productos facilita encontrar un regalo."
+      },
+      {
+       "id": "c",
+       "text": "Que los productos anunciados son difíciles de utilizar."
+      },
+      {
+       "id": "d",
+       "text": "Que comprar exige una cita previa."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Quien oye solo la segunda cuña quiere contactar con la empresa. ¿Qué información echaría en falta?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Un ejemplo del tipo de producto."
+      },
+      {
+       "id": "b",
+       "text": "La idea de calidad que transmite la empresa."
+      },
+      {
+       "id": "c",
+       "text": "Datos de ubicación o de contacto."
+      },
+      {
+       "id": "d",
+       "text": "La referencia general a la clientela."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Valora si plantear un problema al principio de una cuña ayuda a convencer al oyente. Justifica tu respuesta aludiendo a la primera o a la tercera cuña.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Formula una valoración y la vincula a cómo una cuña plantea la necesidad y presenta la oferta.",
+      "0": "No cumple el criterio, no se relaciona o está en blanco."
+     },
+     "modelAnswers": {
+      "1": "En la tercera es eficaz porque parte de la dificultad de encontrar un regalo y presenta la variedad de la tienda como solución. 0 si solo opina o no lo enlaza con una cuña."
+     }
+    }
+   ]
+  }
+ }
+}

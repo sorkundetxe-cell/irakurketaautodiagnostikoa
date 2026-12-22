@@ -1,4 +1,5 @@
 "use client";
+import { PassageBody } from "@/components/PassageBody";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { saveAnswer, submitAttempt } from "../../actions";
@@ -11,6 +12,7 @@ export default function TestRunner({
   sessionId,
   title,
   passages,
+  mode = "online",
   questions,
   initial,
   largeText,
@@ -19,6 +21,7 @@ export default function TestRunner({
   sessionId: string;
   title: string;
   passages: P[];
+  mode?: "online" | "paper" | "listening" | "paper-listening";
   questions: Q[];
   initial: Record<string, string>;
   largeText: boolean;
@@ -65,6 +68,7 @@ export default function TestRunner({
     return () => window.removeEventListener("beforeunload", h);
   }, [status]);
 
+  const paper = mode === "paper" || mode === "paper-listening";
   const answered = questions.filter((q) => (values[q.id] ?? "").trim() !== "").length;
   const byPassage = passages.map((p) => ({ p, qs: questions.filter((q) => q.passageId === p.id) }));
   const orphan = questions.filter((q) => !q.passageId || !passages.some((p) => p.id === q.passageId));
@@ -92,7 +96,11 @@ export default function TestRunner({
               value={values[q.id] ?? ""}
               onChange={(e) => onChange(q, e.target.value)}
               onBlur={(e) => onChange(q, e.target.value, true)}
-              placeholder="Idatzi zure erantzuna zure hitzekin. Esan testuko zein zatitan oinarritzen zaren."
+              placeholder={
+                paper
+                  ? "Kopiatu paperean idatzi duzun erantzuna, zehatz-mehatz."
+                  : "Idatzi zure erantzuna zure hitzekin. Esan testuko zein zatitan oinarritzen zaren."
+              }
               maxLength={5000}
             />
           </>
@@ -112,15 +120,29 @@ export default function TestRunner({
           <input type="checkbox" checked={big} onChange={(e) => setBig(e.target.checked)} /> Letra handia
         </label>
       </div>
-      <p className="alert-info">Zure erantzunak automatikoki gordetzen dira. Konexioa galtzen bada, sartu berriro eta jarraitu utzitako lekutik.</p>
+      {paper ? (
+        <p className="alert-info">
+          <b>Paperean egindako proba pasatzen ari zara.</b> Markatu eta kopiatu paperean jarri dituzun erantzun berberak, aldatu gabe. Erantzunak automatikoki gordetzen dira.
+        </p>
+      ) : mode === "listening" ? (
+        <p className="alert-info">
+          <b>Entzumen-proba.</b> Irakasleak entzungaia jarriko du. Entzun arretaz eta erantzun galderei. Erantzunak automatikoki gordetzen dira.
+        </p>
+      ) : (
+        <p className="alert-info">Zure erantzunak automatikoki gordetzen dira. Konexioa galtzen bada, sartu berriro eta jarraitu utzitako lekutik.</p>
+      )}
       {message && <p className="alert-error" role="alert">{message}</p>}
 
       {byPassage.map(({ p, qs }) => (
         <section key={p.id} className="space-y-4">
-          <article className="card">
-            <h2 className="h2 mb-3">{p.title}</h2>
-            <div className="reading-text whitespace-pre-line" lang={language}>{p.body}</div>
-          </article>
+          {p.body ? (
+            <article className="card">
+              <h2 className="h2 mb-3">{p.title}</h2>
+              <PassageBody body={p.body} lang={language} />
+            </article>
+          ) : (
+            byPassage.length > 1 && <h2 className="h2 border-b border-stone-200 pb-1">{p.title}</h2>
+          )}
           {qs.map(renderQ)}
         </section>
       ))}

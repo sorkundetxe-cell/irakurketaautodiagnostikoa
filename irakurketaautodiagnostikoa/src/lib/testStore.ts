@@ -8,7 +8,7 @@ export async function insertTest(t: TestImport, schoolId: string | null, tx?: Tx
   const run = async (q: Tx) => {
     const [test] = await q
       .insert(schema.tests)
-      .values({ title: t.title, description: t.description ?? null, stage: t.stage, grade: t.grade ?? null, language: t.language, schoolId })
+      .values({ title: t.title, description: t.description ?? null, stage: t.stage, grade: t.grade ?? null, language: t.language, skill: t.skill, schoolId })
       .returning();
     for (const v of ["A", "B"] as const) {
       const f = t.forms[v];
@@ -29,7 +29,8 @@ export async function insertTest(t: TestImport, schoolId: string | null, tx?: Tx
           prompt: qu.prompt,
           options: qu.type === "SINGLE_CHOICE" ? qu.options : null,
           correctOptionId: qu.type === "SINGLE_CHOICE" ? qu.correctOptionId : null,
-          rubric: qu.type === "OPEN" ? qu.rubric : null,
+          rubric: qu.type === "OPEN" ? (qu.rubric as never) : null,
+          maxScore: qu.type === "OPEN" ? qu.maxScore : 1,
           modelAnswers: qu.type === "OPEN" ? ((qu.modelAnswers ?? null) as never) : null,
         });
       }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { testLabel } from "@/lib/labels";
 import { and, count, eq, inArray } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { Empty } from "@/components/ui";
@@ -30,7 +31,7 @@ export default async function Page() {
         <div className="grid gap-4 sm:grid-cols-2">
           {sessions.map((s) => (
             <Link key={s.id} href={`/irakasle/saioak/${s.id}/zuzendu`} className="card hover:border-brand-500">
-              <div className="font-semibold">{s.test.title} · {groupName(s.group)}</div>
+              <div className="font-semibold">{testLabel(s.test)} · {groupName(s.group)}</div>
               <div className="muted">{PHASE_LABEL[s.phase]} · {s.openedAt.toLocaleDateString("eu-ES")}</div>
               <div className="mt-2 text-sm font-semibold text-amber-700">{n.get(s.id)} proba zuzentzeko</div>
             </Link>

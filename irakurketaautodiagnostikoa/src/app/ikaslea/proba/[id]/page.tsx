@@ -18,7 +18,10 @@ export default async function Page({ params }: { params: { id: string } }) {
   if (attempt.status !== "IN_PROGRESS") redirect("/ikaslea");
 
   // Ikasleari ez zaio inoiz erantzun zuzena bidaltzen (correctOptionId, errubrika, eredu-erantzunak)
-  const passages = f.form.passages.map((p) => ({ id: p.id, title: p.title, body: p.body }));
+  // Entzumenean testua transkripzioa da, eta paper-moduan ikasleak paperean du testua: ez zaio bidaltzen
+  const listening = f.test.skill === "ENTZUMENA";
+  const hideText = listening || f.session.paperMode;
+  const passages = f.form.passages.map((p) => ({ id: p.id, title: p.title, body: hideText ? "" : p.body }));
   const questions = f.form.questions.map((q) => ({
     id: q.id,
     passageId: q.passageId,
@@ -32,6 +35,7 @@ export default async function Page({ params }: { params: { id: string } }) {
     <TestRunner
       sessionId={f.session.id}
       title={f.test.title}
+      mode={listening ? (f.session.paperMode ? "paper-listening" : "listening") : f.session.paperMode ? "paper" : "online"}
       passages={passages}
       questions={questions}
       initial={initial}

@@ -40,7 +40,7 @@ export function ItemAnalysisView({ stats }: { stats: TestStats }) {
                     {f.items.map((q, i) => (
                       <tr key={q.questionId} className={q.flags.length ? "bg-amber-50/70" : ""}>
                         <td className="align-top">{i + 1}</td>
-                        <td className="align-top whitespace-nowrap text-xs">{DIMENSION_LABEL[q.dimension]}<div className="text-stone-400">{q.type === "OPEN" ? "Irekia (0-3)" : "Aukera anitza"}</div></td>
+                        <td className="align-top whitespace-nowrap text-xs">{DIMENSION_LABEL[q.dimension]}<div className="text-stone-400">{q.type === "OPEN" ? `Irekia (0-${q.maxScore})` : "Aukera anitza"}</div></td>
                         <td className="align-top">
                           <details>
                             <summary className="cursor-pointer">{q.prompt.length > 110 ? q.prompt.slice(0, 110) + "…" : q.prompt}</summary>
@@ -79,7 +79,7 @@ export function ItemAnalysisView({ stats }: { stats: TestStats }) {
       ))}
       <section className="card space-y-1 text-sm">
         <h2 className="h2">Nola irakurri</h2>
-        <p><b>Asmatze-tasa</b>: aukera anitzekoetan, asmatu dutenen ehunekoa; irekietan, batez besteko puntuazioa (3 = %100). Diagnostiko-proba batean %30-%85 artean egotea komeni da.</p>
+        <p><b>Asmatze-tasa</b>: aukera anitzekoetan, asmatu dutenen ehunekoa; irekietan, batez besteko puntuazioa (puntuazio maximoa = %100). Diagnostiko-proba batean %30-%85 artean egotea komeni da.</p>
         <p><b>Bereizmena</b>: irakurle onenen eta ahulenen arteko aldea galdera horretan (puntu-ehunekotan). 20tik gora ona da; 10etik behera, galderak ez du ondo neurtzen; negatiboa bada, ziurrenik gakoa okerra da.</p>
         <p>Klikatu galdera batean aukera bakoitza zenbat aldiz aukeratu den ikusteko. Inork aukeratzen ez duen distraktore batek ez du ezertarako balio.</p>
       </section>
