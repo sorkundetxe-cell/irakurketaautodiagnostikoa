@@ -1,0 +1,213 @@
+{
+ "title": "Hirubide · Australia · Basurdeak",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Irakasleak audioa gelan jartzen du (bi aldiz).",
+ "stage": "DBH",
+ "grade": 3,
+ "language": "eu",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Australia",
+     "body": "Iturria: HABE, B2, 2022ko deialdi irekiko entzungaia.\nHABE–Ikasbil · Jatorrizko transkripzioa\nAustralia ez da uharte bat. Ez dakit zuek harritu zareten hau entzutean, baina ni bai. Uste nuen Australia uharte bat zela, munduko uharterik handiena, hain zuzen. Baina ez, Australia ez da uharte bat, eta, beraz, munduko uharterik handiena Groenlandia da.\nHori irakurrita hiztegira jo nuen. Uhartearen definizioa begiratu nuen: «Alde guztietatik urez inguratuta dagoen lur-zatia», esaten zuen. Ez nuen oso ondo ulertzen. Australia alde guztietatik urez inguratuta dagoen lur-zatia da, beraz. Horretan ez dago zalantzarik. Orduan, zergatik ez da uhartea? Ba geologoen arabera ez da uharte bat kontinente bat delako. Ea, geologikoki, noski!\nGeografikoki badakigu Ozeania dela kontinentea, baina geologikoki Australia bere horretan kontinentea da, edo masa kontinentala, ez?, plaka tektoniko handi eta isolatu batean dagoelako. Groenlandia, adibidez, Ipar Amerikako plakan dago. Alegia, nahiz eta itsasoz banatuta dagoen, geologikoki lotuta dago Ipar Amerikarekin. Uharte bat da. Eta biologikoki Australia ere kontinentetzat har daiteke: bertan dauden espezieak bertakoak dira eta ez daude beste inon munduan. Australia kontinentea da.\nBerez, urez inguratutako lur-zatiaren definizioari helduz gero, Eurasia izango litzateke munduko uharterik handiena, baina Eurasia, Australia bezala, kontinentea da.\nEta beste kontu txiki bat. Euskal kostaldeko uharterik handiena ere ez da uharte bat. Baina kasu honetan arrazoia ingeniaritzakoa da, edo hirigintzakoa, nahi baduzue. Uharterik handiena Gipuzkoan dago: Getariako San Anton mendia, Getariako sagua, nahi baduzue. XV. mendean lotu zuten uhartea herrigunean dagoen lurrari, eta geroztik San Anton ez da uharte bat. Hori horrela denez, Euskal Herriko uharterik handiena zein da? Ba Izaro da, Bermeoren eta Mundakaren aurrean dagoen uharte hori."
+    },
+    {
+     "title": "Basurdeak",
+     "body": "Iturria: HABE, B2, 2021eko deialdi irekiko entzungaia.\n—Txinako Hong Kong hirian basurdeak egundoko izurrite bilakatu dira. Batzuentzat bedeinkazioa dira, aurten Txinan txerriaren urtea delako. Beste askorentzako, aldiz, arrisku onartezina, erasoak eguneroko kontua bilakatu direlako. Parlamentuan oraindik ez dute asmatu zer egin. Juanjo San Miguel.\n—Hong Kong Erresuma Batuaren kolonia izan zen. 1997an, Txinaren agindupean utzi zuen Londresek, baina erregimen politiko berezia du, «herrialde bat, bi sistema» lelopean. Hong Kongek mila kilometro koadro inguru ditu, Gipuzkoaren erdia, eta zortzi milioi biztanle. Hiriaren inguruan lursail handiak daude, basoak gehienak, eta animalia eta hegazti asko.\nAzken urteetan basurdeak gero eta ugariagoak dira lur horietan, eta hirira sartzen hasi dira. Ohikoa da zabortegietan janari bila ikustea, baita aireportuan ere. Ondorioz, hegaldiak bertan behera utzi behar izan dituzte behin baino gehiagotan. Baina larriena da unibertsitatean sartu eta campusean ikasleei eraso egiten dietela. Auto-istripu ugari eragiten dute, gainera. Azken hiru urteetan zazpirehun istilu eragin dituzte urtero: errepide-istripuak, erasoak, arriskuzko egoerak.\nIzurriteari aurre egiteko eztabaida sutsuak izan dira parlamentuan, baina orain arte ez dute asmatu. Parlamentari batzuek eskatu dute inor bizi ez den uharteetara eramatea, baina horrek ez luke ezer konponduko, igerilari bikainak direlako. Harrapakariak askatzea litzateke egokia beste batzuen iritziz, baina horrek jendea ere arriskuan jarriko luke. Hiltzen hasi ziren, baina eten egin behar izan zuten ehiza animalien aldeko taldeen presioagatik.\nJendeak, gainera, janaria ematen die eta erakarri. Momentuz erabaki dute basurdeak urrutiko lurraldeetara eramatea eta emeak antzutzea, baina arazoa ez da amaitu. Aurten, Txinan, txerriaren urtea da. Basurde ugari izateak, txerri basatia, alegia, urte oparoaren adierazle behar luke."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer egin zuen esatariak Australiari buruzko baieztapena irakurri ondoren?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Australiako hirien mapa bat bilatu zuen."
+      },
+      {
+       "id": "b",
+       "text": "Uharte hitzak zer esan nahi duen begiratu zuen."
+      },
+      {
+       "id": "c",
+       "text": "Australiako kostaldearen luzera neurtu zuen."
+      },
+      {
+       "id": "d",
+       "text": "Europako uharteen zerrenda osatu zuen."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein galdera du hizpide entzungai osoak?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Nola sortu zen Australia izena?"
+      },
+      {
+       "id": "b",
+       "text": "Zein da Australiako hiririk handiena?"
+      },
+      {
+       "id": "c",
+       "text": "Nola iritsi ziren lehen biztanleak uhartera?"
+      },
+      {
+       "id": "d",
+       "text": "Zer irizpide erabil daitezke lur-eremu bat uhartetzat hartzeko?"
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer erakusten du Getariako saguaren adibideak?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Toki batek lehorrarekin duen lotura aldatuz gero, haren sailkapena ere alda daitekeela."
+      },
+      {
+       "id": "b",
+       "text": "Uharte izateko, toki batek animalia baten izena behar duela."
+      },
+      {
+       "id": "c",
+       "text": "Itsasertzeko lur-mutur guztiak berez uharteak direla."
+      },
+      {
+       "id": "d",
+       "text": "Lur-eremuaren tamaina dela sailkapena erabakitzeko irizpide bakarra."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "«Urez inguratuta egotea nahikoa da edozein lur-eremu uhartetzat hartzeko». Zein da audioarekin hobekien arrazoitutako balorazioa?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Nahikoa da, uharte guztiek tamaina bera baitute."
+      },
+      {
+       "id": "b",
+       "text": "Nahikoa da, plaka tektonikoek erliebea bakarrik azaltzen baitute."
+      },
+      {
+       "id": "c",
+       "text": "Azalpena motz geratzen da, esatariak Australiaren eta Eurasiaren sailkapena aztertzeko geologia ere erabiltzen duelako."
+      },
+      {
+       "id": "d",
+       "text": "Azalpena motz geratzen da, itsasoa lur-eremuen artean ez dagoelako."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zergatik bertan behera utzi dituzte hegaldi batzuk?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Basurdeak aireportuan sartu direlako."
+      },
+      {
+       "id": "b",
+       "text": "Basurdeek aireportuko langileak zauritu dituztelako."
+      },
+      {
+       "id": "c",
+       "text": "Basurdeek aireporturako errepidea itxi dutelako."
+      },
+      {
+       "id": "d",
+       "text": "Hegazkinek basurdeak beste lurralde batera eraman behar zituztelako."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zer azaltzen du esatariak Hong Kongeko basurdeez?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Non bizi diren basurdeak eta zer jaten duten mendian."
+      },
+      {
+       "id": "b",
+       "text": "Nola ikasi duten basurdeek itsasoan igeri egiten."
+      },
+      {
+       "id": "c",
+       "text": "Basurdeak ugaritzeak zer arazo eragin dituen eta zergatik den zaila horiei erantzutea."
+      },
+      {
+       "id": "d",
+       "text": "Beste herrialde batzuetara basurdeak bidaltzeko urratsak."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Basurdeak urrunera eramatea eta emeak antzutzea erabaki dute. Zer ondorio atera daiteke entzundako emaitzatik?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Basurde guztiak berriro hirira itzuli zirela."
+      },
+      {
+       "id": "b",
+       "text": "Hartutako neurriek ez dute oraindik arazoa konpondu."
+      },
+      {
+       "id": "c",
+       "text": "Arazoa lehen baino larriagoa dela toki guztietan."
+      },
+      {
+       "id": "d",
+       "text": "Neurri bakarra ere ez dela inoiz probatu."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Basurdeak urruneko lurraldeetara eramateari eutsiko zenioke neurri nagusi gisa? Eman zure iritzia eta justifikatu entzundako datu batekin.",
+     "passage": 1,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Iritzi arrazoitua eta audioan jasotako datu egokia lotzen ditu.",
+      "0": "Bai/ez hutsa, audioaz kanpoko arrazoi hutsa edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "Ez nuke neurri nagusitzat hartuko, lekualdatu ondoren arazoak antzera jarraitu duelako."
+     }
+    }
+   ]
+  }
+ }
+}

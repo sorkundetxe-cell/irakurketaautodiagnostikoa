@@ -1,0 +1,224 @@
+{
+ "title": "Hirubide · El brócoli · Premios Donostia",
+ "description": "Prueba diagnóstica interna de Hirubide BHI (2026-27). El profesorado reproduce el audio en clase (dos veces).",
+ "stage": "DBH",
+ "grade": 2,
+ "language": "es",
+ "skill": "ENTZUMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "El brócoli",
+     "body": "Fuente del audio: Teo Sánchez, Alimento y salud, Radio 5 Todo Noticias (RTVE). ISEI-IVEI, Ítems liberados de competencia en comunicación lingüística en castellano, 2.º de ESO (febrero de 2019).\nAlimento y salud.\nHay una verdura que se ha hecho un hueco no hace mucho en nuestra cocina, para suerte nuestra, por cierto, porque pocos alimentos hay tan ricos en beneficios para nuestra salud. Estamos hablando del brócoli o brécol, pariente cercano del repollo y primo hermano de la coliflor.\nEl brócoli tiene buena fama y es que se la merece. Está compuesto en su mayor parte de agua, así que su aporte calórico es bajo. Sin embargo, el de vitaminas es considerable. Contiene vitamina B1, vitamina A, vitamina C y vitamina E, que contribuyen al desarrollo y mantenimiento de los tejidos, los dientes y los huesos. Colaboran en la producción de colágeno, refuerzan las defensas frente a las infecciones y equilibran el sistema nervioso, por no hablar de su poder antioxidante, tan de moda últimamente. Entre los minerales de este vegetal destacan el potasio, el calcio, el zinc y el yodo, que intervienen, por cierto, en la generación de los impulsos nerviosos, en la regulación de la temperatura corporal, en el equilibrio del agua dentro de cada célula y en el buen funcionamiento de la glándula tiroides, entre otros.\nLas investigaciones en torno a las propiedades beneficiosas del brócoli no paran. Según un reciente estudio de la Universidad de Warwick, en el Reino Unido, el consumo regular de brócoli podría ayudar a eliminar los daños ocasionados por la diabetes en los vasos sanguíneos. Pero van más allá, porque presentan a este vegetal como un posible protector contra diversos tipos de cáncer, entre ellos el de mama, pulmón, colon y próstata, y parece que la sustancia responsable tiene nombre propio.\nPues, efectivamente, los científicos de Warwick señalan al sulforano, una sustancia presente en todas las coles, pero especialmente en la coliflor y en el brócoli, como activador de una proteína que protege poderosamente a las células y a los tejidos de la oxidación.\nEs cierto que, tras las investigaciones, no se puede hablar en realidad de que esta sustancia evite la aparición del cáncer, no, pero sí parece demostrar que un consumo considerable de coles puede disminuir la agresividad de cierto tipo de cáncer, especialmente el de próstata. Aunque queda mucho por investigar. Pero si hay algo seguro es que, por desgracia, y aunque el brócoli esté cargado de beneficios para nuestra salud, el supervegetal que nos libre de todos los males todavía no existe.\nTeo Sánchez, alimento y salud arroba rtve punto es, en Radio 5 Todo Noticias."
+    },
+    {
+     "title": "Premios Donostia",
+     "body": "Fuente del audio: Begoña Muruaga, Araba Bizirik. ISEI-IVEI, Ítems liberados de competencia en comunicación lingüística en castellano, 2.º de ESO (febrero de 2019).\nMañana, el Festival de Cine de San Sebastián concederá el segundo de los premios Donostia de este año. Será para la actriz Liv Ullmann. El actor Richard Gere, por su parte, recibió el primero el pasado día 23.\nDurante más de cuarenta años de carrera, la actriz de origen noruego ha demostrado con creces su profesionalidad. Actriz fetiche del director Ingmar Bergman y su compañera sentimental durante muchos años, Liv Ullmann ha protagonizado películas inolvidables como Persona, Gritos y susurros, Sonata de otoño, Secretos de un matrimonio, El huevo de la serpiente o Saraband. Además, ha dirigido cuatro películas. Este premio, por tanto, está plenamente justificado.\nEn cambio, la concesión del premio al actor estadounidense me parece un tanto discutible. Richard Gere ha ido ganando atractivo físico con los años, pero sigue siendo un actor poco expresivo y de registros limitados, a pesar de que lleva más de treinta años de carrera profesional. Aunque ya había participado en algunas películas anteriormente, fue American Gigolo la que le lanzó a la fama. Posteriormente, ha protagonizado películas tan exitosas como Oficial y caballero o Pretty Woman y tan buenas como Chicago o Cotton Club. Pero, en mi opinión, el actor sigue sin demostrar su valía profesional.\nEl Festival de Cine de San Sebastián creó el premio Donostia en 1986. Se trataba de premiar la trayectoria profesional de actores y actrices de prestigio internacional. Aunque, no nos engañemos, también estaba la idea de añadir glamour al festival. En aquella época se concedía un único premio. Así lo recibieron Gregory Peck, Bette Davis, Vittorio Gassman y Anthony Perkins. Pero, desde la década de los noventa, el festival ha cambiado sus criterios. De premiar a una sola persona, se ha pasado a premiar a dos o tres. Y junto a actrices y actores consagrados como Susan Sarandon, Max von Sydow, Michael Caine, Vanessa Redgrave y otros, también se ha premiado a jóvenes como Matt Dillon, por ejemplo.\nReconozco que será difícil volver al pasado, pero sería deseable que el festival volviera a sus orígenes. Es decir, a premiar a actores y actrices de reconocida trayectoria profesional y a conceder el premio a una sola persona, ya que ello, en mi opinión, resaltaría el valor que tiene este premio.\nBegoña Muruaga, para Araba Bizirik."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Según el audio, ¿cuál es el componente principal del brócoli?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Las vitaminas."
+      },
+      {
+       "id": "b",
+       "text": "Los minerales."
+      },
+      {
+       "id": "c",
+       "text": "El agua."
+      },
+      {
+       "id": "d",
+       "text": "Las proteínas."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué idea resume mejor el reportaje?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Qué plantas pertenecen a la familia de la coliflor."
+      },
+      {
+       "id": "b",
+       "text": "Qué contiene el brócoli y por qué se considera beneficioso."
+      },
+      {
+       "id": "c",
+       "text": "Dónde se cultiva el brócoli y cómo llega a las tiendas."
+      },
+      {
+       "id": "d",
+       "text": "Cómo preparar platos de brócoli para que tengan mejor sabor."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué se puede deducir sobre la presencia del brócoli en nuestra cocina?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Se ha incorporado hace relativamente poco."
+      },
+      {
+       "id": "b",
+       "text": "Ha sido siempre una de las verduras más consumidas."
+      },
+      {
+       "id": "c",
+       "text": "Es una verdura que ha dejado de consumirse."
+      },
+      {
+       "id": "d",
+       "text": "Solo se puede encontrar en tiendas especializadas."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Una persona afirma: «El reportaje demuestra que comer brócoli cura la diabetes». ¿Qué respuesta se ajusta mejor a lo que se oye?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Es correcto, porque se explica que el brócoli tiene vitaminas."
+      },
+      {
+       "id": "b",
+       "text": "Es correcto, porque el sulforano sustituye al tratamiento."
+      },
+      {
+       "id": "c",
+       "text": "Es correcto si se consume brócoli todos los días."
+      },
+      {
+       "id": "d",
+       "text": "Es una exageración: el audio habla de una posible reducción de daños, sin afirmar que cure la diabetes."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "¿Qué propone Begoña Muruaga para los premios Donostia?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Suprimir los premios."
+      },
+      {
+       "id": "b",
+       "text": "Dar un solo premio cada año."
+      },
+      {
+       "id": "c",
+       "text": "Dar dos premios cada año."
+      },
+      {
+       "id": "d",
+       "text": "Premiar únicamente a intérpretes jóvenes."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "¿Qué hace principalmente la periodista en el audio?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Repasa la historia del festival desde sus comienzos."
+      },
+      {
+       "id": "b",
+       "text": "Anuncia los horarios de las películas premiadas."
+      },
+      {
+       "id": "c",
+       "text": "Valora a quiénes se ha concedido el premio y propone un cambio."
+      },
+      {
+       "id": "d",
+       "text": "Entrevista a los dos intérpretes premiados."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "¿Qué se deduce al comparar cómo habla de Liv Ullmann y de Richard Gere?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "La concesión a Liv Ullmann le parece más justificada."
+      },
+      {
+       "id": "b",
+       "text": "Le convence más la concesión a Richard Gere."
+      },
+      {
+       "id": "c",
+       "text": "Los dos premios le parecen igual de discutibles."
+      },
+      {
+       "id": "d",
+       "text": "Prefiere que ninguno de los dos reciba un premio."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "¿Cuál de estas afirmaciones expresa una valoración de la periodista que se puede debatir?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Liv Ullmann es noruega."
+      },
+      {
+       "id": "b",
+       "text": "La periodista se llama Begoña Muruaga."
+      },
+      {
+       "id": "c",
+       "text": "Richard Gere recibió un premio Donostia."
+      },
+      {
+       "id": "d",
+       "text": "La concesión del premio a Richard Gere es discutible."
+      }
+     ],
+     "correctOptionId": "d"
+    }
+   ]
+  }
+ }
+}

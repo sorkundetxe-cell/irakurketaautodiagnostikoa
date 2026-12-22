@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · Graffitiak · Eraikin altuak",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Galdera irekiak 0/1.",
+ "stage": "DBH",
+ "grade": 3,
+ "language": "eu",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Graffitiak",
+     "body": "Iturria: Internetetik hartutako bi gutun, PISAko euskarriak dioenez. PISAko irakurmen-item liberatuetatik hartua. ISEI-IVEIren PISA: Irakurketa I PDFa, 37. or.\n[[irudia:/probak/hirubide/dbh3-eu-1-1.svg,/probak/hirubide/dbh3-eu-1-2.svg,/probak/hirubide/dbh3-eu-1-3.svg,/probak/hirubide/dbh3-eu-1-4.svg,/probak/hirubide/dbh3-eu-1-5.svg,/probak/hirubide/dbh3-eu-1-6.svg,/probak/hirubide/dbh3-eu-1-7.svg,/probak/hirubide/dbh3-eu-1-8.svg,/probak/hirubide/dbh3-eu-1-9.svg|Graffitiak]]"
+    },
+    {
+     "title": "Eraikin altuak",
+     "body": "Iturria: Norvegiako aldizkari bateko artikulua (2006). PISAko irakurmen-item liberatuetatik hartua, ISEI-IVEIren PISA: Irakurketa I PDFa, 213. Or.\n[[irudia:/probak/hirubide/dbh3-eu-2-1.svg,/probak/hirubide/dbh3-eu-2-2.svg,/probak/hirubide/dbh3-eu-2-3.svg,/probak/hirubide/dbh3-eu-2-4.svg,/probak/hirubide/dbh3-eu-2-5.svg|Eraikin altuak]]"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein kalte aipatzen du Maiderrek hormak garbitzearen gastuaz gain?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Publizitatearen prezioa igotzen dela."
+      },
+      {
+       "id": "b",
+       "text": "Gazte guztien ospea kaltetzen dela."
+      },
+      {
+       "id": "c",
+       "text": "Erakusketa kopurua murrizten dela."
+      },
+      {
+       "id": "d",
+       "text": "Arropa-diseinuak kopiatzen direla."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein da bi gutunen arteko desadostasun nagusia?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Artelanak saltzeko toki egokiena zein den."
+      },
+      {
+       "id": "b",
+       "text": "Kontsumitzaileek arropa-diseinuak zergatik ordaintzen dituzten."
+      },
+      {
+       "id": "c",
+       "text": "Hiriak hormak berriro margotu behar ote dituen urtero."
+      },
+      {
+       "id": "d",
+       "text": "Graffitiari nola begiratu behar zaion, espazio publikoan eragindako kaltea eta adierazpide gisa duen balioa kontuan hartuta."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer iradokitzen du Garazik hormetako diseinuak eskiatzeko jantzietan agertu zirela esatean?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Arropa-dendek pintadak egiteko baimena eman zutela."
+      },
+      {
+       "id": "b",
+       "text": "Diseinu horiek kalean soilik balioesten direla."
+      },
+      {
+       "id": "c",
+       "text": "Diseinu beraren balorazioa aldatu egiten dela non agertzen den kontuan hartuta."
+      },
+      {
+       "id": "d",
+       "text": "Jantzietako ereduak erabiltzeak pintaden gastua murrizten duela."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zein froga litzateke egokiena Maiderrek ozono-geruzari buruz egiten duen baieztapena egiaztatzeko?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Graffitiak egiteko erabilitako produktuen isuriak eta ozono-geruzan duten eragina neurtzen dituen ikerketa bat."
+      },
+      {
+       "id": "b",
+       "text": "Horma berriz pintatzeak zenbat balio duen azaltzen duen faktura."
+      },
+      {
+       "id": "c",
+       "text": "Parkeko bankuak zergatik diren ederrak azaltzen duen iritzi-artikulua."
+      },
+      {
+       "id": "d",
+       "text": "Gazteek kale-artea zenbat maite duten erakusten duen inkesta."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zein baloraziok azaltzen du hobekien Garaziren galdera erretorikoen eragina?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Hiriko baimenak eskuratzeko prozedura zehazten dute."
+      },
+      {
+       "id": "b",
+       "text": "Irakurlea gonbidatzen dute iragarkiei eta pintadei irizpide bera aplikatzen ote dien pentsatzera."
+      },
+      {
+       "id": "c",
+       "text": "Irakurleen erantzunak biltzen dituzte, horien maiztasuna neurtzeko."
+      },
+      {
+       "id": "d",
+       "text": "Kontsumitzaileak iragarkien truke ordaindutako zenbatekoa frogatzen dute."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Laburbildu bi gutunak zure hitzekin, 3–4 esalditan. Adierazi bakoitzaren jarrera eta alderatu nola arrazoitzen duten.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Jaso bi jarrerak eta gutun bakoitzeko funtsezko arrazoi bana, kontrastean.",
+      "0": "Gutun bakarra azaltzen du, jarrerak nahasten ditu edo arrazoirik gabeko iritzia ematen du."
+     },
+     "modelAnswers": {
+      "1": "Maiderrek pintadak kritikatzen ditu, garbiketaren gastua gizarteari eragiten diotelako. Garazik, berriz, graffitiari aplikatzen zaion irizpidea zalantzan jartzen du, publizitatea ere kalean baimenik eskatu gabe ager baitaiteke."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Lehen grafikoaren arabera, zein bi hirik dute eraikin kopuru bera?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Panama hiriak eta New Yorkek."
+      },
+      {
+       "id": "b",
+       "text": "Shanghaik eta Shenzhenek."
+      },
+      {
+       "id": "c",
+       "text": "Miamik eta Chicagok."
+      },
+      {
+       "id": "d",
+       "text": "Torontok eta Singapurrek."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "2006ko artikulua argitaratu zenean, zein zen bigarren grafikoan ageri diren eraikin amaituetatik altuena?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Taipei 101."
+      },
+      {
+       "id": "b",
+       "text": "Burj dorrea."
+      },
+      {
+       "id": "c",
+       "text": "CN dorrea."
+      },
+      {
+       "id": "d",
+       "text": "Empire State Building."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zertan bereizten dira bi grafikoek ematen dituzten datuak?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Lehenak eraikin kopuruak alderatzen ditu hirika, eta bigarrenak eraikin jakin batzuen altuerak metrotan."
+      },
+      {
+       "id": "b",
+       "text": "Lehenak eraikinen altuerak alderatzen ditu, eta bigarrenak hiri bakoitzeko eraikinak zenbatzen ditu."
+      },
+      {
+       "id": "c",
+       "text": "Biek eraikin kopuruak ematen dituzte, baina bigarrenak herrialdeka antolatzen ditu."
+      },
+      {
+       "id": "d",
+       "text": "Biek altuerak ematen dituzte, baina lehenak urteen arabera antolatzen ditu."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zergatik sartu ote zuten Osloko Radisson SAS Plaza Norvegiako aldizkariko grafikoan?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Grafikoa munduko eraikin guztien zerrenda osoa zelako."
+      },
+      {
+       "id": "b",
+       "text": "Oslok gutxienez 30 solairuko eraikin gehien zuelako."
+      },
+      {
+       "id": "c",
+       "text": "Listako eraikinik garaiena zelako argitaratu zenean."
+      },
+      {
+       "id": "d",
+       "text": "Irakurleek ezagut zezaketen eraikin bat erreferentziatzat erabiltzeko."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "«Hong Kongek eraikin altuena du, lehen grafikoan barra luzeena duelako». Zein da baieztapenaren baloraziorik egokiena?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ondorio zuzena da, grafikoek eraikin berak alderatzen dituztelako."
+      },
+      {
+       "id": "b",
+       "text": "Ondorio zuzena da, barra luzeenak hiri horretako eraikin garaiena erakusten duelako."
+      },
+      {
+       "id": "c",
+       "text": "Ondorioa ez dago frogatuta, barrak eraikin kopurua erakusten duelako, ez eraikinik altuenaren garaiera."
+      },
+      {
+       "id": "d",
+       "text": "Ondorioa ezin da aztertu, lehen grafikoan Hong Kong agertzen ez delako."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zer egiaztatu beharko zenuke lehendabizi bi grafikoak gaur egungo egoeraren berri emateko erabili aurretik?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Grafikoetako irudiak koloretan argitaratu ote ziren eta ematen duten informazioa zuri-beltzean jartzeko aukera dagoen."
+      },
+      {
+       "id": "b",
+       "text": "Datuak noizkoak diren eta eraikin amaituen berri ematen duten datu eguneratuak badauden."
+      },
+      {
+       "id": "c",
+       "text": "Hirien izenak euskaraz ala beste hizkuntza batean idatzita dauden."
+      },
+      {
+       "id": "d",
+       "text": "Grafikoen egileak Norvegian bizi ziren."
+      }
+     ],
+     "correctOptionId": "b"
+    }
+   ]
+  }
+ }
+}

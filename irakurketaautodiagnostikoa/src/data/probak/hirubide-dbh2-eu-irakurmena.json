@@ -1,0 +1,313 @@
+{
+ "title": "Hirubide · Pantailak: lagunak ala etsaiak? · Liburutegia jolasgaraian",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Galdera irekiak 0/1.",
+ "stage": "DBH",
+ "grade": 2,
+ "language": "eu",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Pantailak: lagunak ala etsaiak?",
+     "body": "Iturria: ISEI-IVEI (2026), DBH2ko euskarazko ebaluazio diagnostikoko item liberatuak, 50. or.\nGaur egun, gazte guztiok daukagu mugikorra edo tableta etxean, eta argi dago gailu hauek oso erabilgarriak direla gauza askotarako. Adibidez, informazioa bilatzeko edo lagunekin hitz egiteko balio digute. Gainera, bideo-jokoekin asko dibertitzen gara eta trebetasun berriak ikasten ditugu.\nHala ere, zientzialariek diotenez, pantailen aurrean denbora gehiegi pasatzea ez da ona. Arratsalde osoan bideo-jokoetan jokatzen badugu, ez dugu kirolik egiten eta ez gara kalean lagunekin egoten. Horregatik, gurasoek arauak jarri behar dizkigute, adibidez, egunean ordubete bakarrik erabiltzea.\nNire kasuan, mugikorra asteburuetan bakarrik erabiltzen saiatzen naiz. Horrela, astean zehar saskibaloian jolasteko eta irakurtzeko astia daukat. Laburbilduz, teknologia ona da, baina modu egokian erabili behar dugu, bestela, gure osasunerako txarra izan daiteke.\nEta zuek, zer uste duzue? Zenbat denbora ematen duzue mugikorra erabiltzen?"
+    },
+    {
+     "title": "Liburutegia jolasgaraian",
+     "body": "Iturria: Hirubiderako sortutako irakurgaia. Taulako datuak fikziozkoak dira.\nIbaiondo institutuko liburutegia astearte eta ostegunetan irekitzen dute jolasgaraian. Ikasleek bertan irakurri, liburuak maileguan hartu edo taldean lan egin dezakete. Liburutegiko batzordeak hiru asteko proba egin du, ordutegia berrikusi aurretik zer gertatzen den ikusteko.\nHasieran, mahai guztiak sarreraren ondoan zeuden. Taldean ari ziren ikasleen eta irakurtzera joaten zirenen arteko kexak entzun ondoren, bigarren astean bi gune bereizi zituzten: talde-lanerako mahaiak sarreran utzi zituzten, eta isilean irakurtzeko txokoa barrualdean jarri zuten. Bi guneak aldi berean erabil zitezkeen.\nHirugarren astean, gainera, ikasgelatan kartel bana jarri zuten, eta liburuak gomendatzeko apal bat prestatu zuten ate ondoan. Aste hartako ostegunean euria egin zuen eta patioaren zati bat itxi zuten. Batzordeak ohartarazi du aste berean hainbat gauza aldatu zirela, eta guztien eragina ezin dela bisiten zenbakiekin bereizi.\nTaulan sarrera guztiak zenbatu dira. Ikasle bera bi egunetan joan bada, bi aldiz agertzen da zenbaketan. Datorren hilean liburutegia egun gehiagotan ireki ala ez erabakitzeko, batzordeak beste bi astez behatu nahi du zer gertatzen den. Patri ikasleak, berriz, egun bat gehiago irekitzea proposatu du, astearte eta ostegunetan entrenamendua dutenek ere joateko aukera izan dezaten.\n## Jolasgaraiko sarrerak\nAstea | Asteartea | Osteguna | Guztira\n1. astea | 12 | 16 | 28\n2. astea | 18 | 17 | 35\n3. astea | 20 | 31 | 51"
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zein bi abantaila aipatzen ditu egileak pantailen erabilerari buruz?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Lagunekin hitz egitea eta saskibaloian jolastea."
+      },
+      {
+       "id": "b",
+       "text": "Informazioa bilatzea eta trebetasun berriak ikastea."
+      },
+      {
+       "id": "c",
+       "text": "Liburuak irakurtzea eta informazioa bilatzea."
+      },
+      {
+       "id": "d",
+       "text": "Trebetasun berriak ikastea eta kalean lagunekin egotea."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zer harreman dago lehen paragrafoan eta bigarrenean pantailen erabilerari buruz azaltzen diren ideien artean?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ideia bera azaltzen dute, biek pantailen onurak aipatzen baitituzte."
+      },
+      {
+       "id": "b",
+       "text": "Ideia osagarriak dira, biek pantailen onura desberdinak aipatzen baitituzte."
+      },
+      {
+       "id": "c",
+       "text": "Kausa eta ondorioa dira, lehenengoak pantailen onurak eta bigarrenak onura horiek zergatik sortzen diren azaltzen baititu."
+      },
+      {
+       "id": "d",
+       "text": "Kontrastean daude, lehenengoak pantailen onurak eta bigarrenak gehiegizko erabileraren arriskuak azaltzen baititu."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer ondorio atera daiteke egilearen asteburuko ohituraz?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Norberak ezarritako muga dirudi, «saiatzen naiz» esaten duelako."
+      },
+      {
+       "id": "b",
+       "text": "Gurasoek ezarritako araua da, helduek jarri beharreko arauez hitz egiten duelako."
+      },
+      {
+       "id": "c",
+       "text": "Denbora-muga ordubetekoa da, ordubeteko adibidea aipatzen duelako."
+      },
+      {
+       "id": "d",
+       "text": "Mugikorra asteburu osoan erabiltzen du, asteburuak aipatzen dituelako."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "«Zientzialariek diotenez» dio testuak. Zein informaziok lagunduko lizuke gehien baieztapena egiaztatzen?",
+     "passage": 0,
+     "options": [
+      {
+       "id": "a",
+       "text": "Artikulu honen argitaratze-datak, iritzia noiz eman zen jakiteko."
+      },
+      {
+       "id": "b",
+       "text": "Egilearen asteko ordutegiak, zer ohitura dituen ikusteko."
+      },
+      {
+       "id": "c",
+       "text": "Aipatutako ikerketaren erreferentziak, ikerketak zer neurtu eta ondorioztatu zuen aztertzeko."
+      },
+      {
+       "id": "d",
+       "text": "Gurasoek ezarritako arauen zerrendak, erabilera nola mugatzen duten jakiteko."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Laburbildu testua 2–3 esalditan. Jaso egilearen jarrera eta hura azaltzeko funtsezko ideiak.",
+     "passage": 0,
+     "maxScore": 1,
+     "rubric": {
+      "1": "Bere hitzez jasotzen ditu pantailen erabilgarritasuna eta gehiegikeriaren arriskuak, eta biak erabilera neurtuaren aldeko jarrerarekin lotzen ditu.",
+      "0": "Alde bakarra jasotzen du, jarrera oker azaltzen du edo xehetasun solteak baino ez ditu ematen."
+     },
+     "modelAnswers": {
+      "1": "Pantailek informazioa bilatzen eta lagunekin hitz egiten laguntzen digute. Gehiegi erabiliz gero, beste jarduera batzuei denbora kentzen diete. Horregatik, egileak erabilera mugatzearen alde egiten du."
+     }
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Bi guneak bereizi zituzten astean, zein egunetan izan ziren sarrera gehiago?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Asteartean."
+      },
+      {
+       "id": "b",
+       "text": "Ostegunean."
+      },
+      {
+       "id": "c",
+       "text": "Bi egunetan kopuru bera izan zen."
+      },
+      {
+       "id": "d",
+       "text": "Taulan ez dago jakiteko daturik."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein da testuaren ideia nagusia?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Liburutegiko batzordeak entrenamenduen ordutegia aldatu nahi du."
+      },
+      {
+       "id": "b",
+       "text": "Liburuak gomendatzeko apalak patioaren itxiera konpentsatu zuen."
+      },
+      {
+       "id": "c",
+       "text": "Liburutegiak hainbat aldaketa probatu ditu, ordutegia erabaki aurretik erabilera aztertzeko."
+      },
+      {
+       "id": "d",
+       "text": "Liburutegiko batzordeak isilean irakurtzea jarri du helburu bakartzat."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zein helburu izan zezakeen talde-lanerako mahaiak sarreran eta irakurtzeko txokoa barrualdean jartzeak?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Talde-lana egun jakin batzuetan bakarrik egitea."
+      },
+      {
+       "id": "b",
+       "text": "Irakurtzen ari zirenei taldeen elkarrizketek gutxiago enbarazu egitea."
+      },
+      {
+       "id": "c",
+       "text": "Maileguan hartutako liburuak irakurtzeko txokoan uztea."
+      },
+      {
+       "id": "d",
+       "text": "Sarrera bakarra izanik bisita kopurua murriztea."
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Hirugarren astean 51 sarrera egon ziren. Zer ondorio atera daiteke ikasle kopuruaz?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "51 ikasle desberdin joan ziren."
+      },
+      {
+       "id": "b",
+       "text": "51 ikasle baino gehiago joan ziren."
+      },
+      {
+       "id": "c",
+       "text": "Ikasle guztiak egunean behin joan ziren."
+      },
+      {
+       "id": "d",
+       "text": "Ikasle desberdinen kopurua 51 baino txikiagoa izan daiteke."
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zer datuk lagunduko luke gehien euriak sarrera kopuruan zer eragin duen aztertzen?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Ordutegi eta antolaketa berekin, euria egin duen eta egin ez duen egun parekoetako sarrera kopuruak."
+      },
+      {
+       "id": "b",
+       "text": "Hirugarren asteko ostegunean mailegatutako liburuen izenburuak eta egun horretan egindako eguraldia jakiteak."
+      },
+      {
+       "id": "c",
+       "text": "Kartelak jarri zituzten egunean liburutegiak zituen aulkien kopurua."
+      },
+      {
+       "id": "d",
+       "text": "Bi guneen artean dagoen distantzia."
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer muga ikusten du Patrik egungo ordutegian?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Euri egunetan soilik joan daiteke liburutegira."
+      },
+      {
+       "id": "b",
+       "text": "Isilean irakurtzeko gunea txikiegia da."
+      },
+      {
+       "id": "c",
+       "text": "Egun horietan entrenatzen duten ikasle batzuek ezin dute joan."
+      },
+      {
+       "id": "d",
+       "text": "Astean bi bisita egiten dituzten ikasleei bi aldiz zenbatzen diete sarrera."
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "KRITIKOA",
+     "prompt": "Zein da Patriren proposamena baloratzeko daturik egokiena?",
+     "passage": 1,
+     "options": [
+      {
+       "id": "a",
+       "text": "Gehien mailegatutako liburuen izenburuak, orrialde-kopurua, portadaren erakargarritasuna eta hizkuntza."
+      },
+      {
+       "id": "b",
+       "text": "Beste egun batean joango liratekeen ikasleen kopurua, batez ere egungo egunetan entrenatzen dutenena."
+      },
+      {
+       "id": "c",
+       "text": "Isilean irakurtzeko txokoko mahai kopurua."
+      },
+      {
+       "id": "d",
+       "text": "Liburutegira astean bitan joaten direnen batez besteko adina."
+      }
+     ],
+     "correctOptionId": "b"
+    }
+   ]
+  }
+ }
+}
