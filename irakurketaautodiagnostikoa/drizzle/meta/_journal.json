@@ -29,6 +29,20 @@
       "when": 1796377824397,
       "tag": "0003_ikasle_etiketa_pin_emaitzak",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797861424296,
+      "tag": "0004_entzumena_paper_modua",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797942894171,
+      "tag": "0005_galdera_puntuazio_maximoa",
+      "breakpoints": true
     }
   ]
 }

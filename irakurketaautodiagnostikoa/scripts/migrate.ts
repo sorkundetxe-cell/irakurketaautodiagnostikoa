@@ -10,6 +10,10 @@ import { drizzle } from "drizzle-orm/node-postgres";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 import { Pool } from "pg";
 import * as schema from "../src/db/schema";
+import { BUNDLED_TESTS } from "../src/data/probak";
+import { testImportSchema } from "../src/lib/testImport";
+import { insertTest } from "../src/lib/testStore";
+import { pool as appPool } from "../src/db";
 
 async function main() {
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL falta da.");
@@ -36,7 +40,24 @@ async function main() {
       console.log(`Administratzailea sortuta: ${email}. Orain kendu ADMIN_PASSWORD hosting-eko aldagaietatik.`);
     }
   }
+
+  // Biltegian prest dauden probak (src/data/probak): oraindik ez badaude, automatikoki inportatu
+  const titles = new Set((await db.query.tests.findMany({ columns: { title: true } })).map((t) => t.title));
+  let added = 0;
+  for (const b of BUNDLED_TESTS) {
+    const p = testImportSchema.safeParse(b.data);
+    if (!p.success) {
+      console.warn(`Proba baliogabea (${b.file}): ${p.error.errors[0]?.message}`);
+      continue;
+    }
+    if (titles.has(p.data.title)) continue;
+    await db.transaction((tx) => insertTest(p.data, null, tx as never));
+    added++;
+  }
+  if (added) console.log(`${added} proba berri inportatuta biltegitik.`);
+
   await pool.end();
+  await appPool.end().catch(() => undefined);
 }
 
 main().catch((e) => {

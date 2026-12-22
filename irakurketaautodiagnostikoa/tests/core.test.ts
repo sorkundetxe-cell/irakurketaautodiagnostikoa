@@ -93,3 +93,13 @@ describe("ikastetxe-zerrenda", () => {
     expect(r.rows.map((x) => [x.code, x.type, x.ownership])).toEqual([["010514", "DBH", "PUBLIKOA"], ["012540", "IPI", "ITUNPEKOA"]]);
   });
 });
+
+describe("galdera irekiak 0/1", () => {
+  it("maxScore 1: 1 puntu = %100", () => {
+    const s = dimensionScores([
+      { dimension: "KRITIKOA", type: "OPEN", autoScore: null, teacherScore: 1, maxScore: 1 },
+      { dimension: "KRITIKOA", type: "OPEN", autoScore: null, teacherScore: 0, maxScore: 1 },
+    ]);
+    expect(s.KRITIKOA).toBe(50);
+  });
+});

@@ -5,17 +5,23 @@ import { LevelBadge, LevelLegend, ScoreBars, StudentName } from "@/components/ui
 import { assertGroupAccess } from "@/lib/access";
 import { audit, requireSchoolStaff } from "@/lib/auth";
 import { DIMENSION_LABEL, DIMENSIONS, groupName, type Dimension } from "@/lib/labels";
-import { averageScores, groupSummary } from "@/lib/results";
+import { averageScores, groupSummary, groupTestKinds, kindKey, parseKind } from "@/lib/results";
+import { KindPicker } from "@/components/KindPicker";
+import { SkillComparison } from "@/components/SkillComparison";
+import { LANGUAGE_LABEL, SKILL_LABEL } from "@/lib/labels";
 import { levelFor, LEVELS, overallScore, SUPPORT_THRESHOLD } from "@/lib/scoring";
 import { yearLabel } from "@/lib/schoolYear";
 
-export default async function Page({ params }: { params: { id: string } }) {
+export default async function Page({ params, searchParams }: { params: { id: string }; searchParams: { mota?: string } }) {
   const u = await requireSchoolStaff();
   await assertGroupAccess(u, params.id);
   const g = await db.query.groups.findFirst({ where: eq(schema.groups.id, params.id), with: { schoolYear: true } });
   if (!g) return null;
   await audit({ kind: "staff", id: u.id }, u.schoolId, "report.group.viewed", g.id);
-  const rows = (await groupSummary(g.id)).filter((r) => r.active);
+  const kinds = await groupTestKinds(g.id);
+  const wanted = parseKind(searchParams.mota);
+  const kind = kinds.find((k) => wanted && kindKey(k) === kindKey(wanted)) ?? kinds[0];
+  const rows = (await groupSummary(g.id, kind)).filter((r) => r.active);
   const avgI = averageScores(rows.map((r) => r.initial));
   const avgP = averageScores(rows.map((r) => r.post));
   const dims = DIMENSIONS.filter((d) => avgI[d] !== undefined || avgP[d] !== undefined) as Dimension[];
@@ -29,11 +35,12 @@ export default async function Page({ params }: { params: { id: string } }) {
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="muted">{u.school.name} · {yearLabel(g.schoolYear.startYear)}</p>
-          <h1 className="h1">Gelako txostena · {groupName(g)}</h1>
+          <h1 className="h1">Gelako txostena · {groupName(g)}{kind ? ` · ${SKILL_LABEL[kind.skill]} (${LANGUAGE_LABEL[kind.language] ?? kind.language})` : ""}</h1>
           <p className="muted">Sortze-data: {new Date().toLocaleDateString("eu-ES")} · {rows.length} ikasle</p>
         </div>
         <PrintButton />
       </header>
+      <KindPicker kinds={kinds} selected={kind} base={`/irakasle/txostenak/taldea/${g.id}`} />
       <LevelLegend />
 
       <section className="grid gap-4 md:grid-cols-2">
@@ -71,6 +78,7 @@ export default async function Page({ params }: { params: { id: string } }) {
         </table>
       </section>
       <p className="text-xs text-stone-400">Dokumentu konfidentziala. Ikasle-kodeen eta izenen arteko lotura ikastetxean bakarrik gordetzen da.</p>
+      <SkillComparison groupId={g.id} kinds={kinds} />
     </article>
   );
 }

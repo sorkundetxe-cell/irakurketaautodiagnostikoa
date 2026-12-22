@@ -43,7 +43,7 @@ export default async function Page() {
               return (
                 <li key={s.id} className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-stone-200 p-4">
                   <div>
-                    <div className="font-semibold">{s.test.title}</div>
+                    <div className="font-semibold">{s.test.title}{s.test.skill === "ENTZUMENA" ? " (entzumena)" : ""}</div>
                     <div className="muted">{PHASE_LABEL[s.phase]}</div>
                   </div>
                   {done ? (

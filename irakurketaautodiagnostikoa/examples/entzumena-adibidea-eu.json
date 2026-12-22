@@ -1,0 +1,26 @@
+{
+  "title": "Entzumena (adibidea): Herriko jaiak",
+  "description": "Entzumen-proba baten adibidea. Irakasleak audioa jartzen du gelan (bitan); ikasleek galderak erantzuten dituzte. Testua transkripzioa da: irakasleak bakarrik ikusten du.",
+  "stage": "DBH",
+  "grade": null,
+  "language": "eu",
+  "skill": "ENTZUMENA",
+  "forms": {
+    "A": {
+      "passages": [
+        {
+          "title": "Herriko jaiak (transkripzioa)",
+          "body": "Aurten herriko jaiak irailaren 8tik 12ra izango dira. Antolatzaileek esan dutenez, egitaraua aldatu egin da: kontzertu nagusia plazan izan beharrean frontoian egingo da, euria egiteko arriskua dagoelako. Gazteek sorpresa bat prestatu dute azken egunerako, baina ez dute ezer aurreratu nahi izan. Alkateak eskerrak eman dizkie boluntarioei: haiek gabe, esan du, jaiak ez lirateke posible izango."
+        }
+      ],
+      "questions": [
+        { "type": "SINGLE_CHOICE", "dimension": "LITERALA", "prompt": "Noiz hasiko dira jaiak?", "options": [ { "id": "a", "text": "Irailaren 8an" }, { "id": "b", "text": "Irailaren 12an" }, { "id": "c", "text": "Abuztuaren 8an" } ], "correctOptionId": "a" },
+        { "type": "SINGLE_CHOICE", "dimension": "INFERENTZIALA", "prompt": "Zergatik egingo da kontzertua frontoian?", "options": [ { "id": "a", "text": "Plaza txikiegia delako" }, { "id": "b", "text": "Euria egin dezakeelako" }, { "id": "c", "text": "Gazteek hala eskatu dutelako" } ], "correctOptionId": "b" },
+        { "type": "SINGLE_CHOICE", "dimension": "GLOBALA", "prompt": "Zein da entzungaiaren gai nagusia?", "options": [ { "id": "a", "text": "Alkatearen hauteskundeak" }, { "id": "b", "text": "Herriko jaien egitaraua eta aldaketak" }, { "id": "c", "text": "Frontoiaren obrak" } ], "correctOptionId": "b" },
+        { "type": "OPEN", "dimension": "KRITIKOA", "prompt": "Alkateak dio boluntariorik gabe jaiak ez liratekeela posible izango. Ados zaude? Zergatik?",
+          "rubric": { "3": "Iritzia argi eman eta entzungaiko informazioarekin eta adibide batekin arrazoitzen du.", "2": "Iritzia ematen du arrazoi orokor batekin.", "1": "Iritzia ematen du arrazoirik gabe.", "0": "Ez du erantzuten edo ez du zerikusirik." },
+          "modelAnswers": { "3": "Bai, boluntarioek antolatzen dituzte kontzertuak eta ekitaldiak; haiek gabe ez legoke nork egin lan hori.", "1": "Bai ados nago." } }
+      ]
+    }
+  }
+}

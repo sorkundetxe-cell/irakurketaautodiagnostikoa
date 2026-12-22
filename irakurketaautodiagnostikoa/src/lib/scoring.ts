@@ -5,12 +5,13 @@ export type ScoredAnswer = {
   type: "SINGLE_CHOICE" | "OPEN";
   autoScore: number | null;
   teacherScore: number | null;
+  maxScore?: number | null; // galdera irekien puntuazio maximoa (lehenetsia 3)
 };
 
 export const OPEN_MAX = 3;
 
 /**
- * Dimentsio bakoitzeko ehunekoa (0-100). Aukera anitzekoak 0/1, irekiak 0-3 → 0-1.
+ * Dimentsio bakoitzeko ehunekoa (0-100). Aukera anitzekoak 0/1, irekiak 0-maxScore → 0-1.
  * Zuzendu gabeko galdera irekiak ez dira kontatzen (emaitza partziala).
  * Ortografia EZ da kontuan hartzen (writingNote bereizita dago).
  */
@@ -19,7 +20,7 @@ export function dimensionScores(items: ScoredAnswer[]): Partial<Record<Dimension
   for (const it of items) {
     let got: number | null = null;
     if (it.type === "SINGLE_CHOICE") got = it.autoScore ?? 0;
-    else if (it.teacherScore !== null) got = it.teacherScore / OPEN_MAX;
+    else if (it.teacherScore !== null) got = Math.min(1, it.teacherScore / (it.maxScore || OPEN_MAX));
     if (got === null) continue;
     const a = (acc[it.dimension] ??= { got: 0, max: 0 });
     a.got += got;

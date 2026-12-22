@@ -9,6 +9,7 @@ Proba bakoitzak `A` bertsioa du (hasierako proba) eta, aukeran, `B` bertsio bali
   "stage": "DBH",            // "LH" edo "DBH"
   "grade": 2,                // maila zehatza, edo null etapa osorako
   "language": "eu",          // "eu", "es" edo "en"
+  "skill": "IRAKURMENA",     // "IRAKURMENA" (lehenetsia) edo "ENTZUMENA"
   "forms": {
     "A": {
       "passages": [ { "title": "…", "body": "…" } ],
@@ -53,3 +54,22 @@ Proba bakoitzak `A` bertsioa du (hasierako proba) eta, aukeran, `B` bertsio bali
 
 ## Benetako probak
 `probak/` karpetan: *Azken partida* (eu), *El cuaderno de la taquilla 27* (es), *The Lost Dog at the Beach* (en). Administratzaile gisa → **Probak** → itsatsi fitxategiaren edukia → **Inportatu**.
+
+## Entzumen-probak
+
+`"skill": "ENTZUMENA"` duten probetan, irakasleak entzungaia gelan jartzen du. `passages` aukerakoa da: jarriz gero,
+entzungaiaren **transkripzioa** da, eta irakasleak bakarrik ikusten du zuzentzean; ikasleari ez zaio inoiz bidaltzen.
+Ikus `examples/entzumena-adibidea-eu.json`.
+
+Talde-orrian eta gelako txostenean, irakurmena eta entzumena aparte ikusten dira (hizkuntza bakoitzean), eta bien
+arteko alderaketa bat dago: entzunda ulertu baina irakurrita ez → irakurketa bera landu; bietan baxua → ulermena.
+
+## Paperean egindako probak
+
+Saioa irekitzean **Paperetik pasatzeko** aukera markatuz gero, ikasleek ez dute testua pantailan ikusten: galderak
+bakarrik, paperean jarritako erantzunak kopiatzeko.
+
+## Testu bat baino gehiago
+
+Proba batek testu bat baino gehiago izan ditzake (`passages` zerrendan); galdera bakoitzak `"passage": 0`, `1`…
+adierazten du zein testuri dagokion. Emaitza proba osoarena da.
