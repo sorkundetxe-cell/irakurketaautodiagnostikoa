@@ -1,0 +1,386 @@
+{
+ "title": "Hirubide · Azken partida",
+ "description": "Hirubide BHIko barne-proba diagnostikoa (2026-27). Galdera irekiak 0/1.",
+ "stage": "DBH",
+ "grade": 1,
+ "language": "eu",
+ "skill": "IRAKURMENA",
+ "forms": {
+  "A": {
+   "passages": [
+    {
+     "title": "Azken partida",
+     "body": "Iturria: Eraldatzen azpisarea. Proban erabilitako bertsioa: «Ongi etorri DBHra!», 28.–33. or.\nAzken asteetan, Bruno erabat obsesionatuta zegoen Shadow Gate izeneko bideojoko baten azken maila gainditzearekin. Lehen mailako ikasle gehienek joko horri buruz hitz egiten zuten; batzuek amaitzea ezinezkoa zela esaten zuten, eta beste batzuek zioten oso jokalari gutxirentzat gordetako amaiera sekretu bat bazegoela.\nBrunok arratsaldero jolasten zuen etxeko lanak egin ondoren. Batzuetan ordu luzez egiten zuen aurrera; beste batzuetan, berriz, minutu gutxitan galtzen zuen eta mahaia kolpatzen amaitzen zuen, frustratuta. Bere arreba txikiak etengabe egiten zion barre.\n—Joko horrekin azterketekin baino gehiago haserretzen zara —esaten zion.\nGau hartan, misio bereziki zail bat gainditzen saiatzen ari zela, Vegaren mezu bat jaso zuen. Gelako ikaskidea zen, baina ez zuten ia elkarrekin hitz egiten.\n“Zerbait arraroa aurkitu dut jokoan. Uste dut ikusi beharko zenukeela”.\nBrunok segundo batzuk eman zituen erantzun aurretik. Vega institutuko jokalaririk onenetakoa zen; gainera, ia inoiz ez zion inori mezurik bidaltzen gelako taldetik kanpo.\nHurrengo egunean liburutegian geratu ziren. Vegak marrazkiz eta oharrez beteriko koaderno bat eraman zuen.\n—Begira hau —esan zuen orrialde bat seinalatuz—. Sinbolo hau agertzen den bakoitzean, jokoa pixka bat aldatzen da.\nBrunok marrazkia begiratu zuen. Itzalez inguratutako erloju moduko bat zen.\n—Eta zer esan nahi du?\n—Ez dakit zehazki; baina uste dut jokoak hartzen ditugun erabakiei buruzko mezuak ezkutatzen dituela.\nBrunok barre txiki bat egin zuen.\n—Bideojoko bat besterik ez da.\nVegak burua ezetz eginez mugitu zuen.\n—Hori bera pentsatzen nuen nik ere.\nHainbat egunez elkarrekin ikertu zuten. Mapak alderatu zituzten, beste jokalari batzuekin hitz egin zuten eta aurreko eszenak berrikusi zituzten. Pixkanaka zerbait arraroa aurkitu zuten: jokoak modu desberdinean erreakzionatzen zuen jokalariek bigarren mailako pertsonaiekin zuten jokabidearen arabera.\nNorbait laguntzen bazuten, bide berriak agertzen ziren. Gezurra esaten bazuten edo pertsonaiak abandonatzen bazituzten, ate batzuk betirako desagertzen ziren.\n—Orduan, jokoak egiten duguna gogoratzen du —esan zuen Brunok.\n—Hori da —erantzun zuen Vegak—; horregatik ez du inork amaiera bera lortzen.\nIdeia horrekin Brunoren jolasteko modua aldatzen hasi zen. Lehen ahalik eta azkarren irabazi nahi zuen; orain, berriz, arreta jartzen zien elkarrizketei eta erabaki txikiei. Bere bizitzako egoera batzuei buruz ere pentsatzen hasi zen.\nAdibidez, Dani lehen hezkuntzako lagunarekin izandako eztabaida zentzugabe baten ondoren hitz egiteari utzi ziola gogoratu zuen. Ez zen inoiz harremana konpontzen saiatu, berdin ziola pentsatu zuelako.\nLarunbat arratsaldean, Bruno eta Vega azken mailara iritsi ziren. Han ate itxi bat eta pantailako mezu bat aurkitu zituzten: “Hautuek* eraikitzen dute bidea”.\n—Uste dut orain jokoa ulertzen dudala —esan zuen Brunok ahopeka.\nAtea irekitzeko, pertsonaia ezezagun bat salbatzearen edo amaierarantz zuzenean jarraitzearen artean aukeratu behar zuten. Foroetan irakurritakoaren arabera, jokalari askok partida ahalik eta azkarren amaitzea aukeratzen zuten.\nBrunok arnasa sakon hartu zuen.\n—Lagunduko diogu.\nEszena berehala aldatu zen. Salbatutako pertsonaiak giltza bat eman zien eta laino artean desagertu zen. Ondoren, Brunok Interneten inoiz ikusi ez zuen sekuentzia bat agertu zen.\nAmaierak ez zuen borroka handirik edo sari ikusgarririk erakusten. Esaldi soil bat baino ez zen agertu: “Inork ez du bakarrik aurrera egiten”.\nBruno isilik geratu zen segundo batzuetan. Gero kontsola itzali eta irribarre egin zuen.\n—Badakizu zer den arraroena? —galdetu zuen.\n—Zer?\n—Uste dudala jokoak ez zuela inoiz irabazteaz hitz egiten.\nHurrengo astelehenean, Bruno Daniren bila joan zen jolasgaraian. Agian ate batzuk pantailatik kanpo ere berriro ireki zitezkeen.\n* Hautuek = aukeraketek = elecciones\n## Azken partida · Galderak\nAukera anitzeko galderetan, markatu erantzun bakarra. Galdera irekietan, idatzi zure erantzuna."
+    }
+   ],
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zein da istorioaren gai nagusia?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bideojokoetan irabaztea dela garrantzitsuena"
+      },
+      {
+       "id": "b",
+       "text": "Erabakiek eta harremanek gure bidea aldatzen dutela"
+      },
+      {
+       "id": "c",
+       "text": "Teknologia arriskutsua dela gazteentzat"
+      },
+      {
+       "id": "d",
+       "text": "Lagunak egitea oso zaila dela"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Nola deitzen zen testuko bideojokoa?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dark Maze"
+      },
+      {
+       "id": "b",
+       "text": "Shadow Gate"
+      },
+      {
+       "id": "c",
+       "text": "Final Quest"
+      },
+      {
+       "id": "d",
+       "text": "Lost World"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Nork bidali zion mezua Brunori?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Danik"
+      },
+      {
+       "id": "b",
+       "text": "Bere arrebak"
+      },
+      {
+       "id": "c",
+       "text": "Vegak"
+      },
+      {
+       "id": "d",
+       "text": "Irakasleak"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zergatik uste zuen Vegak bideojokoa berezia zela?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Grafiko oso onak zituelako"
+      },
+      {
+       "id": "b",
+       "text": "Jokoa jokalarien erabakien arabera aldatzen zelako"
+      },
+      {
+       "id": "c",
+       "text": "Oso erraza zelako"
+      },
+      {
+       "id": "d",
+       "text": "Sarean bakarrik jolastu zitekeelako"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "GLOBALA",
+     "prompt": "Zer mezu transmititzen du testuak erabakiei eta harremanei buruz?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Erabaki txikiek ere ondorioak izan ditzaketela"
+      },
+      {
+       "id": "b",
+       "text": "Garrantzitsuena beti azkar irabaztea dela"
+      },
+      {
+       "id": "c",
+       "text": "Harremanak ez direla inoiz aldatzen"
+      },
+      {
+       "id": "d",
+       "text": "Bideojokoek ez dutela ezer erakusten"
+      }
+     ],
+     "correctOptionId": "a"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer gertatzen zen jokalariek pertsonaiei laguntzen zietenean?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Jokoa berriz hasten zen"
+      },
+      {
+       "id": "b",
+       "text": "Pertsonaiak desagertzen ziren"
+      },
+      {
+       "id": "c",
+       "text": "Bide berriak agertzen ziren"
+      },
+      {
+       "id": "d",
+       "text": "Puntu guztiak galtzen zituzten"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer lotura dago jokoaren eta Brunok Danirekin zuen adiskidetasunaren artean?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Danik erakutsi zion jokoa Brunori"
+      },
+      {
+       "id": "b",
+       "text": "Jokoak Brunori erakutsi zion harremanak zaindu behar direla"
+      },
+      {
+       "id": "c",
+       "text": "Danik jokoaren amaiera ezagutzen zuen"
+      },
+      {
+       "id": "d",
+       "text": "Ez dago loturarik bien artean"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Non elkartu ziren Bruno eta Vega ikertzen hasteko?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Parkean"
+      },
+      {
+       "id": "b",
+       "text": "Brunoren etxean"
+      },
+      {
+       "id": "c",
+       "text": "Informatika gelan"
+      },
+      {
+       "id": "d",
+       "text": "Liburutegian"
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Nola aldatzen da Brunoren jarrera istorioan zehar?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gero eta haserrekorrago bihurtzen da"
+      },
+      {
+       "id": "b",
+       "text": "Jokoarekiko interesa galtzen du"
+      },
+      {
+       "id": "c",
+       "text": "Irabaztea bakarrik bilatzetik erabakien garrantzia ulertzera pasatzen da"
+      },
+      {
+       "id": "d",
+       "text": "Vegarekin lehiatzen hasten da"
+      }
+     ],
+     "correctOptionId": "c"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer sinbolo agertzen zen jokoan behin eta berriz?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Izar urdin bat"
+      },
+      {
+       "id": "b",
+       "text": "Itzalez inguratutako erloju bat"
+      },
+      {
+       "id": "c",
+       "text": "Ate gorri bat"
+      },
+      {
+       "id": "d",
+       "text": "Giltza distiratsu bat"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "INFERENTZIALA",
+     "prompt": "Zer esanahi du “Hautuek eraikitzen dute bidea” esaldiak testuan?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Jokoan mapak eraiki daitezkeela"
+      },
+      {
+       "id": "b",
+       "text": "Hartutako hautuek etorkizuna eta harremanak alda ditzaketela"
+      },
+      {
+       "id": "c",
+       "text": "Bide sekretu guztiak aurki daitezkeela"
+      },
+      {
+       "id": "d",
+       "text": "Jokoaren amaiera beti berdina dela"
+      }
+     ],
+     "correctOptionId": "b"
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "dimension": "LITERALA",
+     "prompt": "Zer erabaki hartu zuen Brunok azken mailan?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Jokoa uztea"
+      },
+      {
+       "id": "b",
+       "text": "Amaierarantz zuzenean joatea"
+      },
+      {
+       "id": "c",
+       "text": "Vega bakarrik uztea"
+      },
+      {
+       "id": "d",
+       "text": "Pertsonaia ezezagun bati laguntzea"
+      }
+     ],
+     "correctOptionId": "d"
+    },
+    {
+     "type": "OPEN",
+     "dimension": "GLOBALA",
+     "prompt": "Laburbildu «Azken partida» testu osoa zure hitzekin, 4–5 esalditan.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Istorio osoaren haria bere hitzekin jasotzen du: Bruno azken maila gainditu nahian, Vegarekin erabakien ondorioak aurkitzea, eta ikasitakoa Danirekiko harremanarekin lotzea.",
+      "0": "atal solteak, ideia nagusia oker edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "Brunok Shadow Gate amaitu nahi du. Vegarekin konturatzen da jokoak jokalarien hautuen arabera aldatzen direla. Azken mailan pertsonaia bati laguntzea aukeratzen du, eta gero Daniren bila doa harremana konpontzeko."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Istorioaren amaiera errealista dela ala sinbolikoa dela iruditzen zaizu? Zergatik?",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Errealista, sinbolikoa edo biak dela dio eta amaierarekin lotutako arrazoia ematen du.",
+      "0": "etiketa hutsa edo azalpenik ez."
+     },
+     "modelAnswers": {
+      "1": "Dani bilatzera joatea errealista da, eta ateak irekitzea harremana konpontzeko aukera sinbolikoa."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Uste duzu ezagutzen dituzun bideojokoek balioak edo irakaspenak transmititu ditzaketela? Azaldu zure iritzia.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Iritzia arrazoitzen du balio edo irakaspen baten adibide edo azalpenarekin.",
+      "0": "bai/ez hutsa edo loturarik gabea."
+     },
+     "modelAnswers": {
+      "1": "taldeko joko batek koordinazioa irakats dezake, aurrera egiteko elkarri lagundu behar zaiolako."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Zer iruditzen zaizu amaierako esaldia: “inork ez du bakarrik aurrera egiten”? Zer esan dezakezu laguntza eskatzeari eta emateari buruz?",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Esaldia baloratzen du eta laguntza eskatzearen edo ematearen onura edo muga azaltzen du.",
+      "0": "esaldia errepikatzen du arrazoirik eman gabe."
+     },
+     "modelAnswers": {
+      "1": "ados nago, beste batek guk ikusten ez duguna erakuts diezagukeelako."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Zure ustez, pertsonen erabakiek benetan aldatzen al dituzte harremanak? Eman adibideren bat.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Iritzia eta erabaki batek harremana aldatzen duen adibide koherentea ematen ditu.",
+      "0": "adibiderik gabe edo loturarik gabe."
+     },
+     "modelAnswers": {
+      "1": "barkamena eskatuz gero, haserretuta dauden bi lagunek berriro hitz egin dezakete."
+     }
+    },
+    {
+     "type": "OPEN",
+     "dimension": "KRITIKOA",
+     "prompt": "Idatzi testuko gertakari bat eta pertsonaia baten iritzi bat.",
+     "maxScore": 1,
+     "rubric": {
+      "1": "Testuko gertakari bat eta pertsonaia baten iritzi bat zuzen bereizten ditu.",
+      "0": "bat falta da, nahasten ditu edo hutsik."
+     },
+     "modelAnswers": {
+      "1": "Vega eta Bruno liburutegian elkartu ziren (gertakaria); Vegak uste zuen jokoak erabakiei buruzko mezuak gordetzen zituela (iritzia)."
+     }
+    }
+   ]
+  }
+ }
+}
